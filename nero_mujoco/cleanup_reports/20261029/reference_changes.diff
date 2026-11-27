@@ -1,0 +1,991 @@
+--- before/README.md
++++ after/README.md
+@@ -1,16 +1,16 @@
+ # NERO 双臂 MuJoCo：绳索任务离线仿真
+ 
+-**最新抽打目标：单次挥动使木块离开小台。** 默认成功判定已改为实际脱离顶面支撑并持续离台，不再以接触或 5 mm 位移作为成功。旧报告保留各自的历史判据；新目标和试验方法见 [单次离台任务](docs/WHIP_KNOCKOFF.md)。
++**当前开发方向：独立参数化挥鞭轨迹生成器 + CEM 自动优化。** 已停止原 CSV/C 轨迹的高度、姿态、时序和目标位置微调，尚无满足全部约束的首次前甩成功基线；新生成器与优化器尚未实现。接口方案见 [参数化挥鞭计划](docs/PARAMETRIC_WHIP_PLAN.md)。
+ 
+-**60 mm 木块复跑：** 同密度缩为 105.46875 g，套取保持不变。四组原有动作均完整、数值有效，但尚未离台，最大水平位移约 13.20 mm。见 [本轮结果及回放](docs/WHIP_60MM_RESULTS.md)。
++**旧实验已归档：** 脚本、配置和历史报告集中到 [archive/legacy_whip](archive/legacy_whip/README.md)；重复中间输出已裁剪。原始 CSV、代表性 A/B/C、候选 3 及小台消融对照保留。清单、备份与回归结果见 [清理报告](cleanup_reports/20261029/REPORT.md)。
+ 
+-**末端下压对照：** 已导出右臂实际下降约 2.2 cm 的可碰块参考；更大幅度下压的两组未命中，尚未改善为首次向外甩出命中。小台没有加高，原基线保留。见 [下压结果与启动命令](docs/WHIP_DOWNWARD_TCP.md)。
++**任务判定保持不变：** 默认仍要求木块实际脱离顶面支撑并持续离台，旧“接触”或 5 mm 位移通过记录不能视为离台成功。定义见 [单次离台任务](docs/WHIP_KNOCKOFF.md)。
+ 
+ **范围：** 不接 CAN、不调用 pyAgxArm、不控制真机。复用你 2026-10-15 已完成的 `nero_kinematics/08-01~08-04`，不改动旧代码。这是 **模型转换 + 仿真接口的第一版**，不宣称已经对真实 NERO 做动力学标定。
+ 
+ **任务目标：** 使用棉绳、尼龙绳、布条三类柔性物体，完成抽打及双臂甩绳包绕、将目标从直接抓取范围外拉回。最新抽打木块为 `60 × 60 × 60 mm`、105.46875 g，保持原密度；套取仍为 `80 × 80 × 80 mm`、250 g。已加入原生伺服控制、材料配置、六个场景生成器、脚本任务和失败检查；任务原型与物理标定的状态需分别验收。修改范围与参数依据见 [仿真计划](docs/SIMULATION_PLAN.md)，具体命令和限制见 [运行与验收](docs/RUNNING_TASKS.md)。
+ 
+-**当前布局：** 支架侧装双臂：二轴中心高于桌面 58.5 cm，两底座安装中心间距 20 cm，顶部相机高于桌面 63 cm。尼龙绳抽打已通过 20 次扰动命中，三材料各 3 次抽打复测全部命中；三种材料的套取均已在 20 mm 分段下跑通，尼龙绳另通过两次扰动复核。默认动作已更新，完整数值收敛和实物标定尚未通过。详见 [当前任务进展](docs/TASK_PROGRESS.md)。
++**当前布局：** 支架侧装双臂：二轴中心高于桌面 58.5 cm，两底座安装中心间距 20 cm，顶部相机高于桌面 63 cm。默认脚本的旧命中、套取及扰动复测记录见 [历史任务进展](docs/TASK_PROGRESS.md)，不能作为新约束下的首次前甩或离台成功证据。完整数值收敛和实物标定尚未通过。
+ 
+ **历史位移判据（已被离台目标替代）：** 5 mm 水平净位移仅在显式 `--whip-goal displacement` 比较模式下使用。默认目标是单次离台，旧“命中”或位移通过记录均不能视为离台成功。速度覆盖单独标记为仿真试验。详见[运行说明](docs/RUNNING_TASKS.md)。
+ 
+@@ -22,7 +22,7 @@
+ 
+ **上位机示教：** `import_nero_csv.py` 可导入 `timestamp,j0..j6,gripper` CSV，显式指定左右臂、毫秒/秒和角度单位；预检越限与碰撞后使用相同回放入口。原始录制保留，限位内派生轨迹单独标记，详见[CSV 导入说明](docs/DEMONSTRATIONS.md)。
+ 
+-用户右臂 `rope.csv` 的限位内副本已完成物理复现；初次未命中，八组残差候选中找到一组有效命中，再通过两次小扰动复测。原样录制存在四号关节越限，不能将调整后的命中当作原样执行结果。数据副本位于 `data/demonstrations/`，证据和命令见 [CSV 验证结果](docs/NERO_CSV_RESULTS.md)。
++用户右臂 `rope.csv` 的限位内副本已完成物理复现；初次未命中，八组残差候选中找到一组有效命中，再通过两次小扰动复测。原样录制存在四号关节越限，不能将调整后的命中当作原样执行结果。数据副本位于 `data/demonstrations/`，证据和命令见 [CSV 验证结果](archive/legacy_whip/docs/NERO_CSV_RESULTS.md)。
+ 
+ ```text
+ ~/Workspace/rope/
+@@ -146,8 +146,8 @@
+ - https://github.com/agilexrobotics/agx_arm_urdf
+ - https://mujoco.readthedocs.io/en/latest/XMLreference.html
+ 
+-首次前甩诊断与独立时序实验见 [FIRST_FORWARD_STRIKE.md](docs/FIRST_FORWARD_STRIKE.md)。已保存名义条件下的首次远端前甩命中；属于顶边擦击，邻近时序试验未命中，尚未获得稳定命中或更好的离台效果。原场景及套取案例保持不变。
++首次前甩诊断与独立时序实验见 [FIRST_FORWARD_STRIKE.md](archive/legacy_whip/docs/FIRST_FORWARD_STRIKE.md)。已保存名义条件下的首次远端前甩命中；属于顶边擦击，邻近时序试验未命中，尚未获得稳定命中或更好的离台效果。原场景及套取案例保持不变。
+ 
+-桌边专项核查与 A/B/C 对照见 [TABLE_EDGE_INTERFERENCE.md](docs/TABLE_EDGE_INTERFERENCE.md)。上轮名义命中伴随桌边强接触；新的 C 在完整碰撞下消除了桌边有效接触，主前挥参考保持原样，首次前甩命中仍未完成。独立配置为 `configs/experiments/whip_table_edge.json`。
++桌边专项核查与 A/B/C 对照见 [TABLE_EDGE_INTERFERENCE.md](archive/legacy_whip/docs/TABLE_EDGE_INTERFERENCE.md)。上轮名义命中伴随桌边强接触；新的 C 在完整碰撞下消除了桌边有效接触，主前挥参考保持原样，首次前甩命中仍未完成。独立配置为 `archive/legacy_whip/configs/whip_table_edge.json`。
+ 
+-工具轴朝向的小角度动力学对照见 [WHIP_TOOL_AIM.md](docs/WHIP_TOOL_AIM.md)。夹爪几何前伸轴为 +Z，但当前绳柄点约束不锁定出绳方向。1.5° 绕基座转向使首甩远端距离约改善 2.1%，仍未命中，原 C 未替换。
++工具轴朝向的小角度动力学对照见 [WHIP_TOOL_AIM.md](archive/legacy_whip/docs/WHIP_TOOL_AIM.md)。夹爪几何前伸轴为 +Z，但当前绳柄点约束不锁定出绳方向。1.5° 绕基座转向使首甩远端距离约改善 2.1%，仍未命中，原 C 未替换。
+--- before/aim_whip.py
++++ after/archive/legacy_whip/aim_whip.py
+@@ -12,13 +12,13 @@
+ import numpy as np
+ 
+ from build_scene import read_scene_manifest, snapshot_scene
+-from control import RobotController
++from control import ROOT, RobotController
+ from demonstrations import reference_slopes, validate_path
+ from environment_diagnostics import EnvironmentRecorder, object_velocity
+-from first_forward_experiment import peak_reference_acceleration
++from archive.legacy_whip.first_forward_experiment import peak_reference_acceleration
+ from run_task import run_scene
+ 
+-ROOT = Path(__file__).resolve().parent
++
+ SOURCE = ROOT/'build/verification/table_edge/final/C_selected/run.scene.xml'
+ 
+ 
+--- before/analyze_aim_whip.py
++++ after/archive/legacy_whip/analyze_aim_whip.py
+@@ -7,8 +7,8 @@
+ from pathlib import Path
+ 
+ import numpy as np
+-from aim_whip import angle_degrees
+-from analyze_table_edge import summarize as edge_summary
++from archive.legacy_whip.aim_whip import angle_degrees
++from archive.legacy_whip.analyze_table_edge import summarize as edge_summary
+ 
+ 
+ def angles(vectors,goals):
+--- before/analyze_candidate3.py
++++ after/archive/legacy_whip/analyze_candidate3.py
+@@ -8,8 +8,8 @@
+ import mujoco
+ import numpy as np
+ 
+-from diagnose_candidate3 import CANDIDATE
+-from search_target_layout import write_json
++from archive.legacy_whip.diagnose_candidate3 import CANDIDATE
++from archive.legacy_whip.search_target_layout import write_json
+ 
+ 
+ def analyze(output):
+--- before/diagnose_candidate3.py
++++ after/archive/legacy_whip/diagnose_candidate3.py
+@@ -4,6 +4,8 @@
+ import argparse
+ import json
+ from pathlib import Path
++
++from control import ROOT
+ import shutil
+ import time
+ import xml.etree.ElementTree as ET
+@@ -13,11 +15,11 @@
+ 
+ from build_scene import read_scene_manifest, snapshot_scene
+ from run_task import run_scene
+-from search_target_layout import digest, evaluate, write_json
+-from table_edge_experiment import collision_matrix
++from archive.legacy_whip.search_target_layout import digest, evaluate, write_json
++from archive.legacy_whip.table_edge_experiment import collision_matrix
+ from target_search_observer import TargetSearchRecorder
+ 
+-ROOT = Path(__file__).resolve().parent
++
+ C = ROOT / 'build/verification/table_edge/final/C_selected/run.scene.xml'
+ CANDIDATE = ROOT / 'build/verification/target_layout_search/candidate_03/run.scene.xml'
+ 
+--- before/docs/FIRST_FORWARD_STRIKE.md
++++ after/archive/legacy_whip/docs/FIRST_FORWARD_STRIKE.md
+@@ -1,4 +1,6 @@
+ # 首次前甩诊断与独立实验
++
++> 历史参考：旧轨迹实验已停止，部分中间输出已裁剪；代表性案例与恢复说明见 [归档索引](../README.md)。以下结论保留其原实验语境。
+ 
+ > 后续桌边专项检查发现：本文的名义命中候选伴随强桌边接触，不能通过新增的无桌边干涉验收。旧结果作为历史证据保留；当前 A/B/C 修复、未完成的第二层命中及限制见 [TABLE_EDGE_INTERFERENCE.md](TABLE_EDGE_INTERFERENCE.md)。
+ 
+@@ -26,8 +28,8 @@
+ 
+ - `tasks/forward_strike.py`：仅测量、不施力；按固定任务窗口、世界正 X 接触前速度、首次回向锁存及远端绳段共同判断有效前甩。最后四分之一为 `rope_geom_32`～`rope_geom_42`。
+ - `run_task.py`：接触前保存速度，新增完整接触事件、2 ms 绳段位置、速度/力矩/加速度和机器人碰撞测量。原离台判据单独保留；新增 `--whip-goal forward_hit`，必须提供显式窗口，未配置时明确标记“未评价”。
+-- `first_forward_experiment.py`：只生成独立快照，分别比较末段单关节偏置、单关节时序提前和局部 Cartesian 残差。每组只改变一种参数，原始时间戳、物理 XML 和其他任务不改。
+-- `diagnose_forward_strike.py`：生成侧视图、俯视图、首次主挥曲线、完整接触时间线及机器可读的穿越数据。
++- `archive/legacy_whip/first_forward_experiment.py`：只生成独立快照，分别比较末段单关节偏置、单关节时序提前和局部 Cartesian 残差。每组只改变一种参数，原始时间戳、物理 XML 和其他任务不改。
++- `archive/legacy_whip/diagnose_forward_strike.py`：生成侧视图、俯视图、首次主挥曲线、完整接触时间线及机器可读的穿越数据。
+ 
+ 当前绳柄是 `connect` 点约束，没有夹持朝向约束。因此固定 TCP 位置只转腕，通常不能直接指定绳索出鞭方向；本轮没有修改成刚性夹持来制造效果。
+ 
+@@ -60,7 +62,7 @@
+ 
+ 当前结果是**名义条件下可重复的顶边擦击，不是稳定命中**。6.5 s 与 9 s 的名义运行在共同区间的 `qpos` 逐位相同；提前量变为 0.4520 s、0.4530 s 的两组邻近试验均未命中。进一步小幅关节偏置也没有扩大命中范围。两个邻近参数的失败不是统计成功率，但足以反对“已经稳健”的说法。木块位移、水平速度和离台效果没有改善，后续优化应明确包含命中余量与冲量，而不是只奖励擦边接触。
+ 
+-已将这一候选导出为 `build/demonstrations/nero_whip_first_forward/demo.json`，保留原轨迹并明确记录 `robustness_validated=false`。独立参数文件为 `configs/experiments/whip_first_forward.json`，检查源冻结模型哈希后再执行，不更改全局任务配置。
++已将这一候选导出为 `build/demonstrations/nero_whip_first_forward/demo.json`，保留原轨迹并明确记录 `robustness_validated=false`。独立参数文件为 `archive/legacy_whip/configs/whip_first_forward.json`，检查源冻结模型哈希后再执行，不更改全局任务配置。
+ 
+ ## 查看与复现
+ 
+@@ -76,8 +78,8 @@
+ 生成新的独立物理运行：
+ 
+ ```bash
+-python first_forward_experiment.py \
+-  --experiment-config configs/experiments/whip_first_forward.json \
++python -m archive.legacy_whip.first_forward_experiment \
++  --experiment-config archive/legacy_whip/configs/whip_first_forward.json \
+   --output-dir build/verification/first_forward_rerun
+ ```
+ 
+@@ -90,6 +92,6 @@
+   --output build/verification/first_forward_demo/run.json
+ ```
+ 
+-离线可查看 `build/verification/first_forward/first_forward_hit.html` 与 `baseline.html`。图表位于 `diagnostics/diagnostics.html`，包含侧视、俯视、TCP/绳梢高度、速度和接触事件。星号表示实际物理接触点。图中轨迹投影重叠不等于三维空间接触；命中结论来自原步长下的接触力。
++离线可查看 `build/verification/table_edge/previous_candidate_interference.html` 与 `baseline.html`。图表位于 `diagnostics/diagnostics.html`，包含侧视、俯视、TCP/绳梢高度、速度和接触事件。星号表示实际物理接触点。图中轨迹投影重叠不等于三维空间接触；命中结论来自原步长下的接触力。
+ 
+ `summary.json`、各 `run.json` 和 `pytest.txt` 保存最终证据。原始下压参考的另一次只读检查见 `archived_downward_diagnosis.json`：20 ms 采样估计首次绳梢过目标 X 平面时世界 Z 约 0.461 m、Y 约 −1.283 m，同样不能只用 TCP 高度解释未命中。
+--- before/docs/NERO_CSV_RESULTS.md
++++ after/archive/legacy_whip/docs/NERO_CSV_RESULTS.md
+@@ -1,4 +1,6 @@
+ # Nero 上位机右臂示教验证
++
++> 历史参考：旧轨迹实验已停止，部分中间输出已裁剪；代表性案例与恢复说明见 [归档索引](../README.md)。以下结论保留其原实验语境。
+ 
+ 以下为接触判据下的历史验证。2026-10-27 起抽打成功改为接触后木块水平净位移达到阈值（默认 5 mm），新速度对比另存，旧报告和成功标签保持原样。
+ 
+@@ -6,7 +8,7 @@
+ 
+ 用户提供 `/home/email/Downloads/rope.csv`，并确认录制的是机器人右臂。源文件保持不变，SHA256 为 `f484b801408338c0cd943c23b4412f0cd53e7e98a618d03e84d58a7dc8e76ce8`。
+ 
+-仓库内的精确数据副本保存在 [`data/demonstrations/nero_right_rope.csv`](../data/demonstrations/nero_right_rope.csv)，同名 JSON 保存映射与单位解释，避免仅依赖 Downloads 或可清理的 build 目录。
++仓库内的精确数据副本保存在 [`data/demonstrations/nero_right_rope.csv`](../../../data/demonstrations/nero_right_rope.csv)，同名 JSON 保存映射与单位解释，避免仅依赖 Downloads 或可清理的 build 目录。
+ 
+ - 1,028 个采样；按毫秒解释 `timestamp`，归零后长度 10.493951 秒，采样间隔中位数 10.19 ms。
+ - `j0..j6` 按弧度映射到 `right_joint1..right_joint7`，不改变关节符号或零位。
+@@ -15,13 +17,13 @@
+ 
+ ## 原样轨迹预检
+ 
+-原始记录四号关节最小为 −1.04899 rad，当前 URDF 下限为 −1.01 rad；265 个点越限，最大 2.23396°。严格导入被拒绝，见 [`import_report.json`](../build/demonstrations/nero_rope_right_original/import_report.json)。机器人原始采样路径没有发现超过 1 mm 的机器人/环境穿透；这不能抵消关节越限。
++原始记录四号关节最小为 −1.04899 rad，当前 URDF 下限为 −1.01 rad；265 个点越限，最大 2.23396°。严格导入被拒绝，见 [`import_report.json`](../../../build/demonstrations/nero_rope_right_original/import_report.json)。机器人原始采样路径没有发现超过 1 mm 的机器人/环境穿透；这不能抵消关节越限。
+ 
+ 另建测试副本，将四号关节越限部分投影到模型下限，最大改动 0.03899 rad；其余关节与所有时间戳不变。模型限位没有放宽。**以下动力学结果均属于此副本，不代表原始记录原样通过。** 后续需确认实物与模型的关节范围或零位差异。
+ 
+ ## 录制数据的控制处理
+ 
+-编码器数据包含重复保持值。直接二次微分并作为逆动力学加速度前馈，会造成持续限幅。机器人独立诊断（4.2 秒）中，原设置最大跟踪误差 27.50°；关闭该加速度前馈后为 0.54°。该诊断只隔离控制问题，不是绳索任务验收，见 [`controller_diagnostic.json`](../build/verification/nero_csv/controller_diagnostic.json)。
++编码器数据包含重复保持值。直接二次微分并作为逆动力学加速度前馈，会造成持续限幅。机器人独立诊断（4.2 秒）中，原设置最大跟踪误差 27.50°；关闭该加速度前馈后为 0.54°。该诊断只隔离控制问题，不是绳索任务验收，见 [`controller_diagnostic.json`](../../../build/verification/nero_csv/controller_diagnostic.json)。
+ 
+ CSV 导入因此使用连续速度 PCHIP 位置参考、PD 与速度参考、重力/科氏力补偿。仿真力矩上限仍为 20 N·m，其他有效性门槛不变。原脚本基线继续使用原控制配置。
+ 
+@@ -40,7 +42,7 @@
+ | 绳段最前端 x | 0.679 m；木块近侧面 x=0.86 m |
+ | 记录 | 575 帧，完整覆盖运行，未在 500 帧截断 |
+ 
+-报告见 [`run.json`](../build/demonstrations/nero_rope_right_gravity/run.json)，可视回放见 [`baseline.html`](../build/verification/nero_csv/baseline.html)。之前保留的 `nero_rope_right_projected/run.json` 是加速度前馈导致的 3.82 秒失败诊断，不是完整基线。
++报告见 [`run.json`](../../../build/demonstrations/nero_rope_right_gravity/run.json)，可视回放见 [`baseline.html`](../../../build/verification/nero_csv/baseline.html)。之前保留的 `nero_rope_right_projected/run.json` 是加速度前馈导致的 3.82 秒失败诊断，不是完整基线。
+ 
+ 在项目根目录打开 MuJoCo 状态回放：
+ 
+@@ -51,7 +53,7 @@
+ 
+ ## 按计划推进残差探索
+ 
+-`refine_demonstration.py` 围绕限位内基线进行有限残差探索。首姿保持一致，沿用相同绳子、目标、控制和失败检查，不移动木块。每个候选都重新检查限位、解析峰值速度及路径碰撞；保存命中和失败样本。
++`archive/legacy_whip/refine_demonstration.py` 围绕限位内基线进行有限残差探索。首姿保持一致，沿用相同绳子、目标、控制和失败检查，不移动木块。每个候选都重新检查限位、解析峰值速度及路径碰撞；保存命中和失败样本。
+ 
+ | 第一轮候选 | 数值有效 / 命中 | 最近绳段中心到木块中心距离 |
+ | --- | --- | --- |
+@@ -62,7 +64,7 @@
+ 第二轮尝试一号关节 +0.50/+0.55 rad 和用时 72%/75%，三个候选均有效但未命中；最近距离改善到 8.02 cm。随后用二号关节 −0.04/−0.08 rad 做两组横向对准检查。所有残差均在录制准备段后平滑加入，随后保持；它们属于改动后的动作，不能当作原样示教。+0.50 rad 相当于 +28.65°，并非微小角度修正。
+ 
+ ```bash
+-python refine_demonstration.py \
++python -m archive.legacy_whip.refine_demonstration \
+   --demonstration build/demonstrations/nero_rope_right_gravity/demo.json \
+   --output-dir build/verification/my_nero_residual_search --workers 2
+ ```
+@@ -73,13 +75,13 @@
+ 
+ 该次运行记录到绳块接触冲量 0.1310 N·s、接触时长 0.1022 秒、木块位移约 5.99 mm；无机器人直接碰块。最大关节速度 4.102 rad/s、跟踪误差 2.099°、绳端约束误差 2.030 mm、穿透 1.090 mm。首次命中约在 8.430 秒，处于末姿保持阶段，绳子仍在继续运动。位移与冲量仅对应保存的观察窗口，不能当作最终静止位移或强力击飞证明。
+ 
+-报告见 [`run.json`](../build/verification/nero_csv/lateral_search/joint2_m008/run.json)，[命中回放](../build/verification/nero_csv/refined_hit.html)。MuJoCo 原生回放：
++报告见 [`run.json`](../../../build/verification/nero_csv/lateral_search/joint2_m008/run.json)，[命中回放](../../../build/verification/nero_csv/refined_hit.html)。MuJoCo 原生回放：
+ 
+ ```bash
+ python replay_task.py --report build/verification/nero_csv/lateral_search/joint2_m008/run.json --loop
+ ```
+ 
+-该动作再完成两次 ±0.1° 初始关节扰动复测，两次均数值有效并命中。连同零扰动试验为 **3 次试验、3 次命中**；接触冲量为 0.1310、0.1340、0.1453 N·s，观察窗口内木块位移约 6.0、13.7、18.3 mm，均无机械臂直接碰块。小样本不能当作正式稳定成功率。汇总见 [`summary.json`](../build/verification/nero_csv/summary.json)。
++该动作再完成两次 ±0.1° 初始关节扰动复测，两次均数值有效并命中。连同零扰动试验为 **3 次试验、3 次命中**；接触冲量为 0.1310、0.1340、0.1453 N·s，观察窗口内木块位移约 6.0、13.7、18.3 mm，均无机械臂直接碰块。小样本不能当作正式稳定成功率。汇总见 [`summary.json`](../../../build/verification/nero_csv/summary.json)。
+ 
+ 原始脚本基线仍保留作为对照；启动这个右臂派生动作的物理仿真时需显式选择：
+ 
+@@ -93,6 +95,6 @@
+ 
+ ## 数据与验证状态
+ 
+-完整回归 **80 项通过**，日志为 `build/verification/nero_csv/pytest.txt`。已检查 11 次有效完整运行的状态有限性、时间单调性、场景哈希、完整记录覆盖和运行源码哈希。它们包括 9 种动作及最佳动作的两次扰动复测，详见 [`dataset_index.json`](../build/verification/nero_csv/dataset_index.json)。首次错误加速度前馈的失败诊断单独保留，不作为有效训练回合。
++完整回归 **80 项通过**，日志为 `build/verification/nero_csv/pytest.txt`。已检查 11 次有效完整运行的状态有限性、时间单调性、场景哈希、完整记录覆盖和运行源码哈希。它们包括 9 种动作及最佳动作的两次扰动复测，详见 [`dataset_index.json`](../../../build/verification/nero_csv/dataset_index.json)。首次错误加速度前馈的失败诊断单独保留，不作为有效训练回合。
+ 
+ 目前完成了“真实示教输入—限位检查—物理复现—残差参数探索—小样本复测”。没有创建独立训练/验证划分或训练策略网络。所有数据来自同一原始示教和同一材料场景，不能随机拆分相近帧来宣称泛化能力。下一阶段需要核实录制时的绳子与初态、处理原始四号关节范围差异，再扩展独立动作/目标条件和重复试验；三种材料完整比较、数值收敛与实物标定仍未完成。
+--- before/docs/TABLE_EDGE_INTERFERENCE.md
++++ after/archive/legacy_whip/docs/TABLE_EDGE_INTERFERENCE.md
+@@ -1,4 +1,6 @@
+ # 挥鞭蓄势中的桌边干涉：A/B/C 对照
++
++> 历史参考：旧轨迹实验已停止，部分中间输出已裁剪；代表性案例与恢复说明见 [归档索引](../README.md)。以下结论保留其原实验语境。
+ 
+ ## 结论与验收范围
+ 
+@@ -53,7 +55,7 @@
+ 
+ ## C 的最小修正及对照
+ 
+-`table_edge_experiment.py:55` 对右臂关节 2 添加有限时长的 −0.30 rad 偏置：1.3～1.9 s 平滑施加，保持至 4.65 s，再于 5.15 s 前平滑撤回。它使蓄势向内、向上旋转，初始姿态和另外六个右臂关节不变。**5.2 s 后全部关节参考与 PCHIP 斜率均与 A 逐位相同。** 没有整体抬高整条轨迹，也没有修改抽打终点。
++`archive/legacy_whip/table_edge_experiment.py:55` 对右臂关节 2 添加有限时长的 −0.30 rad 偏置：1.3～1.9 s 平滑施加，保持至 4.65 s，再于 5.15 s 前平滑撤回。它使蓄势向内、向上旋转，初始姿态和另外六个右臂关节不变。**5.2 s 后全部关节参考与 PCHIP 斜率均与 A 逐位相同。** 没有整体抬高整条轨迹，也没有修改抽打终点。
+ 
+ 例如 1.9 s 的实际 TCP 从约 `(-0.0062, -0.9910, 1.0513)` 调整至 `(-0.0070, -0.9461, 1.2916) m`；3.5 s 时向内约 15 cm。最大 TCP 高度增加发生在蓄势段，后续主挥参考保持原样。
+ 
+@@ -81,7 +83,7 @@
+ 
+ ## 补充初始构型与对齐探针
+ 
+-`table_edge_layout.py` 只修改 t=0 的绳索 keyframe，保持机器人、木块初始状态及所有材料/质量/长度/约束不变。没有在仿真中途重置状态。直绳相对世界 +Y 的 0°/15°/30°/45° 布置分别做了预检和动力学验证；0° 因初始绳索穿入支架底座约 3.42 mm 被拒绝，没有放宽检查。有效布置的初始绳梢距桌面 1 mm，并从零初速自然运动。
++`archive/legacy_whip/table_edge_layout.py` 只修改 t=0 的绳索 keyframe，保持机器人、木块初始状态及所有材料/质量/长度/约束不变。没有在仿真中途重置状态。直绳相对世界 +Y 的 0°/15°/30°/45° 布置分别做了预检和动力学验证；0° 因初始绳索穿入支架底座约 3.42 mm 被拒绝，没有放宽检查。有效布置的初始绳梢距桌面 1 mm，并从零初速自然运动。
+ 
+ 15° 布置可将桌棱最小间隙进一步增加到约 25.76 mm，但仍未首次命中。其后单独比较关节 2 的末段时序提前及关节 1 的局部俯仰偏置；这些无桌边接触的候选也未完成第二层。一次实际远端最近通过高度约 0.532 m，低于木块底面 0.650 m，因此局部俯仰对照依据的是实测绳段轨迹，而非只看 TCP。没有把未命中候选、初始穿透或回扫接触改写成成功。
+ 
+@@ -101,8 +103,8 @@
+ 
+ - `environment_diagnostics.py:119`：原生求解后的接触点、法向/切向力、环境 body/geom 分类；在独立数据对象中计算目标 FK，不改变动力学。
+ - `run_task.py:293`：保存步前状态并调用可选观察器；B 通过 `diagnostic_only` 永远不能宣称任务成功。
+-- `analyze_table_edge.py`：接触脉冲、脱离状态、有限桌棱与真实胶囊间隙、两层验收及对照图。
+-- `configs/experiments/whip_table_edge.json`：独立 A/B/C 配置，先校验源快照哈希。
++- `archive/legacy_whip/analyze_table_edge.py`：接触脉冲、脱离状态、有限桌棱与真实胶囊间隙、两层验收及对照图。
++- `archive/legacy_whip/configs/whip_table_edge.json`：独立 A/B/C 配置，先校验源快照哈希。
+ - `build/demonstrations/nero_whip_edge_clearance/demo.json`：可继续导入的 C 参考，明确记录第一层通过、首次命中未通过。
+ 
+ 每组 `run.environment.npz` 含 `time`、`target_q`、`actual_q`、`planned_tcp`、`actual_tcp`、`planned_elbow`、`actual_elbow`、`actual_torque`、`rope_positions`、`tip`、`tip_velocity` 等；关节列顺序为右臂 1～7。原生逐点力在 `run.environment_contacts.csv.gz`，木块接触在原 `run.json` 的 `metrics.contact_events`。物体、支架及匿名机器人碰撞几何均有可追溯名称或 body/geom 编号。
+@@ -111,8 +113,8 @@
+ 
+ ```bash
+ conda activate nero_env
+-python table_edge_experiment.py \
+-  --experiment-config configs/experiments/whip_table_edge.json --experiment C \
++python -m archive.legacy_whip.table_edge_experiment \
++  --experiment-config archive/legacy_whip/configs/whip_table_edge.json --experiment C \
+   --output-dir build/verification/table_edge_rerun/C
+ ```
+ 
+--- before/docs/TARGET_LAYOUT_SEARCH.md
++++ after/archive/legacy_whip/docs/TARGET_LAYOUT_SEARCH.md
+@@ -1,4 +1,6 @@
+ # 固定 C 动作的目标位置搜索
++
++> 历史参考：旧轨迹实验已停止，部分中间输出已裁剪；代表性案例与恢复说明见 [归档索引](../README.md)。以下结论保留其原实验语境。
+ 
+ 本轮不修改关节动作、TCP 或末端朝向。原始 C 为
+ `build/verification/table_edge/final/C_selected/run.scene.xml`，动作在同目录的
+@@ -26,12 +28,12 @@
+ 
+ 完整候选坐标、接触速度/绳段/冲量、否决理由、三维轨迹图与回放见：
+ 
+-- [完整报告](../build/verification/target_layout_search/REPORT.md)
+-- [机器可读汇总](../build/verification/target_layout_search/summary.json)
+-- [接触审计](../build/verification/target_layout_search/contact_audit.json)
+-- [不变量核对](../build/verification/target_layout_search/invariant_audit.json)
+-- [三维轨迹与候选图](../build/verification/target_layout_search/trajectory_and_candidates.png)
+-- [候选 3 诊断回放，非成功基线](../build/verification/target_layout_search/rejected_candidate_03_replay.html)
++- [完整报告](../../../build/verification/target_layout_search/REPORT.md)
++- [机器可读汇总](../../../build/verification/target_layout_search/summary.json)
++- [接触审计](../../../build/verification/target_layout_search/contact_audit.json)
++- [不变量核对](../../../build/verification/target_layout_search/invariant_audit.json)
++- [三维轨迹与候选图](../../../build/verification/target_layout_search/trajectory_and_candidates.png)
++- [候选 3 诊断回放，非成功基线](../../../build/verification/target_layout_search/rejected_candidate_03_replay.html)
+ 
+ `baseline/run.distal.npz` 和 `first_forward_distal.csv.gz` 保存首次前甩远端段
+ 32–42 的轴起点、中心、轴终点三维位置及材料点速度，2 ms 采样。
+@@ -42,10 +44,10 @@
+ 
+ ```bash
+ conda activate nero_env
+-python search_target_layout.py \
+-  --experiment-config configs/experiments/whip_target_layout.json \
++python -m archive.legacy_whip.search_target_layout \
++  --experiment-config archive/legacy_whip/configs/whip_target_layout.json \
+   --output-dir build/verification/target_layout_rerun
+-python report_target_layout.py build/verification/target_layout_rerun
++python -m archive.legacy_whip.report_target_layout build/verification/target_layout_rerun
+ ```
+ 
+ 查看诊断候选保存状态，不重新求解动力学：
+--- before/docs/WHIP_60MM_RESULTS.md
++++ after/archive/legacy_whip/docs/WHIP_60MM_RESULTS.md
+@@ -1,4 +1,6 @@
+ # 60 mm 木块：保持原动作的抽打复跑
++
++> 历史参考：旧轨迹实验已停止，部分中间输出已裁剪；代表性案例与恢复说明见 [归档索引](../README.md)。以下结论保留其原实验语境。
+ 
+ ## 条件变更
+ 
+@@ -38,7 +40,7 @@
+ - 测试：`build/verification/whip_60mm/pytest.txt`。
+ - 首轮：`build/verification/whip_60mm/first_pass_summary.json`。
+ 
+-旧冻结场景不会自动变成 60 mm；`resize_whip_target.py` 用于从冻结抽打场景生成同密度目标副本，保留动作与绳索初态。旧示教、CSV 和原模型均未覆盖。
++旧冻结场景不会自动变成 60 mm；`archive/legacy_whip/resize_whip_target.py` 用于从冻结抽打场景生成同密度目标副本，保留动作与绳索初态。旧示教、CSV 和原模型均未覆盖。
+ 
+ 在项目根目录查看位移最大的右臂试验：
+ 
+--- before/docs/WHIP_DISPLACEMENT_RESULTS.md
++++ after/archive/legacy_whip/docs/WHIP_DISPLACEMENT_RESULTS.md
+@@ -1,4 +1,6 @@
+ # 抽打位移判据与提速试验（2026-10-27）
++
++> 历史参考：旧轨迹实验已停止，部分中间输出已裁剪；代表性案例与恢复说明见 [归档索引](../README.md)。以下结论保留其原实验语境。
+ 
+ ## 判定与速度定义
+ 
+@@ -32,9 +34,9 @@
+ 
+ 本轮共八组运行，七组数值有效且完整结束，只有原速度对照通过位移标准。当前保留原速度作为已经验证的位移方案；较快动作需要进一步联合优化，不能直接用更大速度倍率替换。
+ 
+-回归 **98 项通过**。机器可读结果见 [`summary.json`](../build/verification/displacement_speed/summary.json)，日志见 `build/verification/displacement_speed/pytest.txt`。本轮同时核对了运行源码哈希、状态有限性、场景记录对应关系和判定条件；旧接触判据报告未改写。
++回归 **98 项通过**。机器可读结果见 [`summary.json`](../../../build/verification/displacement_speed/summary.json)，日志见 `build/verification/displacement_speed/pytest.txt`。本轮同时核对了运行源码哈希、状态有限性、场景记录对应关系和判定条件；旧接触判据报告未改写。
+ 
+-可查看[原速度通过位移判据的回放](../build/verification/displacement_speed/base.html)和[提速 2% 接触但位移不足的回放](../build/verification/displacement_speed/faster_102.html)。
++可查看[原速度通过位移判据的回放](../../../build/verification/displacement_speed/base.html)和[提速 2% 接触但位移不足的回放](../../../build/verification/displacement_speed/faster_102.html)。
+ 
+ ## 运行和复现
+ 
+@@ -51,7 +53,7 @@
+ 三组对准试验使用同一上位机导入基线重新生成，可以复现：
+ 
+ ```bash
+-python refine_demonstration.py \
++python -m archive.legacy_whip.refine_demonstration \
+   --demonstration build/demonstrations/nero_rope_right_gravity/demo.json \
+   --family speed_alignment --workers 2 \
+   --output-dir build/verification/my_displacement_alignment
+--- before/docs/WHIP_DOWNWARD_TCP.md
++++ after/archive/legacy_whip/docs/WHIP_DOWNWARD_TCP.md
+@@ -1,4 +1,6 @@
+ # 右臂末端下压对照
++
++> 历史参考：旧轨迹实验已停止，部分中间输出已裁剪；代表性案例与恢复说明见 [归档索引](../README.md)。以下结论保留其原实验语境。
+ 
+ ## 范围与结论
+ 
+@@ -21,7 +23,7 @@
+ 
+ ## 其他已保存对照
+ 
+-- `lower_whip.py` 用 IK 对原右臂参考的后段施加 2/4/6 cm 竖直下移，保持时间与物理场景不变。三组均可执行、可接触，但首次接触仍为回扫，最大位移分别约 4.123/0.699/1.418 mm。
++- `archive/legacy_whip/lower_whip.py` 用 IK 对原右臂参考的后段施加 2/4/6 cm 竖直下移，保持时间与物理场景不变。三组均可执行、可接触，但首次接触仍为回扫，最大位移分别约 4.123/0.699/1.418 mm。
+ - 将竖直下移提前的候选有位置未通过 IK，保留预检失败记录，没有放宽关节位置限制或 IK 容差使其通过。
+ - 另比较了右臂新 IK 下挥走廊、增加 2 cm 前伸及小幅时长调整，以及默认左臂下挥对照。完整运行的这些候选均未命中。新 IK 走廊不是原 CSV 回放；其“下压量”相对自身基准计算，不能直接当作相对原示教的下降量。
+ - 0.25 s 的两个挥动候选超过原 5 rad/s 参考速度上限，已拒绝；改为 0.26 s 后保留该上限重新运行，仍未命中。
+--- before/docs/WHIP_TOOL_AIM.md
++++ after/archive/legacy_whip/docs/WHIP_TOOL_AIM.md
+@@ -1,4 +1,6 @@
+ # 末端工具轴朝向的首甩对照
++
++> 历史参考：旧轨迹实验已停止，部分中间输出已裁剪；代表性案例与恢复说明见 [归档索引](../README.md)。以下结论保留其原实验语境。
+ 
+ ## 本轮结果
+ 
+@@ -75,10 +77,10 @@
+ 
+ ## 文件、图表和复现
+ 
+-- `aim_whip.py`：审计工具轴；有界朝向 IK；原生距离、工具姿态及关节越界观察器。复用原控制器、`RopePhysics`、场景和环境接触记录器。
+-- `run_aim_experiment.py`：校验 C 的 XML **和完整 manifest 哈希**，运行独立角度对照。
+-- `analyze_aim_whip.py`：生成实际夹角、最小距离、碰撞门限、俯视图和侧视图。
+-- `configs/experiments/whip_tool_aim_comparison.json`：正式小角度对照；`whip_tool_aim_selected.json`：0° 与最佳 1.5° 的复现。
++- `archive/legacy_whip/aim_whip.py`：审计工具轴；有界朝向 IK；原生距离、工具姿态及关节越界观察器。复用原控制器、`RopePhysics`、场景和环境接触记录器。
++- `archive/legacy_whip/run_aim_experiment.py`：校验 C 的 XML **和完整 manifest 哈希**，运行独立角度对照。
++- `archive/legacy_whip/analyze_aim_whip.py`：生成实际夹角、最小距离、碰撞门限、俯视图和侧视图。
++- `archive/legacy_whip/configs/whip_tool_aim_comparison.json`：正式小角度对照；`whip_tool_aim_selected.json`：0° 与最佳 1.5° 的复现。
+ - `build/verification/whip_aim/summary.json`：模型、材料、求解器、初始状态和蓄势不变量检查，以及所有预检失败。
+ 
+ 查看俯视、侧视、工具轴箭头及距离曲线：`build/verification/whip_aim/diagnostics/diagnostics.html`。含碰臂的 3° 对照另放 `diagnostics_excluded/`，明确标记未通过，未替换 C。
+@@ -87,8 +89,8 @@
+ 
+ ```bash
+ conda activate nero_env
+-python run_aim_experiment.py \
+-  --config configs/experiments/whip_tool_aim_selected.json \
++python -m archive.legacy_whip.run_aim_experiment \
++  --config archive/legacy_whip/configs/whip_tool_aim_selected.json \
+   --output-dir build/verification/whip_aim_rerun --workers 2
+ ```
+ 
+--- before/first_forward_experiment.py
++++ after/archive/legacy_whip/first_forward_experiment.py
+@@ -8,7 +8,7 @@
+ import numpy as np
+ import mujoco
+ from build_scene import snapshot_scene, read_scene_manifest
+-from control import RobotController
++from control import ROOT, RobotController
+ from demonstrations import reference_slopes, validate_path, sample_reference
+ from run_task import run_scene
+ from tasks.common import ik_position
+@@ -141,7 +141,7 @@
+         config=json.loads(args.experiment_config.read_text())
+         if config.get('schema_version')!=1 or config.get('goal')!='first_forward_distal_hit':
+             parser.error('Unsupported experiment config')
+-        source=Path(__file__).resolve().parent/config['source_scene']
++        source=ROOT/config['source_scene']
+         if hashlib.sha256(source.read_bytes()).hexdigest()!=config['source_scene_sha256']:
+             parser.error('Experiment baseline changed')
+         motion=config['motion']
+--- before/report_target_layout.py
++++ after/archive/legacy_whip/report_target_layout.py
+@@ -8,6 +8,8 @@
+ import html
+ import json
+ from pathlib import Path
++
++from control import ROOT
+ 
+ import numpy as np
+ 
+@@ -134,7 +136,7 @@
+         '没有通过安全门槛的原始接触不构成无异常干涉的动态成功基线。本轮停止于测得的受支撑工作区与固定预算；没有扩大范围、改变动作或物理参数。该结果不是对任意目标布置均不可行的数学证明。', '',
+         f"原 C 的新旧保存状态逐位一致：qpos={invariants['passive_baseline_qpos_bitwise_equal']}，qvel={invariants['passive_baseline_qvel_bitwise_equal']}。所有候选在 3.1 秒以前的非木块保存状态逐位一致：{all(x['preparation_saved_states_through_3_1s_bitwise_equal'] for x in invariants['candidate_audits'])}。该区间覆盖原有越限及首次碰臂事件；核对结果在 `invariant_audit.json`。", '',
+         '## 数据与回放','',
+-        '- `experiment.json` / `configs/experiments/whip_target_layout.json`：独立配置，校验源 XML 与包含 C 关节参考的 manifest 两份 SHA-256。',
++        '- `experiment.json` / `archive/legacy_whip/configs/whip_target_layout.json`：独立配置，校验源 XML 与包含 C 关节参考的 manifest 两份 SHA-256。',
+         '- `baseline/run.distal.npz`：时间、远端段编号、轴起点/中心/终点三维位置和材料点速度，2 ms 采样。',
+         '- `first_forward_distal.csv.gz`：相同三维位置与速度的逐点 CSV 导出。',
+         '- `candidate_*/target.scene.xml` / `.json`：目标位置场景；`run.json`：完整命中与安全结果；`run.npz`：保存状态回放。',
+@@ -142,13 +144,13 @@
+         '- `summary.json` / `results.json` / `proposals.json`：可机读的选择、否决与停止原因。',
+         '- `trajectory_and_candidates.png`：实测三维远端轨迹、候选、速度与桌棱间隙。', '',
+         '复现：', '', '```bash',
+-        'python search_target_layout.py --experiment-config configs/experiments/whip_target_layout.json --output-dir build/verification/target_layout_rerun',
++        'python -m archive.legacy_whip.search_target_layout --experiment-config archive/legacy_whip/configs/whip_target_layout.json --output-dir build/verification/target_layout_rerun',
+         '```','']
+     best=summary['best_feasible'] or summary['best_rejected_diagnostic']
+     if best:
+         label='最优可行候选' if best['feasible'] else '被拒绝的诊断回放候选（不是成功基线）'
+         lines += [f"{label}：候选 {best['candidate_index']}。",'', '```bash',
+-            f"python replay_task.py --report {Path(best['report']).relative_to(Path(__file__).resolve().parent)} --speed 0.25 --loop",'```','']
++            f"python replay_task.py --report {Path(best['report']).relative_to(ROOT)} --speed 0.25 --loop",'```','']
+     note='\n'.join(lines)
+     (directory/'REPORT.md').write_text(note)
+     rows=''.join('<p>'+html.escape(line)+'</p>' for line in lines)
+--- before/run_aim_experiment.py
++++ after/archive/legacy_whip/run_aim_experiment.py
+@@ -7,11 +7,11 @@
+ import json
+ from pathlib import Path
+ 
+-from aim_whip import AimRecorder,generate
++from control import ROOT
++
++from archive.legacy_whip.aim_whip import AimRecorder,generate
+ from run_task import run_scene
+-from analyze_aim_whip import summarize
+-
+-ROOT=Path(__file__).resolve().parent
++from archive.legacy_whip.analyze_aim_whip import summarize
+ 
+ 
+ def trial(job):
+@@ -20,7 +20,7 @@
+     try:
+         scene=generate(source,directory/'candidate',degrees,family,tuple(rise),tuple(fall))
+         result=run_scene(scene,directory/'run.json',duration=9.,record_frames=True,whip_goal='forward_hit',observer_factory=AimRecorder)
+-        result['aim_source_sha256']=hashlib.sha256((ROOT/'aim_whip.py').read_bytes()).hexdigest()
++        result['aim_source_sha256']=hashlib.sha256(Path(__file__).with_name('aim_whip.py').read_bytes()).hexdigest()
+         (directory/'run.json').write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
+         return dict(report=str((directory/'run.json').resolve()),completed=result['completed'],numerically_valid=result['numerically_valid'])
+     except (ValueError,RuntimeError) as exc:
+--- before/search_target_layout.py
++++ after/archive/legacy_whip/search_target_layout.py
+@@ -6,6 +6,8 @@
+ import hashlib
+ import json
+ from pathlib import Path
++
++from control import ROOT
+ import xml.etree.ElementTree as ET
+ 
+ import mujoco
+@@ -14,8 +16,6 @@
+ from build_scene import read_scene_manifest, snapshot_scene
+ from run_task import run_scene
+ from target_search_observer import TargetSearchRecorder
+-
+-ROOT = Path(__file__).resolve().parent
+ 
+ 
+ def digest(path):
+@@ -192,7 +192,7 @@
+     preserved = digest(source)==config['source_scene_sha256'] and digest(source.with_suffix('.json'))==config['source_manifest_sha256']
+     summary = dict(source_scene=str(source),source_preserved=preserved,
+         source_xml_sha256=digest(source),source_manifest_sha256=digest(source.with_suffix('.json')),
+-        source_code_sha256={p:digest(ROOT/p) for p in ['search_target_layout.py','target_search_observer.py','run_task.py','environment_diagnostics.py']},
++        source_code_sha256={p:digest(ROOT/p) for p in ['archive/legacy_whip/search_target_layout.py','target_search_observer.py','run_task.py','environment_diagnostics.py']},
+         baseline=evaluate(baseline),search_policy=policy,maximum_candidates=config['search']['maximum_candidates'],
+         tested_candidates=len(results),candidates=results,best_feasible=best,repeat=repeated,
+         success_baseline=bool(best and repeated['feasible'] and repeated['qpos_bitwise_equal']),
+@@ -205,7 +205,7 @@
+ 
+ def main():
+     parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument('--experiment-config',type=Path,default=ROOT/'configs/experiments/whip_target_layout.json')
++    parser.add_argument('--experiment-config',type=Path,default=ROOT/'archive/legacy_whip/configs/whip_target_layout.json')
+     parser.add_argument('--output-dir',type=Path,required=True)
+     args = parser.parse_args()
+     summary = run(args.experiment_config,args.output_dir)
+--- before/table_edge_experiment.py
++++ after/archive/legacy_whip/table_edge_experiment.py
+@@ -12,11 +12,11 @@
+ from build_scene import snapshot_scene, read_scene_manifest
+ from environment_diagnostics import EnvironmentRecorder
+ from run_task import run_scene
+-from control import RobotController
++from control import ROOT, RobotController
+ from demonstrations import reference_slopes, validate_path
+-from first_forward_experiment import peak_reference_acceleration
++from archive.legacy_whip.first_forward_experiment import peak_reference_acceleration
+ 
+-ROOT = Path(__file__).resolve().parent
++
+ ORIGINAL = ROOT/'build/verification/first_forward/final/baseline/run.scene.xml'
+ CURRENT = ROOT/'build/verification/first_forward/final/selected/run.scene.xml'
+ 
+@@ -121,7 +121,7 @@
+     report['observer_source_sha256']=observer_hash
+     report['experiment_driver_source_sha256']=driver_hash
+     (directory/'run.json').write_text(json.dumps(report,indent=2,allow_nan=False)+'\n')
+-    from analyze_table_edge import summarize
++    from archive.legacy_whip.analyze_table_edge import summarize
+     analysis=summarize(directory/'run.json')
+     report['underlying_motion_task_success']=report['task_success']
+     report['underlying_motion_outcome']=report['outcome']
+--- before/table_edge_layout.py
++++ after/archive/legacy_whip/table_edge_layout.py
+@@ -11,7 +11,7 @@
+ from build_scene import snapshot_scene,read_scene_manifest
+ from control import contact_pairs
+ from rope_model import rotation_x
+-from table_edge_experiment import experiment
++from archive.legacy_whip.table_edge_experiment import experiment
+ 
+ 
+ def initial_layout(source,output,angle_degrees):
+--- before/docs/MEASURED_LAYOUT.md
++++ after/docs/MEASURED_LAYOUT.md
+@@ -35,6 +35,6 @@
+ 
+ 最初使用 20×20 cm 顶面时，三种试验绳长均未命中；轨迹排查发现垫台前沿挡绳。缩窄支撑面后，实测布局的尼龙绳已通过 20 次扰动命中，三材料各 3 次复测全部命中。详细状态和剩余限制见 [任务进展](TASK_PROGRESS.md)，旧报告保留作失败记录，不能与新结果混用。
+ 
+-本轮证据位于 [`build/verification/measured_mount/`](../build/verification/measured_mount/)，几何数据见 [geometry.json](../build/verification/measured_mount/geometry.json)，动作结果见 [whip_nylon.json](../build/verification/measured_mount/whip_nylon.json)。[旧布局命中记录](VERIFICATION.md)只对应其冻结快照。
++本轮证据位于 [`build/verification/measured_mount/`](../build/verification/measured_mount)，几何数据见 [geometry.json](../build/verification/measured_mount/geometry.json)，动作结果见 [whip_nylon.json](../build/verification/measured_mount/whip_nylon.json)。[旧布局命中记录](VERIFICATION.md)只对应其冻结快照。
+ 
+ 启动可视化：`python run_task.py`；查看纯机器人保持：`python run_demo.py --mode hold --duration 10`。无桌面环境使用 `--headless`。
+--- before/docs/PARAMETRIC_WHIP_PLAN.md
++++ after/docs/PARAMETRIC_WHIP_PLAN.md
+@@ -70,7 +70,7 @@
+ 
+ 生成顺序：原初态 → 安全抬起/内收准备 → 后摆 → 前挥通过点 → 减速 → 保持。先构建满足前置约束的关键姿态种子；它不是保留 C 违规前缀。对 TCP 曲线和工具轴方向密采样，以上一解作 IK 初值、固定肘部偏好并拒绝跳支，再生成关节 PCHIP。检查关节插值后的 FK 路径，而非只验关键姿态；速度过大时重定时或拒绝。PCHIP 可连续穿过关键点；现有逐关键点停顿的 quintic 模式不适合直接拼成主挥。
+ 
+-现有 `tasks/common.py:ik_position` 支持位置与单工具轴方向，并非完整三轴姿态 IK；`aim_whip.py:solve_axis_pose` 有冗余偏好可参考，但不能照搬其贴限位裁剪。腕部相位先移动一条固定、平滑的工具轴动作曲线，再经 IK 求关节，不假定 J6/J7 单关节等同腕部空间动作。抓持是 connect 点约束，未锁定绳的方向，工具 +Z 不能当作绳的出射方向。
++现有 `tasks/common.py:ik_position` 支持位置与单工具轴方向，并非完整三轴姿态 IK；`archive/legacy_whip/aim_whip.py:solve_axis_pose` 有冗余偏好可参考，但不能照搬其贴限位裁剪。腕部相位先移动一条固定、平滑的工具轴动作曲线，再经 IK 求关节，不假定 J6/J7 单关节等同腕部空间动作。抓持是 connect 点约束，未锁定绳的方向，工具 +Z 不能当作绳的出射方向。
+ 
+ ## 4. 可行性与自动测量
+ 
+@@ -80,7 +80,7 @@
+ 2. 动力学每 0.2 ms 检查实际限位、有效绳臂/小台/支架/地面/桌棱接触和机器人环境接触；任何违规均不得成为最优可行解。正常准备段桌面支撑可按现规则保留，前挥阶段禁止桌面干涉。保留原抓持排除项，不新增近端绳段免检。
+ 3. 桌棱距离复用有限线段—胶囊精确间隙，筛选阶段保留安全裕量，最终原生步长复核；2 ms 采样间隙不是连续无碰撞证明。正式全过程开启碰撞，禁碰场景直接拒绝进入优化器。
+ 4. 固定评估方向为原任务世界 +X，不能让 `yaw` 同时改变评分方向。首次前甩窗口来自生成器阶段及有限固定尾段，使用现有逐绳段回向锁存；阶段间提前接触、回甩接触另列，不计首次命中。
+-5. **最小距离**：对远端段 32–42，逐原生步计算胶囊与木块 OBB 表面间隙，复用 `aim_whip.py:capsule_box_distance`，限定首次前甩且未回向区间。记录最小值、时刻、绳段和见证点；其负值只表示重叠，不表示真实穿透深度。禁止用当前 20 ms 全绳中心到木块中心指标替代。
++5. **最小距离**：对远端段 32–42，逐原生步计算胶囊与木块 OBB 表面间隙，复用 `archive/legacy_whip/aim_whip.py:capsule_box_distance`，限定首次前甩且未回向区间。记录最小值、时刻、绳段和见证点；其负值只表示重叠，不表示真实穿透深度。禁止用当前 20 ms 全绳中心到木块中心指标替代。
+ 6. **接触速度**：首次有效接触前保存 `qvel`，在该接触点用 Jacobian 计算绳和木块材料点速度；输出世界速度、相对速度、入射法向速度及 +X 投影。使用碰前速度，避免反弹污染。
+ 7. **有效水平冲量**：`mj_contactForce` 经接触坐标系转世界坐标，按 geom1/geom2 确认作用在木块上的力。只积分首次合格远端接触簇，得到 `Jxy = sum(Fcube_xy * dt)`，另报 `J_effective = max(0, Jxy · dxy)`，`dxy=(1,0)`。先做有符号积分再截断，不逐步只取正值；同时保留横向分量、法向冲量及木块水平动量变化。小台支撑/摩擦存在，不能把木块总动量变化等同绳索冲量。
+ 
+@@ -106,22 +106,22 @@
+ | 模块 | 下一阶段计划 |
+ |---|---|
+ | 新 `parametric_whip.py`、独立实验 JSON | 6 维参数、关键姿态、连续 IK、重定时、冻结导出 |
+-| `tasks/common.py`、`aim_whip.py` | 复用 FK/Jacobian、轴约束 IK 与胶囊—OBB 距离；补充裕量及连续解策略 |
++| `tasks/common.py`、`archive/legacy_whip/aim_whip.py` | 复用 FK/Jacobian、轴约束 IK 与胶囊—OBB 距离；补充裕量及连续解策略 |
+ | `demonstrations.py`、`tasks/whip.py` | 复用 PCHIP 与 manifest 轨迹入口；验证插值后全路径及端点保持 |
+ | `tasks/forward_strike.py`、`target_search_observer.py` | 增加表面距离、相对接触速度、有符号水平冲量和全程硬门槛 |
+ | `run_task.py`、`control.py` | 保留原物理/伺服；增加轻量评估结果入口，控制目标导数一致性验证 |
+ | 新 `optimize_parametric_whip.py` | CEM ask/tell、进程隔离、检查点、可行性排序与前三名复核 |
+ | `tests/` | 参数到轨迹、IK 连续性、原生步事件、力方向、回甩排除、诊断场景不可晋升 |
+ 
+-现有 `search_actions.py`/`optimize_knockoff.py` 的进程池和快照模式可借鉴，不能直接沿用其中心距离评分、改变非活动臂初态或提高速度/力矩的候选选项。
++现有 `search_actions.py`/`archive/legacy_whip/optimize_knockoff.py` 的进程池和快照模式可借鉴，不能直接沿用其中心距离评分、改变非活动臂初态或提高速度/力矩的候选选项。
+ 
+ 复现诊断（输出目录必须全新）：
+ 
+ ```bash
+ conda activate nero_env
+-python diagnose_candidate3.py --output-dir build/verification/candidate3_diagnostic_rerun
+-python analyze_candidate3.py build/verification/candidate3_diagnostic_rerun
++python -m archive.legacy_whip.diagnose_candidate3 --output-dir build/verification/candidate3_diagnostic_rerun
++python -m archive.legacy_whip.analyze_candidate3 build/verification/candidate3_diagnostic_rerun
+ python -m pytest -q
+ ```
+ 
+-本轮新增 `diagnose_candidate3.py`、`analyze_candidate3.py`、`tests/test_candidate3_diagnostic.py` 与本文，未改现有控制或轨迹模块。全量回归 **178 passed**；两组均完整跑完 9 s，原 C 与候选 3 的 XML/manifest 哈希全部保持不变。源码编译检查通过。尚未生成新的可行种子、实现优化器或验证真实硬件。
++本轮新增 `archive/legacy_whip/diagnose_candidate3.py`、`archive/legacy_whip/analyze_candidate3.py`、`tests/test_candidate3_diagnostic.py` 与本文，未改现有控制或轨迹模块。全量回归 **178 passed**；两组均完整跑完 9 s，原 C 与候选 3 的 XML/manifest 哈希全部保持不变。源码编译检查通过。尚未生成新的可行种子、实现优化器或验证真实硬件。
+--- before/docs/RUNNING_TASKS.md
++++ after/docs/RUNNING_TASKS.md
+@@ -1,4 +1,6 @@
+ # 运行与验收
++
++旧挥鞭轨迹修补实验已经停止，相关命令仅用于历史复现，入口与配置见 [旧实验归档](../archive/legacy_whip/README.md)。当前后续开发采用 [独立参数化轨迹 + CEM 方案](PARAMETRIC_WHIP_PLAN.md)，尚未实现；以下核心仿真、回放及验收接口继续保留。
+ 
+ **最新目标覆盖下文旧位移标准：** 用户已要求一次挥动把木块抽离小台。`run_task.py` 默认 `--whip-goal knock_off`，严格定义见 [单次离台任务](WHIP_KNOCKOFF.md)。复现旧位移标准时须显式加 `--whip-goal displacement`；旧命中报告不等于新目标通过。
+ 
+@@ -85,7 +87,7 @@
+   --output build/runs/whip_speed110_displacement.json
+ ```
+ 
+-上面的 1.1 倍是参数用法示例，该组合当前试验未通过绳子与右臂的穿透检查，不作为推荐动作。速度与位移对比见 [提速试验结果](WHIP_DISPLACEMENT_RESULTS.md)。
++上面的 1.1 倍是参数用法示例，该组合当前试验未通过绳子与右臂的穿透检查，不作为推荐动作。速度与位移对比见 [提速试验结果](../archive/legacy_whip/docs/WHIP_DISPLACEMENT_RESULTS.md)。
+ 
+ 默认保留原模型参考速度上限 5 rad/s；提速后参考速度超过上限时，预检会拒绝。`--max-arm-speed 6` 是明确的**仿真速度上限覆盖**，不会修改 URDF 或真实机器人参数，也不代表真机可用速度。报告的 `whip_run_settings` 保存实际倍率、参考峰值、上限、位移阈值和覆盖标记。力矩上限及关节位置限位不随提速放宽。
+ 
+@@ -143,22 +145,22 @@
+ 
+ ## 首次前甩的独立判定
+ 
+-使用 `configs/experiments/whip_first_forward.json` 运行独立对照，或在包含显式 `first_forward_window_s` 的冻结场景上选择 `--whip-goal forward_hit`。它要求首次阶段的实际正 X 远端接触；回扫或碰撞后反弹不算成功。离台通过 `knock_off_success` 另行报告。名义命中、时序敏感性、图表和运行命令见 [FIRST_FORWARD_STRIKE.md](FIRST_FORWARD_STRIKE.md)。
++使用 `archive/legacy_whip/configs/whip_first_forward.json` 运行独立对照，或在包含显式 `first_forward_window_s` 的冻结场景上选择 `--whip-goal forward_hit`。它要求首次阶段的实际正 X 远端接触；回扫或碰撞后反弹不算成功。离台通过 `knock_off_success` 另行报告。名义命中、时序敏感性、图表和运行命令见 [FIRST_FORWARD_STRIKE.md](../archive/legacy_whip/docs/FIRST_FORWARD_STRIKE.md)。
+ 
+ ## 桌边干涉的 A/B/C 复现
+ 
+ ```bash
+-python table_edge_experiment.py --experiment-config configs/experiments/whip_table_edge.json \
++python -m archive.legacy_whip.table_edge_experiment --experiment-config archive/legacy_whip/configs/whip_table_edge.json \
+   --experiment C --output-dir build/verification/table_edge_rerun/C
+ ```
+ 
+-选择 A 运行原参考，B 临时禁用绳索—大桌面碰撞且只作诊断，C 使用蓄势方向修正并保持原有全部碰撞。报告分别给出 `layer_1_success` 和 `layer_2_success`，最终 `task_success` 要求两层均通过。当前 C 仅通过桌边干涉这一层。参数、接触证据及限制见 [TABLE_EDGE_INTERFERENCE.md](TABLE_EDGE_INTERFERENCE.md)。
++选择 A 运行原参考，B 临时禁用绳索—大桌面碰撞且只作诊断，C 使用蓄势方向修正并保持原有全部碰撞。报告分别给出 `layer_1_success` 和 `layer_2_success`，最终 `task_success` 要求两层均通过。当前 C 仅通过桌边干涉这一层。参数、接触证据及限制见 [TABLE_EDGE_INTERFERENCE.md](../archive/legacy_whip/docs/TABLE_EDGE_INTERFERENCE.md)。
+ 
+ ## 末端工具轴朝向对照
+ 
+ ```bash
+-python run_aim_experiment.py --config configs/experiments/whip_tool_aim_selected.json \
++python -m archive.legacy_whip.run_aim_experiment --config archive/legacy_whip/configs/whip_tool_aim_selected.json \
+   --output-dir build/verification/whip_aim_rerun --workers 2
+ ```
+ 
+-该命令比较原 C 与 1.5° 绕夹爪基座转向，保持物理参数和 C 蓄势。完整角度扫描用 `whip_tool_aim_comparison.json`。角度改善、TCP 自然位移和实际绳索距离分别报告；当前没有有效命中，不能作为任务成功轨迹。定义及结果见 [WHIP_TOOL_AIM.md](WHIP_TOOL_AIM.md)。
++该命令比较原 C 与 1.5° 绕夹爪基座转向，保持物理参数和 C 蓄势。完整角度扫描用 `whip_tool_aim_comparison.json`。角度改善、TCP 自然位移和实际绳索距离分别报告；当前没有有效命中，不能作为任务成功轨迹。定义及结果见 [WHIP_TOOL_AIM.md](../archive/legacy_whip/docs/WHIP_TOOL_AIM.md)。
+--- before/docs/TASK_PROGRESS.md
++++ after/docs/TASK_PROGRESS.md
+@@ -2,17 +2,17 @@
+ 
+ **最新目标：单次挥动离台。** 已实现顶面支撑、旋转包围盒、连续离台时间和单次阶段的检查。下文接触/位移次数仍为历史指标，不代表离台成功。优化记录见 [单次离台任务](WHIP_KNOCKOFF.md)。
+ 
+-**最新尺寸复跑：** 抽打改为 60 mm、105.46875 g，套取仍为 80 mm、250 g。四组原动作均有效但未离台；最大位移 13.204 mm，回归 120 项通过。详见 [60 mm 验证结果](WHIP_60MM_RESULTS.md)。以下原尺寸报告保留历史含义。
++**最新尺寸复跑：** 抽打改为 60 mm、105.46875 g，套取仍为 80 mm、250 g。四组原动作均有效但未离台；最大位移 13.204 mm，回归 120 项通过。详见 [60 mm 验证结果](../archive/legacy_whip/docs/WHIP_60MM_RESULTS.md)。以下原尺寸报告保留历史含义。
+ 
+-**末端下压：** 小台仍高 20 cm。原右臂参考加肩部俯仰偏移后，实际末端可下降约 2.2 cm 并碰块，但首次接触仍为回扫、最大位移 3.431 mm；更大的两档俯仰下压未命中。此版本已单独导出，未当作比原基线更好的动作。详见 [下压验证](WHIP_DOWNWARD_TCP.md)。
++**末端下压：** 小台仍高 20 cm。原右臂参考加肩部俯仰偏移后，实际末端可下降约 2.2 cm 并碰块，但首次接触仍为回扫、最大位移 3.431 mm；更大的两档俯仰下压未命中。此版本已单独导出，未当作比原基线更好的动作。详见 [下压验证](../archive/legacy_whip/docs/WHIP_DOWNWARD_TCP.md)。
+ 
+ **历史位移阶段（2026-10-27）：** 当时采用接触后水平净位移 5 mm 的阈值，现仅保留为 `--whip-goal displacement` 比较模式。当前默认采用单次离台标准，以下历史次数不等于离台通过。运行方法见 [运行与验收](RUNNING_TASKS.md)。
+ 
+-历史位移阶段测试了原速度及 2%、5%、10%、20% 提速，并补测三组 5% 提速的对准修正。原速度净位移约 5.99 mm，通过当时的位移标准；其余未达到该标准或未通过穿透检查。当时回归 98 项通过，详见 [位移与提速结果](WHIP_DISPLACEMENT_RESULTS.md)。
++历史位移阶段测试了原速度及 2%、5%、10%、20% 提速，并补测三组 5% 提速的对准修正。原速度净位移约 5.99 mm，通过当时的位移标准；其余未达到该标准或未通过穿透检查。当时回归 98 项通过，详见 [位移与提速结果](../archive/legacy_whip/docs/WHIP_DISPLACEMENT_RESULTS.md)。
+ 
+ 本轮保留侧装双臂和顶部相机，移除腕部相机；安装尺寸仍为二轴高于桌面 58.5 cm、底座安装中心距 20 cm、相机高于桌面 63 cm。以下均为离线脚本原型，不是实物标定结果。
+ 
+-用户后来提供右臂上位机 `rope.csv`。已加入完整采样轨迹导入，原始数据因四号关节越限被拒绝；限位内副本可完整执行，但在原木块位置未命中。后续八组有限残差候选中，一组数值有效并命中，两次小扰动复测也命中，共 3/3，属于修改后的动作。最新代码回归 80 项通过，尚未训练网络。此结果与下面的左臂脚本成功基线分别记录，详见 [Nero CSV 验证](NERO_CSV_RESULTS.md)。
++用户后来提供右臂上位机 `rope.csv`。已加入完整采样轨迹导入，原始数据因四号关节越限被拒绝；限位内副本可完整执行，但在原木块位置未命中。后续八组有限残差候选中，一组数值有效并命中，两次小扰动复测也命中，共 3/3，属于修改后的动作。最新代码回归 80 项通过，尚未训练网络。此结果与下面的左臂脚本成功基线分别记录，详见 [Nero CSV 验证](../archive/legacy_whip/docs/NERO_CSV_RESULTS.md)。
+ 
+ ## 抽打
+ 
+@@ -48,7 +48,7 @@
+ 
+ 尼龙绳标准证据：[零扰动](../build/verification/task_progress/retrieve_lower_fine_0/run.json)、[扰动 1](../build/verification/task_progress/retrieve_lower_fine_1/run.json)、[扰动 2](../build/verification/task_progress/retrieve_standard_nylon_2/run.json)。另有[棉绳](../build/verification/task_progress/retrieve_standard_cotton_0/run.json)和[布带](../build/verification/task_progress/retrieve_standard_cloth_0/run.json)结果。
+ 
+-证据保留在 [`build/verification/task_progress/`](../build/verification/task_progress/)。可查看[标准尼龙绳套取回放](../build/verification/task_progress/retrieve_standard_success.html)和[抽打回放](../build/verification/task_progress/whip_success.html)。较早的[粗模型回放](../build/verification/task_progress/retrieve_coarse_success.html)只对应其自身配置。当前尚未宣称完整数值收敛或整套项目验收完成。
++证据保留在 [`build/verification/task_progress/`](../build/verification/task_progress)。可查看[标准尼龙绳套取回放](../build/verification/task_progress/retrieve_standard_success.html)和[抽打回放](../build/verification/task_progress/whip_success.html)。较早的[粗模型回放](../build/verification/task_progress/retrieve_coarse_success.html)只对应其自身配置。当前尚未宣称完整数值收敛或整套项目验收完成。
+ 
+ ## 运行与限制
+ 
+--- before/docs/VERIFICATION.md
++++ after/docs/VERIFICATION.md
+@@ -15,7 +15,7 @@
+ - 捕获转场采用关节插值后，4 组候选均在 5 rad/s 内有效运行，峰值跟踪误差小于 0.6°，此前笛卡尔直线路径的速度尖峰已避免；4 组仍甩出不足，没有因此计作套取成功。
+ - 六个标准场景已重新生成，EGL 离屏回放可用；本次没有实际打开桌面交互窗口。默认入口为 `python run_task.py`，无桌面环境加 `--headless`。
+ 
+-本轮报告、快照及日志在 [`build/verification/continuation/`](../build/verification/continuation/)，[重复试验汇总](../build/verification/continuation/whip_repeat/summary.json)、[默认尼龙绳结果](../build/verification/continuation/default_final_nylon.json)、[套取结果](../build/verification/continuation/retrieve_nylon.json) 可分别查看。此前基础验证保留在 `build/verification/current/`。
++本轮报告、快照及日志在 [`build/verification/continuation/`](../build/verification/continuation)，[重复试验汇总](../build/verification/continuation/whip_repeat/summary.json)、[默认尼龙绳结果](../build/verification/continuation/default_final_nylon.json)、[套取结果](../build/verification/continuation/retrieve_nylon.json) 可分别查看。此前基础验证保留在 `build/verification/current/`。
+ 
+ 可直接查看[尼龙绳抽打回放](../build/verification/continuation/whip_nylon.html)、[已包绕回拉诊断回放](../build/verification/continuation/prewrapped_pull_diagnostic.html)及[本轮机器可读汇总](../build/verification/continuation/summary.json)。后者仍明确记录 `complete: false`。
+ 
+@@ -29,7 +29,7 @@
+ | 尼龙绳 | 0.6 m／30／22.2 g | 1.6 m／80／59.2 g |
+ | 布带 | 0.6 m／30／11.4 g | 1.6 m／80／30.4 g |
+ 
+-步长为 0.2 ms；文件位于 [`build/scenes/`](../build/scenes/)。布带抽打初始绕长度方向旋转 90°，仍保留法向空气阻力。木块质量、摩擦、材料刚度和阻尼均属于待标定参数。
++步长为 0.2 ms；文件位于 [`build/scenes/`](../build/scenes)。布带抽打初始绕长度方向旋转 90°，仍保留法向空气阻力。木块质量、摩擦、材料刚度和阻尼均属于待标定参数。
+ 
+ ## 尚未通过的门槛
+ 
+--- before/docs/WHIP_KNOCKOFF.md
++++ after/docs/WHIP_KNOCKOFF.md
+@@ -6,7 +6,7 @@
+ 
+ 小台保持 100×100 mm 顶面、20 cm 高度；用户最新将抽打木块从 80 mm、0.25 kg 改为 60 mm、0.10546875 kg，密度保持 488.28125 kg/m³。木块底面仍在原台顶，因此中心世界高度由 0.69 m 改为 0.68 m；水平位置、绳子质量、刚度、摩擦及动作保持不变。套取保留原来的 80 mm、0.25 kg，木块始终为独立自由刚体。新旧尺寸的结果必须分开统计。
+ 
+-四组固定动作的 60 mm 复跑均未离台，最大位移 13.204 mm，详见 [本轮验证及回放](WHIP_60MM_RESULTS.md)。
++四组固定动作的 60 mm 复跑均未离台，最大位移 13.204 mm，详见 [本轮验证及回放](../archive/legacy_whip/docs/WHIP_60MM_RESULTS.md)。
+ 
+ ## 成功条件
+ 
+@@ -26,8 +26,8 @@
+ 
+ ## 优化方法与参数
+ 
+-- `refine_demonstration.py --family knock_off` / `first_pass`：围绕示教优化肩部角度、对准较早的绳子掠过。
+-- `optimize_knockoff.py`：从记录起姿生成带碰撞预检的 IK 姿态，比较下挥、前伸、上甩和腕部协调。准备段、挥动段及实际重定时时间保存在动作 JSON 中。
++- `archive/legacy_whip/refine_demonstration.py --family knock_off` / `first_pass`：围绕示教优化肩部角度、对准较早的绳子掠过。
++- `archive/legacy_whip/optimize_knockoff.py`：从记录起姿生成带碰撞预检的 IK 姿态，比较下挥、前伸、上甩和腕部协调。准备段、挥动段及实际重定时时间保存在动作 JSON 中。
+ - 关节路径同时受位置、速度和碰撞限制；平滑生成的直接挥动还按原执行器力矩上限做逆动力学重定时。加速度前馈只对生成的平滑挥动段开启，原始编码器准备段仍使用重力/科氏力前馈。
+ - 每个目标规格内固定物理参数；用户明确调整目标尺寸及同密度质量时单独生成新试验，不通过缩小小台、降低摩擦、绑定目标或放宽穿透门槛来制造成功。
+ 
+@@ -46,7 +46,7 @@
+ 优化示例（生成候选并不表示成功）：
+ 
+ ```bash
+-python optimize_knockoff.py \
++python -m archive.legacy_whip.optimize_knockoff \
+   --demonstration build/demonstrations/nero_rope_right_gravity/demo.json \
+   --family direct_ff --workers 3 --output-dir build/verification/my_single_stroke
+ ```
+--- before/tests/test_aim_whip.py
++++ after/tests/test_aim_whip.py
+@@ -4,8 +4,8 @@
+ import numpy as np
+ import pytest
+ 
+-from aim_whip import SOURCE,audit_tool,angle_degrees,rotate_toward,capsule_box_distance,generate
+-from analyze_table_edge import capsule_box_gaps
++from archive.legacy_whip.aim_whip import SOURCE,audit_tool,angle_degrees,rotate_toward,capsule_box_distance,generate
++from archive.legacy_whip.analyze_table_edge import capsule_box_gaps
+ from build_scene import read_scene_manifest
+ 
+ 
+@@ -78,8 +78,8 @@
+ @pytest.mark.skipif(not SOURCE.exists(),reason='Preserved edge-clear C is required')
+ def test_experiment_rejects_tampered_trajectory_manifest(tmp_path):
+     import json
+-    from run_aim_experiment import run,ROOT
+-    config=json.loads((ROOT/'configs/experiments/whip_tool_aim_comparison.json').read_text())
++    from archive.legacy_whip.run_aim_experiment import run,ROOT
++    config=json.loads((ROOT/'archive/legacy_whip/configs/whip_tool_aim_comparison.json').read_text())
+     config['source_manifest_sha256']='0'*64
+     path=tmp_path/'tampered.json';path.write_text(json.dumps(config))
+     with pytest.raises(ValueError,match='C source changed'):run(path,tmp_path/'out',1)
+--- before/tests/test_candidate3_diagnostic.py
++++ after/tests/test_candidate3_diagnostic.py
+@@ -3,9 +3,9 @@
+ import pytest
+ 
+ from build_scene import read_scene_manifest
+-from diagnose_candidate3 import CANDIDATE, disable_pedestal, point_state
+-from search_target_layout import digest
+-from table_edge_experiment import collision_matrix
++from archive.legacy_whip.diagnose_candidate3 import CANDIDATE, disable_pedestal, point_state
++from archive.legacy_whip.search_target_layout import digest
++from archive.legacy_whip.table_edge_experiment import collision_matrix
+ 
+ 
+ @pytest.mark.skipif(not CANDIDATE.exists(), reason='Frozen candidate 3 required')
+--- before/tests/test_environment_diagnostics.py
++++ after/tests/test_environment_diagnostics.py
+@@ -5,7 +5,7 @@
+ import pytest
+ 
+ from environment_diagnostics import box_edges, point_edges, capsule_edge_clearances, EnvironmentRecorder
+-from table_edge_experiment import diagnostic_without_rope_table, collision_matrix, ORIGINAL
++from archive.legacy_whip.table_edge_experiment import diagnostic_without_rope_table, collision_matrix, ORIGINAL
+ from build_scene import read_scene_manifest
+ from run_task import run_scene
+ 
+@@ -60,7 +60,7 @@
+     assert state['time'][0]==pytest.approx(0.,abs=1e-12)
+     assert np.array_equal(state['target_q'][0],state['actual_q'][0])
+     assert state['actual_tcp'][0]==pytest.approx(state['planned_tcp'][0],abs=1e-12)
+-    from analyze_table_edge import summarize
++    from archive.legacy_whip.analyze_table_edge import summarize
+     summary=summarize(tmp_path/'observed/run.json')
+     assert not summary['full_critical_window_observed']
+     assert not summary['layer_1_success']
+@@ -68,7 +68,7 @@
+ 
+ 
+ def test_capsule_box_clearance_handles_finite_box_and_overlap_indicator():
+-    from analyze_table_edge import capsule_box_gaps
++    from archive.legacy_whip.analyze_table_edge import capsule_box_gaps
+     centers=np.array([[0.,0.,2.],[2.,0.,0.],[0.,0.,0.]])
+     axes=np.tile([1.,0.,0.],(3,1))
+     gaps=capsule_box_gaps(centers,axes,np.full(3,.5),np.full(3,.1),np.zeros(3),np.ones(3))
+@@ -77,7 +77,7 @@
+ 
+ @pytest.mark.skipif(not ORIGINAL.exists(),reason='Frozen original right-arm reference required')
+ def test_preparation_repair_preserves_initial_pose_main_cast_and_all_physics(tmp_path):
+-    from table_edge_experiment import preparation_residual
++    from archive.legacy_whip.table_edge_experiment import preparation_residual
+     source_bytes=ORIGINAL.read_bytes(),ORIGINAL.with_suffix('.json').read_bytes()
+     result=preparation_residual(ORIGINAL,tmp_path/'repair',2,-.3)
+     old,new=[read_scene_manifest(p) for p in [ORIGINAL,result]]
+@@ -98,7 +98,7 @@
+ 
+ @pytest.mark.skipif(not ORIGINAL.exists(),reason='Frozen original right-arm reference required')
+ def test_preparation_repair_rejects_modifying_main_acceleration(tmp_path):
+-    from table_edge_experiment import preparation_residual
++    from archive.legacy_whip.table_edge_experiment import preparation_residual
+     with pytest.raises(ValueError,match='end before'):
+         preparation_residual(ORIGINAL,tmp_path/'bad',2,-.3,fall=(4.35,5.3))
+ 
+@@ -119,8 +119,8 @@
+ @pytest.mark.skipif(not ORIGINAL.exists(),reason='Frozen original right-arm reference required')
+ def test_independent_config_reconstructs_the_selected_edge_clearance_reference(tmp_path):
+     import hashlib
+-    from table_edge_experiment import preparation_residual,ROOT
+-    config=json.loads((ROOT/'configs/experiments/whip_table_edge.json').read_text())
++    from archive.legacy_whip.table_edge_experiment import preparation_residual,ROOT
++    config=json.loads((ROOT/'archive/legacy_whip/configs/whip_table_edge.json').read_text())
+     source=ROOT/config['source_scene']
+     assert hashlib.sha256(source.read_bytes()).hexdigest()==config['source_scene_sha256']
+     repair=config['preparation_repair']
+@@ -132,7 +132,7 @@
+ 
+ 
+ def test_phase_marker_uses_main_cast_peak_instead_of_preparatory_return_peak():
+-    from analyze_table_edge import phase_boundaries
++    from archive.legacy_whip.analyze_table_edge import phase_boundaries
+     t=np.arange(0.,7.,.002)
+     # An earlier preparatory transient has a larger speed than the main cast.
+     vx=-np.exp(-((t-4.4)/.12)**2)+5*np.exp(-((t-4.95)/.04)**2)+np.exp(-((t-5.75)/.12)**2)
+--- before/tests/test_first_forward_experiment.py
++++ after/tests/test_first_forward_experiment.py
+@@ -2,7 +2,7 @@
+ import mujoco
+ import numpy as np
+ import pytest
+-from first_forward_experiment import generate
++from archive.legacy_whip.first_forward_experiment import generate
+ from build_scene import read_scene_manifest
+ from control import RobotController
+ 
+@@ -34,7 +34,7 @@
+ 
+ 
+ def test_analytic_pchip_acceleration_envelope():
+-    from first_forward_experiment import peak_reference_acceleration
++    from archive.legacy_whip.first_forward_experiment import peak_reference_acceleration
+     # A straight two-point reference is linear, with no acceleration.
+     assert peak_reference_acceleration(np.array([[0.],[1.]]),np.array([0.,1.]))==pytest.approx(0.)
+ 
+@@ -42,7 +42,7 @@
+ @pytest.mark.skipif(not SOURCE.exists(),reason='Generate frozen baseline')
+ def test_selected_experiment_config_reconstructs_validated_reference(tmp_path):
+     import json,hashlib
+-    config=json.loads((Path(__file__).resolve().parents[1]/'configs/experiments/whip_first_forward.json').read_text())
++    config=json.loads((Path(__file__).resolve().parents[1]/'archive/legacy_whip/configs/whip_first_forward.json').read_text())
+     assert hashlib.sha256(SOURCE.read_bytes()).hexdigest()==config['source_scene_sha256']
+     motion=config['motion']
+     path=generate(SOURCE,tmp_path/'selected',motion['joint'],motion['offset'],motion['start_s'],
+--- before/tests/test_lower_whip.py
++++ after/tests/test_lower_whip.py
+@@ -6,7 +6,7 @@
+ import pytest
+ 
+ from build_scene import read_scene_manifest
+-from lower_whip import lower_whip
++from archive.legacy_whip.lower_whip import lower_whip
+ 
+ 
+ SOURCE = Path(__file__).resolve().parents[1] / 'build/verification/whip_60mm/verified/csv_reference/run.scene.xml'
+--- before/tests/test_optimize_knockoff.py
++++ after/tests/test_optimize_knockoff.py
+@@ -6,7 +6,7 @@
+ import pytest
+ 
+ from demonstrations import load_demonstration, prepare_demonstration_scene, reference_peak_speeds
+-from optimize_knockoff import make_stroke, make_recoil, stroke_kinematics
++from archive.legacy_whip.optimize_knockoff import make_stroke, make_recoil, stroke_kinematics
+ 
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+--- before/tests/test_refine_demonstration.py
++++ after/tests/test_refine_demonstration.py
+@@ -3,9 +3,7 @@
+ import numpy as np
+ import pytest
+ 
+-import refine_demonstration as refinement
+-
+-
++import archive.legacy_whip.refine_demonstration as refinement
+ @pytest.mark.parametrize('joint2_offset', [0., -.04])
+ def test_residual_candidate_preserves_start_and_records_each_change(tmp_path, monkeypatch, joint2_offset):
+     original = tmp_path / 'original.json'
+--- before/tests/test_table_edge_layout.py
++++ after/tests/test_table_edge_layout.py
+@@ -2,8 +2,8 @@
+ import mujoco
+ import numpy as np
+ import pytest
+-from table_edge_layout import initial_layout
+-from table_edge_experiment import ORIGINAL
++from archive.legacy_whip.table_edge_layout import initial_layout
++from archive.legacy_whip.table_edge_experiment import ORIGINAL
+ from build_scene import read_scene_manifest
+ 
+ 
+--- before/tests/test_target_layout_search.py
++++ after/tests/test_target_layout_search.py
+@@ -7,7 +7,7 @@
+ import pytest
+ 
+ from build_scene import read_scene_manifest
+-from search_target_layout import evaluate, propose, relocate
++from archive.legacy_whip.search_target_layout import evaluate, propose, relocate
+ 
+ SOURCE = Path(__file__).resolve().parents[1]/'build/verification/table_edge/final/C_selected/run.scene.xml'
+ 
+--- before/tests/test_whip_target_size.py
++++ after/tests/test_whip_target_size.py
+@@ -7,7 +7,7 @@
+ import pytest
+ 
+ from build_scene import build_scene, read_scene_manifest
+-from resize_whip_target import resize_whip_target
++from archive.legacy_whip.resize_whip_target import resize_whip_target
+ 
+ 
+ ROOT = Path(__file__).resolve().parents[1]

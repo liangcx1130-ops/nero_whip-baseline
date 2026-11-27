@@ -1,0 +1,32 @@
+{
+  "source": "user-provided Nero GUI recording /home/email/Downloads/rope.csv",
+  "arm": "right",
+  "arm_confirmed_by_user": true,
+  "sha256": "f484b801408338c0cd943c23b4412f0cd53e7e98a618d03e84d58a7dc8e76ce8",
+  "columns": [
+    "timestamp",
+    "j0",
+    "j1",
+    "j2",
+    "j3",
+    "j4",
+    "j5",
+    "j6",
+    "gripper"
+  ],
+  "interpreted_time_unit": "ms",
+  "interpreted_angle_unit": "rad",
+  "unit_status": "inferred from sampling and magnitude; units not encoded in source CSV",
+  "joint_mapping": {
+    "j0": "right_joint1",
+    "j1": "right_joint2",
+    "j2": "right_joint3",
+    "j3": "right_joint4",
+    "j4": "right_joint5",
+    "j5": "right_joint6",
+    "j6": "right_joint7"
+  },
+  "raw_joint_limits_valid": false,
+  "note": "right joint4 exceeds current URDF by up to .03899 rad; raw data unmodified; use explicit derivative for simulation",
+  "trained": false
+}

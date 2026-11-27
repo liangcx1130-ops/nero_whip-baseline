@@ -1,0 +1,17 @@
+{
+  "baseline": {
+    "command": "python -m pytest -q",
+    "passed": 178,
+    "skipped": 0,
+    "exit_code": 0,
+    "duration_s": 38.13
+  },
+  "after": {
+    "command": "python -m pytest -q",
+    "passed": 178,
+    "skipped": 0,
+    "exit_code": 0,
+    "duration_s": 38.81
+  },
+  "source": "Recorded tool execution outputs in this cleanup session; summarized evidence, not fabricated raw stdout"
+}

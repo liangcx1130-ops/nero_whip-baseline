@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "source_scene": "build/verification/whip_lower_tcp/baseline/run.scene.xml",
+  "source_scene_sha256": "76d281fe1c93efba26797668c8bd25a794d897cc0cc80d8adac74007d86deb73",
+  "motion": {
+    "joint": 2,
+    "mode": "advance",
+    "offset": 0.4525,
+    "start_s": 4.6,
+    "end_s": 5.3
+  },
+  "duration_s": 9.0,
+  "goal": "first_forward_distal_hit",
+  "evaluation": {
+    "first_forward_window_s": [5.2, 6.35],
+    "strike_direction_world": [1.0, 0.0, 0.0],
+    "distal_fraction": 0.25
+  },
+  "scope": "Retiming one joint only. Keep all scene physics and native controller limits. Not a trained policy or hardware-calibrated trajectory."
+}

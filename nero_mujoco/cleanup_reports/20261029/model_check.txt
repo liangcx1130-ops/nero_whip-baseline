@@ -1,0 +1,19 @@
+Loaded: nq=18, nv=18, njnt=18, nbody=27, ngeom=28
+  left_joint1     qpos= 0  dof= 0  range=(-2.705, +2.705)
+  left_joint2     qpos= 1  dof= 1  range=(-1.740, +1.740)
+  left_joint3     qpos= 2  dof= 2  range=(-2.750, +2.750)
+  left_joint4     qpos= 3  dof= 3  range=(-1.010, +2.140)
+  left_joint5     qpos= 4  dof= 4  range=(-2.750, +2.750)
+  left_joint6     qpos= 5  dof= 5  range=(-0.730, +0.950)
+  left_joint7     qpos= 6  dof= 6  range=(-1.571, +1.571)
+  right_joint1    qpos= 9  dof= 9  range=(-2.705, +2.705)
+  right_joint2    qpos=10  dof=10  range=(-1.740, +1.740)
+  right_joint3    qpos=11  dof=11  range=(-2.750, +2.750)
+  right_joint4    qpos=12  dof=12  range=(-1.010, +2.140)
+  right_joint5    qpos=13  dof=13  range=(-2.750, +2.750)
+  right_joint6    qpos=14  dof=14  range=(-0.730, +0.950)
+  right_joint7    qpos=15  dof=15  range=(-1.571, +1.571)
+FK body positions after 10-second hold:
+  left_link7: [-0.02607152092135809, 0.817991066534672, 1.035018849046744]
+  right_link7: [0.02092844929869934, -0.8180284785228196, 1.0349814370585964]
+10-second native-servo hold max error: 2.461e-10

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "source_scene": "build/verification/first_forward/final/baseline/run.scene.xml",
+  "source_scene_sha256": "8d64111f37e1e439897bedc05a7d362715a33bffb6383adc9baf723063277eff",
+  "duration_s": 9.0,
+  "preparation_repair": {
+    "joint": 2,
+    "offset_rad": -0.3,
+    "rise_s": [
+      1.3,
+      1.9
+    ],
+    "fall_s": [
+      4.65,
+      5.15
+    ]
+  },
+  "experiments": {
+    "A": "Original right-arm reference, all collisions enabled",
+    "B": "Same reference, disable only rope-table collisions; diagnostic-only, cannot pass",
+    "C": "Preparatory direction residual, all collisions enabled, main reference unchanged from 5.2s"
+  },
+  "acceptance": "First require no effective edge contact and positive geometric edge clearance throughout 0--6.35s, then require first-forward distal hit. No physics changes or learned policy."
+}

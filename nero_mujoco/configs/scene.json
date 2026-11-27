@@ -1,0 +1,182 @@
+{
+  "timestep_s": 0.0002,
+  "segment_length_m": 0.02,
+  "cube_size_m": 0.08,
+  "cube_mass_kg": 0.25,
+  "cube_position_m": [
+    0.9,
+    0.0,
+    0.49
+  ],
+  "cube_friction": [
+    0.5,
+    0.005,
+    0.0001
+  ],
+  "table_top_m": 0.45,
+  "table_center_x_m": 0.85,
+  "table_half_size_xy_m": [
+    1.1,
+    1.1
+  ],
+  "duration_s": 8.0,
+  "initial_joint_angles_rad": {
+    "left": [
+      -0.7426586402,
+      0.1113440277,
+      -0.7267729484,
+      2.12,
+      -0.8967528448,
+      -0.658556383,
+      0.6889739879
+    ],
+    "right": [
+      -0.2573207665,
+      -1.7189055475,
+      2.1167787436,
+      2.0040203768,
+      2.3470439709,
+      0.2752584372,
+      -1.4585983022
+    ]
+  },
+  "grasp_model": "point constraint at pregrasped rope endpoints; friction grasp not validated",
+  "retrieve_topology": "open U, both hands retain their endpoints",
+  "whip": {
+    "cube_size_m": 0.06,
+    "cube_mass_kg": 0.10546875,
+    "minimum_impulse_ns": 0.0001,
+    "minimum_displacement_m": 0.005,
+    "success_criterion": "knock_off_pedestal",
+    "off_pedestal_hold_s": 0.2,
+    "speed_factor": 1.0,
+    "strike_start_s": 1.4500000000000002,
+    "strike_duration_s": 0.3,
+    "prepare_start_s": 0.1,
+    "prepare_duration_s": 0.7,
+    "strike_displacement_m": [
+      0.35,
+      0,
+      -0.27
+    ],
+    "prepare_displacement_m": [
+      -0.15,
+      0,
+      0.08
+    ],
+    "rope_length_m": 0.845,
+    "initial_shape": "hanging",
+    "initial_grasp_position_m": [
+      0.3,
+      0,
+      1.5150000000000001
+    ],
+    "launch_start_s": 1.0,
+    "launch_duration_s": 0.35,
+    "launch_displacement_m": [
+      0.18,
+      0,
+      -0.06
+    ],
+    "initial_joint_angles_rad": {
+      "left": [
+        0.7482965245917701,
+        -1.255984655313292,
+        2.74,
+        1.2241929891846317,
+        1.500492681682883,
+        -0.011787282775752141,
+        0.34407176685467294
+      ]
+    },
+    "ribbon_initial_roll_rad": 1.5707963267948966,
+    "pedestal_height_m": 0.2,
+    "pedestal_half_size_xy_m": [
+      0.05,
+      0.05
+    ]
+  },
+  "retrieve": {
+    "minimum_contact_time_s": 0.1,
+    "throw_start_s": 0.5,
+    "throw_duration_s": 0.48,
+    "pull_start_s": 2.68,
+    "pull_duration_s": 2.5,
+    "forward_displacement_m": 0.3,
+    "return_displacement_m": -0.2,
+    "prepare_start_s": 0.0,
+    "prepare_duration_s": 0.2,
+    "prepare_lift_m": 0.0,
+    "throw_lift_m": 0.0,
+    "initial_grasp_positions_m": {
+      "left": [
+        0.3,
+        0.6,
+        1.095
+      ],
+      "right": [
+        0.3,
+        -0.6,
+        1.095
+      ]
+    },
+    "throw_inward_m": 0.0,
+    "pull_spread_m": 0.1,
+    "prepare_spread_m": 0.0,
+    "rope_length_m": 1.5,
+    "initial_bow_direction": -1,
+    "minimum_pull_impulse_ns": 0.001,
+    "initial_shape": "catenary",
+    "throw_path_interpolation": "joint",
+    "capture_start_s": 0.98,
+    "capture_duration_s": 0.8,
+    "capture_forward_displacement_m": 0.35,
+    "capture_inward_m": 0.25,
+    "capture_lift_m": -0.295,
+    "capture_path_interpolation": "joint",
+    "pull_lift_m": -0.595,
+    "pull_path_interpolation": "cartesian",
+    "lower_start_s": 1.83,
+    "lower_duration_s": 0.8,
+    "lower_forward_displacement_m": 0.10000000000000003,
+    "lower_inward_m": 0.09999999999999998,
+    "lower_lift_m": -0.575,
+    "lower_path_interpolation": "cartesian",
+    "initial_joint_angles_rad": {
+      "left": [
+        -0.6580121895076295,
+        -0.35968923200788466,
+        -0.44433657008454686,
+        1.4089322629814511,
+        -1.3453639733121165,
+        -0.539630989847685,
+        1.0748686549310227
+      ],
+      "right": [
+        -0.40855641369152534,
+        -1.0260376781575589,
+        1.4004267215492545,
+        1.4460728308294637,
+        1.602278154995056,
+        0.1627580028976437,
+        -1.4675362317070062
+      ]
+    }
+  },
+  "assumptions": [
+    "cube mass",
+    "all friction",
+    "pregrasped start",
+    "independent task resets",
+    "scripted motion parameters",
+    "whip pedestal height 20cm and rope length 84.5cm are adjustable simulation choices, not measurements from the cardboard boxes"
+  ],
+  "contact_time_constant_s": 0.001,
+  "maximum_penetration_m": 0.004,
+  "ik_position_tolerance_m": 0.003,
+  "initial_rope_cube_clearance_m": 0.006,
+  "maximum_arm_error_deg": 20.0,
+  "maximum_arm_speed_rad_s": 5.0,
+  "maximum_grasp_error_m": 0.03,
+  "maximum_segment_strain": 0.32
+}

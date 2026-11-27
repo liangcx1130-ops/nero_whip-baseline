@@ -1,0 +1,59 @@
+{
+  "name": "cloth",
+  "shape": "ribbon",
+  "width_m": 0.035,
+  "thickness_m": 0.001,
+  "linear_density_kg_m": 0.019,
+  "length_m": 2.0,
+  "axial_rigidity_n": 250.0,
+  "axial_damping_ns_m": 5.0,
+  "bending_rigidity_nm2": [
+    2e-06,
+    1e-06,
+    0.0001
+  ],
+  "angular_damping_nms": 6e-05,
+  "friction": [
+    0.7,
+    0.002,
+    0.0001
+  ],
+  "color": [
+    0.85,
+    0.15,
+    0.25,
+    1
+  ],
+  "air_density_kg_m3": 1.225,
+  "drag_coefficient": 1.0,
+  "sources": [
+    {
+      "url": "https://www.roboticsproceedings.org/rss18/p016.pdf",
+      "fields": [
+        "width_m",
+        "linear_density_kg_m"
+      ],
+      "location": "Figure 5 long-cloth"
+    }
+  ],
+  "calibration_status": "unvalidated segmented ribbon; not a full deformable woven sheet",
+  "assumptions": [
+    "length",
+    "fiber material",
+    "thickness",
+    "axial and bending rigidity",
+    "damping",
+    "friction",
+    "quadratic normal drag",
+    "numerical joint rotational inertia = factor * segment mass * segment length squared; requires convergence validation",
+    "8cm grasp-local collision exclusion; finger mesh length approximately 7.65cm"
+  ],
+  "sensitivity_multipliers": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "angular_armature_factor": 0.5,
+  "damping_reference_length_m": 0.02,
+  "grasp_exclusion_length_m": 0.08
+}

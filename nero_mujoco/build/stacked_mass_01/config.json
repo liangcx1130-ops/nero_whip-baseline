@@ -1,0 +1,20 @@
+{
+  "mass_factors": [
+    1.5,
+    2.0,
+    3.0
+  ],
+  "protected_sha256": {
+    "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.scene.xml": "1190ab1ef5d54863133cb25e014046c4536a501fb6fb1dc6d6bb06aacd3cee0f",
+    "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.scene.json": "6563117caa539f1787f7e30c2508a0a4e7d0bbf01916fba1adce42199266fcb2",
+    "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.npz": "37cf89dfb82ef23f0152d6da42a5ba3ebe5c18d8b8645ad5a2c73e4005116308",
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.xml": "0d3b6fd06ead66036aa01ccbe01aeb4f7f10b49b4ef123db5623213bc9c24124",
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.json": "ace556723ea794d97a715ecbd02ecc089041b3d725c7058101e2a14dc1e656cf",
+    "/home/email/Workspace/rope/nero_mujoco/AGENTS.md": "f5884f4e1021a6253c1741bee72d3841352dd29cae484030c85f273a3a8616c0"
+  },
+  "refinement_factors": [
+    1.15,
+    1.25,
+    1.35
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "nylon",
+  "shape": "round",
+  "diameter_m": 0.008,
+  "linear_density_kg_m": 0.037,
+  "length_m": 2.0,
+  "axial_rigidity_n": 300.0,
+  "axial_damping_ns_m": 6.0,
+  "bending_rigidity_nm2": [
+    1e-05,
+    3e-05,
+    3e-05
+  ],
+  "angular_damping_nms": 8e-05,
+  "friction": [
+    0.4,
+    0.002,
+    0.0001
+  ],
+  "color": [
+    0.15,
+    0.5,
+    0.95,
+    1
+  ],
+  "sources": [
+    {
+      "url": "https://www.samsonrope.com/recreational-marine/pro-set-3",
+      "fields": [
+        "diameter_m",
+        "linear_density_kg_m"
+      ],
+      "location": "8mm, 3.7kg/100m row"
+    }
+  ],
+  "published_elongation": {
+    "fraction_of_break_strength": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "strain": [
+      0.055,
+      0.1,
+      0.121
+    ],
+    "use": "reference only, not extrapolated to low task loads"
+  },
+  "calibration_status": "unvalidated prototype; low-load rigidity is an assumption, not fitted from high-load elongation",
+  "assumptions": [
+    "length",
+    "low-load axial rigidity and damping",
+    "bending and torsion",
+    "wood and gripper friction",
+    "dry state",
+    "numerical joint rotational inertia = factor * segment mass * segment length squared; requires convergence validation",
+    "8cm grasp-local collision exclusion; finger mesh length approximately 7.65cm"
+  ],
+  "sensitivity_multipliers": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "angular_armature_factor": 0.5,
+  "damping_reference_length_m": 0.02,
+  "grasp_exclusion_length_m": 0.08
+}

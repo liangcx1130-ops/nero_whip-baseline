@@ -1,0 +1,52 @@
+{
+  "source": "/home/email/Workspace/rope/open_nero/open_nero_description/urdf/dual_nero.urdf",
+  "prepared_urdf": "/home/email/Workspace/rope/nero_mujoco/build/dual_nero_mujoco.urdf",
+  "arm_joint_names": [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6",
+    "left_joint7",
+    "right_joint1",
+    "right_joint2",
+    "right_joint3",
+    "right_joint4",
+    "right_joint5",
+    "right_joint6",
+    "right_joint7"
+  ],
+  "other_joints": [
+    "camera_joint",
+    "camera_link_joint",
+    "left_arm_joint",
+    "left_camera_joint",
+    "left_camera_link_joint",
+    "left_camera_stand_joint",
+    "left_d435_camera_joint",
+    "left_gripper_base_joint",
+    "left_gripper_flange_joint",
+    "left_gripper_joint1",
+    "left_gripper_joint2",
+    "right_arm_joint",
+    "right_camera_joint",
+    "right_camera_link_joint",
+    "right_camera_stand_joint",
+    "right_d435_camera_joint",
+    "right_gripper_base_joint",
+    "right_gripper_flange_joint",
+    "right_gripper_joint1",
+    "right_gripper_joint2",
+    "top_camera_joint",
+    "top_camera_stand_joint"
+  ],
+  "meshes_copied": 12,
+  "visual_elements_removed": 31,
+  "warnings": [
+    "Approximate box for non-arm collision: base_link (package://open_nero_description/meshes/base_link.dae)",
+    "Approximate box for non-arm collision: top_camera_stand_Link (package://open_nero_description/meshes/camera_stand_link.dae)",
+    "Approximate box for non-arm collision: left_camera_stand_link (package://agx_arm_description/meshes/realsense_mid_stand.dae)",
+    "Approximate box for non-arm collision: right_camera_stand_link (package://agx_arm_description/meshes/realsense_mid_stand.dae)"
+  ]
+}

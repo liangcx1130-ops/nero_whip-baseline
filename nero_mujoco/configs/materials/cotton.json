@@ -1,0 +1,60 @@
+{
+  "name": "cotton",
+  "shape": "round",
+  "diameter_m": 0.008,
+  "linear_density_kg_m": 0.013,
+  "length_m": 2.0,
+  "axial_rigidity_n": 800.0,
+  "axial_damping_ns_m": 10.0,
+  "bending_rigidity_nm2": [
+    4e-06,
+    1e-05,
+    1e-05
+  ],
+  "angular_damping_nms": 5e-05,
+  "friction": [
+    0.6,
+    0.002,
+    0.0001
+  ],
+  "color": [
+    0.85,
+    0.65,
+    0.3,
+    1
+  ],
+  "sources": [
+    {
+      "url": "https://www.roboticsproceedings.org/rss18/p016.pdf",
+      "fields": [
+        "linear_density_kg_m"
+      ],
+      "location": "Figure 5 thin cotton rope"
+    },
+    {
+      "url": "https://github.com/real-stanford/irp",
+      "fields": [
+        "diameter_m"
+      ],
+      "location": "8mm cotton rope hardware listing"
+    }
+  ],
+  "calibration_status": "unvalidated prototype; only cited density and diameter have reference support",
+  "assumptions": [
+    "length",
+    "axial rigidity and damping",
+    "bending and torsion",
+    "friction",
+    "dry state",
+    "numerical joint rotational inertia = factor * segment mass * segment length squared; requires convergence validation",
+    "8cm grasp-local collision exclusion; finger mesh length approximately 7.65cm"
+  ],
+  "sensitivity_multipliers": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "angular_armature_factor": 0.5,
+  "damping_reference_length_m": 0.02,
+  "grasp_exclusion_length_m": 0.08
+}

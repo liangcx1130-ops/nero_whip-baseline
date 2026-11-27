@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "rope_physics_calls": 1250,
+    "observed_steps": 1250,
+    "rope_table_force_contacts": 555,
+    "cube_pedestal_contacts": 4772
+  },
+  "completed": true,
+  "numerically_valid": true,
+  "all_rope_environment_masks_enabled": true,
+  "cube_initially_supported": true,
+  "scope": "0.25s interface/collision smoke only; not a full-motion safety or success claim"
+}

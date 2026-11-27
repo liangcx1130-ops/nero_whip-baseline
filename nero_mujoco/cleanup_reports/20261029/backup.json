@@ -1,0 +1,9 @@
+{
+  "path": "/tmp/nero_cleanup_20261029/project_before.tar",
+  "size_bytes": 3602810880,
+  "verified_regular_files": 4620,
+  "total_files": 4620,
+  "logical_bytes": 3593291294,
+  "verification": "Every archived regular file SHA-256 matches before.json",
+  "git_status": "unavailable: .git is an empty read-only directory; all pre-task content protected by full backup"
+}

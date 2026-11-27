@@ -1,0 +1,12 @@
+{
+  "mode": "hold",
+  "completed": true,
+  "sim_time_s": 2.9999999999997806,
+  "peak_error_deg": 6.049136609047743e-13,
+  "final_error_deg": 1.1922286316472734e-14,
+  "peak_speed_rad_s": 1.02015266609432e-12,
+  "saturation_joint_steps": 0,
+  "max_saturation_duration_s": 0.0,
+  "passed": true,
+  "hardware_calibrated": false
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "name": "lift_high",
+    "parameters": {
+      "lift_deg": 7.5,
+      "wrist_deg": 0.0,
+      "advance_s": 0.0,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": false,
+    "score": -1.0,
+    "first_layer": 4,
+    "early_displacement_m": 0.021852774748889706,
+    "early_peak_speed_m_s": 0.175872122593,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 63.115227237
+  },
+  {
+    "name": "control",
+    "parameters": {
+      "lift_deg": 6.0,
+      "wrist_deg": 0.0,
+      "advance_s": 0.0,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": true,
+    "score": 0.021763447953534677,
+    "first_layer": 3,
+    "early_displacement_m": 0.012795371179223261,
+    "early_peak_speed_m_s": 0.18134564047580848,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 63.98769202200003
+  },
+  {
+    "name": "lift_low",
+    "parameters": {
+      "lift_deg": 4.5,
+      "wrist_deg": 0.0,
+      "advance_s": 0.0,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": true,
+    "score": 0.01826767562538754,
+    "first_layer": 3,
+    "early_displacement_m": 0.01002476485171541,
+    "early_peak_speed_m_s": 0.19722446939712598,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 64.61223212200002
+  },
+  {
+    "name": "advance",
+    "parameters": {
+      "lift_deg": 6.0,
+      "wrist_deg": 0.0,
+      "advance_s": 0.04,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": false,
+    "score": -1.0,
+    "first_layer": 4,
+    "early_displacement_m": 0.02216610418849207,
+    "early_peak_speed_m_s": 0.13329539551127784,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 62.073251611000046
+  },
+  {
+    "name": "wrist_plus",
+    "parameters": {
+      "lift_deg": 6.0,
+      "wrist_deg": 6.0,
+      "advance_s": 0.0,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": true,
+    "score": 0.029391507796350566,
+    "first_layer": 3,
+    "early_displacement_m": 0.017062249144875655,
+    "early_peak_speed_m_s": 0.29687962888073016,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 63.70728577099999
+  },
+  {
+    "name": "layout_left",
+    "parameters": {
+      "lift_deg": 6.0,
+      "wrist_deg": 0.0,
+      "advance_s": 0.0,
+      "azimuth_deg": 55.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": false,
+    "score": -1.0,
+    "first_layer": 3,
+    "early_displacement_m": 0.012826693002103847,
+    "early_peak_speed_m_s": 0.24736509559998296,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 63.69169477899993
+  },
+  {
+    "name": "layout_right",
+    "parameters": {
+      "lift_deg": 6.0,
+      "wrist_deg": 0.0,
+      "advance_s": 0.0,
+      "azimuth_deg": 65.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": false,
+    "score": -1.0,
+    "first_layer": 3,
+    "early_displacement_m": 0.01262752209956206,
+    "early_peak_speed_m_s": 0.2474481055683602,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 64.68350212899998
+  },
+  {
+    "name": "heavy_lower",
+    "parameters": {
+      "lift_deg": 4.5,
+      "wrist_deg": 0.0,
+      "advance_s": 0.0,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.35
+    },
+    "feasible": false,
+    "score": -1.0,
+    "first_layer": 3,
+    "early_displacement_m": 0.011800453770950979,
+    "early_peak_speed_m_s": 0.23260383224721168,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 64.25099819299999
+  },
+  {
+    "name": "lighter",
+    "parameters": {
+      "lift_deg": 6.0,
+      "wrist_deg": 0.0,
+      "advance_s": 0.0,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.15
+    },
+    "feasible": true,
+    "score": 0.02067104569937325,
+    "first_layer": 3,
+    "early_displacement_m": 0.011358445194221594,
+    "early_peak_speed_m_s": 0.19234768641094072,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 65.02932422499998
+  }
+]

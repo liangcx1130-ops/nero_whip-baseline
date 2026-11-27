@@ -1,0 +1,22 @@
+{
+  "name": "selected",
+  "parameters": {
+    "lift_deg": 6.6236039956028625,
+    "wrist_deg": 8.59724868449917,
+    "advance_s": -0.021302574227174555,
+    "azimuth_deg": 60.0,
+    "bend_deg": 40.0,
+    "mass_factor": 1.25
+  },
+  "feasible": true,
+  "score": 0.039139807332104745,
+  "first_layer": 3,
+  "early_displacement_m": 0.02499558543742243,
+  "early_peak_speed_m_s": 0.31817305278143115,
+  "fast_ejected": false,
+  "valid": true,
+  "completed": true,
+  "ejected": false,
+  "momentum_balance_max_error_ns": 2.5243716809747553e-13,
+  "report": "/home/email/Workspace/rope/nero_mujoco/build/stacked_impulse_01/selected/run.json"
+}

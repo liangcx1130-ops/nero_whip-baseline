@@ -1,0 +1,134 @@
+[
+  {
+    "name": "cem_1_2",
+    "parameters": {
+      "lift_deg": 6.8677888781319805,
+      "wrist_deg": 8.867664098709815,
+      "advance_s": -0.000533745000631582,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": true,
+    "score": 0.014894289151396269,
+    "first_layer": 3,
+    "early_displacement_m": 0.01545722523581334,
+    "early_peak_speed_m_s": 0.18495858730527148,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 63.807393627999886
+  },
+  {
+    "name": "cem_1_0",
+    "parameters": {
+      "lift_deg": 6.311801997801432,
+      "wrist_deg": 7.298624342249585,
+      "advance_s": -0.010651287113587277,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": true,
+    "score": 0.02891334507097955,
+    "first_layer": 3,
+    "early_displacement_m": 0.01795535380206144,
+    "early_peak_speed_m_s": 0.25995877837040243,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 63.90977789900012
+  },
+  {
+    "name": "cem_1_1",
+    "parameters": {
+      "lift_deg": 6.335753874216222,
+      "wrist_deg": 8.308696241036413,
+      "advance_s": -0.019864304426348022,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": true,
+    "score": 0.036493997782138174,
+    "first_layer": 3,
+    "early_displacement_m": 0.022270211642894243,
+    "early_peak_speed_m_s": 0.3109993422765065,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 63.97093932400003
+  },
+  {
+    "name": "cem_1_5",
+    "parameters": {
+      "lift_deg": 6.344803341861648,
+      "wrist_deg": 6.504541806020907,
+      "advance_s": 0.036553586789114564,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": false,
+    "score": -1.0,
+    "first_layer": 4,
+    "early_displacement_m": 0.03182639913775945,
+    "early_peak_speed_m_s": 0.19661523136528491,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 62.94379651600002
+  },
+  {
+    "name": "cem_1_3",
+    "parameters": {
+      "lift_deg": 7.3248004286812005,
+      "wrist_deg": 6.369796742119034,
+      "advance_s": -0.0215197143810084,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": true,
+    "score": 0.03092249439110569,
+    "first_layer": 3,
+    "early_displacement_m": 0.02194736545809803,
+    "early_peak_speed_m_s": 0.24444548079289327,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 63.558230956000216
+  },
+  {
+    "name": "cem_1_4",
+    "parameters": {
+      "lift_deg": 6.6517778804711645,
+      "wrist_deg": 7.001638721281813,
+      "advance_s": -0.03943987258511682,
+      "azimuth_deg": 60.0,
+      "bend_deg": 40.0,
+      "mass_factor": 1.25
+    },
+    "feasible": true,
+    "score": 0.030688332954955867,
+    "first_layer": 3,
+    "early_displacement_m": 0.018411578913933725,
+    "early_peak_speed_m_s": 0.2572837739892705,
+    "fast_ejected": false,
+    "ejected": false,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "elapsed_s": 64.08105418499986
+  }
+]

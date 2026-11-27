@@ -1,0 +1,1641 @@
+{
+  "results": [
+    {
+      "directory": "/home/email/Workspace/rope/nero_mujoco/build/stacked_mass_01/mass_115",
+      "mass_factor": 1.15,
+      "rope_mass_kg": 0.03595474999999999,
+      "valid": true,
+      "completed": true,
+      "hit": true,
+      "ejected": false,
+      "outcome": "target_hit_not_ejected",
+      "ejection": {
+        "target_index": 3,
+        "ejected": false,
+        "first_separation": null,
+        "confirmed_time_s": null,
+        "maximum_horizontal_displacement_m": 0.01220885536329013,
+        "maximum_horizontal_speed_m_s": 0.1923476864150562,
+        "maximum_horizontal_clearance_m": -0.04475704616525037,
+        "first_impact_windows_s": {
+          "0.05": {
+            "normal_impulse_ns": 0.04897771224197052,
+            "net_impulse_world_ns": [
+              -0.03776700309403758,
+              0.03388949341904151,
+              0.008247153117435983
+            ]
+          },
+          "0.1": {
+            "normal_impulse_ns": 0.06142487742851929,
+            "net_impulse_world_ns": [
+              -0.04848028842817743,
+              0.038026789890947994,
+              0.005639805815429994
+            ]
+          },
+          "0.2": {
+            "normal_impulse_ns": 0.11775121581993413,
+            "net_impulse_world_ns": [
+              -0.09272916458785184,
+              0.0405907596835266,
+              -0.016718422434084668
+            ]
+          }
+        },
+        "criterion": "Target contacted in original stack region, then clears original column by 5 mm with no other-block contact. At separation its center remains within 25 mm below original layer and horizontal speed is at least 0.3 m/s. Separation persists for at least 50 ms; remaining stack stability is not required."
+      },
+      "contacts": {
+        "target_index": 3,
+        "blocks": {
+          "1": {
+            "first_contact": {
+              "time_s": 5.916200000003636,
+              "point_m": [
+                0.871851590935463,
+                0.024364504101566833,
+                0.687476471980769
+              ],
+              "block_center_m": [
+                0.9033684605671986,
+                0.008429314701866296,
+                0.6750010660994108
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_22",
+              "pre_solve_rope_velocity_m_s": [
+                0.13189512983407797,
+                -0.7299465188617097,
+                0.09029178886041711
+              ]
+            },
+            "normal_impulse_ns": 0.08606654176557178,
+            "in_place_impulse_ns": 0.08606654176557178,
+            "contact_time_s": 2.814599999999723
+          },
+          "2": {
+            "first_contact": {
+              "time_s": 5.893400000003588,
+              "point_m": [
+                0.9106164910521637,
+                0.04348717023154257,
+                0.7501004109210203
+              ],
+              "block_center_m": [
+                0.900503878184497,
+                0.010823987242443439,
+                0.7250672951651767
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_18",
+              "pre_solve_rope_velocity_m_s": [
+                0.11922608352968733,
+                -0.1423197118866637,
+                -0.30880537600660357
+              ]
+            },
+            "normal_impulse_ns": 0.7640834673484783,
+            "in_place_impulse_ns": 0.7640834673484783,
+            "contact_time_s": 3.269199999999673
+          },
+          "3": {
+            "first_contact": {
+              "time_s": 5.598800000002966,
+              "point_m": [
+                0.9249907898973538,
+                -0.024995196151690383,
+                0.7830540670469478
+              ],
+              "block_center_m": [
+                0.9,
+                5.586572394165907e-16,
+                0.7749991236554886
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_18",
+              "pre_solve_rope_velocity_m_s": [
+                -1.6840257694320662,
+                1.7111598566446,
+                0.11421557194617638
+              ]
+            },
+            "normal_impulse_ns": 1.39361294194785,
+            "in_place_impulse_ns": 1.39361294194785,
+            "contact_time_s": 3.4879999999996487
+          },
+          "4": {
+            "first_contact": {
+              "time_s": 5.654000000003083,
+              "point_m": [
+                0.9243700398030527,
+                -0.020332098580098268,
+                0.8008299216447688
+              ],
+              "block_center_m": [
+                0.897314329346054,
+                0.0029002431458586466,
+                0.8253887316592459
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_17",
+              "pre_solve_rope_velocity_m_s": [
+                0.17184532818598575,
+                0.300170997351555,
+                0.14656725975931684
+              ]
+            },
+            "normal_impulse_ns": 0.003047838153607067,
+            "in_place_impulse_ns": 0.003047838153607067,
+            "contact_time_s": 0.005199999999999999
+          },
+          "5": {
+            "first_contact": null,
+            "normal_impulse_ns": 0.0,
+            "in_place_impulse_ns": 0.0,
+            "contact_time_s": 0.0
+          }
+        },
+        "direct_robot_block_impulses_ns": {},
+        "rope_robot_normal_impulse_ns": 0.0,
+        "robot_table_normal_impulse_ns": 0.0,
+        "pre_action_rope_block_contact_steps": 0,
+        "maximum_pre_action_block_drift_m": 5.338026432988308e-06,
+        "table_edge_contact": {
+          "normal_impulse_ns": 0.0,
+          "first_time_s": null
+        },
+        "final_blocks": [
+          {
+            "layer": 1,
+            "center_m": [
+              0.9080347327200016,
+              0.0027296644069495636,
+              0.674999733214862
+            ],
+            "tilt_deg": 0.00039455428868334104
+          },
+          {
+            "layer": 2,
+            "center_m": [
+              0.9007855890391917,
+              0.0012477065579013717,
+              0.7249993984425365
+            ],
+            "tilt_deg": 0.000635707725641245
+          },
+          {
+            "layer": 3,
+            "center_m": [
+              0.8946552905046795,
+              0.0048120606876071005,
+              0.7749990456299765
+            ],
+            "tilt_deg": 0.0006999340287092478
+          },
+          {
+            "layer": 4,
+            "center_m": [
+              0.8982467530672054,
+              0.0028331779454477336,
+              0.8249988716905099
+            ],
+            "tilt_deg": 0.0006499819758477169
+          },
+          {
+            "layer": 5,
+            "center_m": [
+              0.9011958143484851,
+              0.0017187652505519576,
+              0.874998793802423
+            ],
+            "tilt_deg": 0.0006389524693411296
+          }
+        ],
+        "remaining_stack_stability_evaluated": false
+      },
+      "peak_arm_error_deg": 2.8104748790382623,
+      "target_removed_from_stack": false,
+      "target_final_center_m": [
+        0.894656086931642,
+        0.0048124509769717615,
+        0.7749990454022113
+      ],
+      "first_contact_layers": [
+        [
+          3,
+          5.598800000002966
+        ],
+        [
+          4,
+          5.654000000003083
+        ],
+        [
+          2,
+          5.893400000003588
+        ],
+        [
+          1,
+          5.916200000003636
+        ]
+      ],
+      "first_layer_contacted": 3,
+      "mass_only_change_verified": true
+    },
+    {
+      "directory": "/home/email/Workspace/rope/nero_mujoco/build/stacked_mass_01/mass_125",
+      "mass_factor": 1.25,
+      "rope_mass_kg": 0.03908125,
+      "valid": true,
+      "completed": true,
+      "hit": true,
+      "ejected": false,
+      "outcome": "target_hit_not_ejected",
+      "ejection": {
+        "target_index": 3,
+        "ejected": false,
+        "first_separation": {
+          "time_s": 6.471000000004807,
+          "position_m": [
+            0.8031216546510704,
+            -0.016696052922559892,
+            0.7500741045857237
+          ],
+          "horizontal_speed_m_s": 0.4943519749025266,
+          "horizontal_clearance_m": 0.029375860496233322,
+          "first_contact_s": 5.603800000002977
+        },
+        "confirmed_time_s": null,
+        "maximum_horizontal_displacement_m": 0.24052129185303295,
+        "maximum_horizontal_speed_m_s": 0.9610112072396378,
+        "maximum_horizontal_clearance_m": 0.15415775728339726,
+        "first_impact_windows_s": {
+          "0.05": {
+            "normal_impulse_ns": 0.05077974575960946,
+            "net_impulse_world_ns": [
+              -0.03922013300179942,
+              0.035143051614547303,
+              0.007886177487597849
+            ]
+          },
+          "0.1": {
+            "normal_impulse_ns": 0.06715788673177554,
+            "net_impulse_world_ns": [
+              -0.053029696689501596,
+              0.04216842297758284,
+              0.005655826870641855
+            ]
+          },
+          "0.2": {
+            "normal_impulse_ns": 0.13615020684601478,
+            "net_impulse_world_ns": [
+              -0.10943665519217335,
+              0.03941173118152546,
+              -0.017779369164348215
+            ]
+          }
+        },
+        "criterion": "Target contacted in original stack region, then clears original column by 5 mm with no other-block contact. At separation its center remains within 25 mm below original layer and horizontal speed is at least 0.3 m/s. Separation persists for at least 50 ms; remaining stack stability is not required."
+      },
+      "contacts": {
+        "target_index": 3,
+        "blocks": {
+          "1": {
+            "first_contact": {
+              "time_s": 5.924800000003654,
+              "point_m": [
+                0.8674689340175418,
+                0.022937867279458898,
+                0.6854520769520971
+              ],
+              "block_center_m": [
+                0.9009606665168036,
+                0.010540269247559629,
+                0.6762553414552825
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_22",
+              "pre_solve_rope_velocity_m_s": [
+                0.21422042431673186,
+                -0.8000138967150048,
+                -0.033827765972833435
+              ]
+            },
+            "normal_impulse_ns": 0.014908307071453622,
+            "in_place_impulse_ns": 0.014908307071453622,
+            "contact_time_s": 0.17160000000000286
+          },
+          "2": {
+            "first_contact": {
+              "time_s": 5.884200000003569,
+              "point_m": [
+                0.9050321266819239,
+                0.04392417221387869,
+                0.7514647330807767
+              ],
+              "block_center_m": [
+                0.897059511172531,
+                0.011058163324894333,
+                0.7258451137431636
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_18",
+              "pre_solve_rope_velocity_m_s": [
+                -0.009382849389042824,
+                -0.17901684447420385,
+                -0.2741301942206993
+              ]
+            },
+            "normal_impulse_ns": 0.39560458382167885,
+            "in_place_impulse_ns": 0.12852060702432702,
+            "contact_time_s": 2.5473999999997523
+          },
+          "3": {
+            "first_contact": {
+              "time_s": 5.603800000002977,
+              "point_m": [
+                0.9248016944293688,
+                -0.024896719229709412,
+                0.7810066562851948
+              ],
+              "block_center_m": [
+                0.9,
+                5.620025754127061e-16,
+                0.7749990391400757
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_18",
+              "pre_solve_rope_velocity_m_s": [
+                -1.664572586436066,
+                1.7027775744897304,
+                -0.10827520449309258
+              ]
+            },
+            "normal_impulse_ns": 0.4416654099475574,
+            "in_place_impulse_ns": 0.3334291737536676,
+            "contact_time_s": 0.805199999999944
+          },
+          "4": {
+            "first_contact": {
+              "time_s": 5.679800000003137,
+              "point_m": [
+                0.9240576941127409,
+                -0.017328047731609373,
+                0.8010354139446356
+              ],
+              "block_center_m": [
+                0.8958047841346536,
+                0.004573572776574255,
+                0.8254641104406788
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_16",
+              "pre_solve_rope_velocity_m_s": [
+                0.24855222266389432,
+                0.43027008139249456,
+                0.006186789082807342
+              ]
+            },
+            "normal_impulse_ns": 0.0032244452093445303,
+            "in_place_impulse_ns": 0.0009920525037588083,
+            "contact_time_s": 0.008599999999999997
+          },
+          "5": {
+            "first_contact": null,
+            "normal_impulse_ns": 0.0,
+            "in_place_impulse_ns": 0.0,
+            "contact_time_s": 0.0
+          }
+        },
+        "direct_robot_block_impulses_ns": {},
+        "rope_robot_normal_impulse_ns": 0.00038451897326677027,
+        "robot_table_normal_impulse_ns": 0.0,
+        "pre_action_rope_block_contact_steps": 0,
+        "maximum_pre_action_block_drift_m": 5.338026432988308e-06,
+        "table_edge_contact": {
+          "normal_impulse_ns": 0.0,
+          "first_time_s": null
+        },
+        "final_blocks": [
+          {
+            "layer": 1,
+            "center_m": [
+              0.775988064820029,
+              -0.005835370466671631,
+              0.4749999494369982
+            ],
+            "tilt_deg": 89.999999999999
+          },
+          {
+            "layer": 2,
+            "center_m": [
+              0.8249418838903607,
+              -0.1278151099688224,
+              0.47499994985014027
+            ],
+            "tilt_deg": 90.00000150957415
+          },
+          {
+            "layer": 3,
+            "center_m": [
+              0.6855646938083653,
+              -0.10894028399248033,
+              0.47499994943699825
+            ],
+            "tilt_deg": 89.99999999999872
+          },
+          {
+            "layer": 4,
+            "center_m": [
+              0.6557337062747899,
+              -0.16745346773884942,
+              0.4749999494369982
+            ],
+            "tilt_deg": 89.99999999999932
+          },
+          {
+            "layer": 5,
+            "center_m": [
+              0.5948222340161591,
+              -0.19163201335958682,
+              0.47499994943699825
+            ],
+            "tilt_deg": 90.00000000000139
+          }
+        ],
+        "remaining_stack_stability_evaluated": false
+      },
+      "peak_arm_error_deg": 2.8063613557528435,
+      "target_removed_from_stack": true,
+      "target_final_center_m": [
+        0.6855646938083694,
+        -0.10894028399247703,
+        0.474999949436998
+      ],
+      "first_contact_layers": [
+        [
+          3,
+          5.603800000002977
+        ],
+        [
+          4,
+          5.679800000003137
+        ],
+        [
+          2,
+          5.884200000003569
+        ],
+        [
+          1,
+          5.924800000003654
+        ]
+      ],
+      "first_layer_contacted": 3,
+      "mass_only_change_verified": true
+    },
+    {
+      "directory": "/home/email/Workspace/rope/nero_mujoco/build/stacked_mass_01/mass_135",
+      "mass_factor": 1.35,
+      "rope_mass_kg": 0.042207749999999995,
+      "valid": true,
+      "completed": true,
+      "hit": true,
+      "ejected": false,
+      "outcome": "target_hit_not_ejected",
+      "ejection": {
+        "target_index": 3,
+        "ejected": false,
+        "first_separation": null,
+        "confirmed_time_s": null,
+        "maximum_horizontal_displacement_m": 0.20504411860864027,
+        "maximum_horizontal_speed_m_s": 0.7922038066800471,
+        "maximum_horizontal_clearance_m": 0.10223409787155227,
+        "first_impact_windows_s": {
+          "0.05": {
+            "normal_impulse_ns": 0.009751525527753659,
+            "net_impulse_world_ns": [
+              -0.0049522897109088035,
+              0.008612359213564643,
+              -0.004207218958000609
+            ]
+          },
+          "0.1": {
+            "normal_impulse_ns": 0.012531077850033833,
+            "net_impulse_world_ns": [
+              -0.005494808234487939,
+              0.00949589051566167,
+              -0.0071135689806176685
+            ]
+          },
+          "0.2": {
+            "normal_impulse_ns": 0.03476485113274997,
+            "net_impulse_world_ns": [
+              -0.009330640217511583,
+              0.007551361107733403,
+              -0.031007624405389067
+            ]
+          }
+        },
+        "criterion": "Target contacted in original stack region, then clears original column by 5 mm with no other-block contact. At separation its center remains within 25 mm below original layer and horizontal speed is at least 0.3 m/s. Separation persists for at least 50 ms; remaining stack stability is not required."
+      },
+      "contacts": {
+        "target_index": 3,
+        "blocks": {
+          "1": {
+            "first_contact": {
+              "time_s": 5.977000000003764,
+              "point_m": [
+                0.8723653322057395,
+                -0.025180701301346985,
+                0.6997181803030473
+              ],
+              "block_center_m": [
+                0.8984230142373064,
+                0.0012189281006411354,
+                0.6774573346769782
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_23",
+              "pre_solve_rope_velocity_m_s": [
+                1.0211547526186862,
+                -0.43736947418871397,
+                0.7223219117423317
+              ]
+            },
+            "normal_impulse_ns": 0.2963189341359277,
+            "in_place_impulse_ns": 0.2963189341359277,
+            "contact_time_s": 2.7549999999997294
+          },
+          "2": {
+            "first_contact": {
+              "time_s": 5.939000000003684,
+              "point_m": [
+                0.8671148425927578,
+                0.02472521552531798,
+                0.7447584556512208
+              ],
+              "block_center_m": [
+                0.8954593874806541,
+                0.0018309624381787322,
+                0.7267207796374772
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_19",
+              "pre_solve_rope_velocity_m_s": [
+                0.36221662898457696,
+                -0.028696504471079742,
+                -0.33428789233851425
+              ]
+            },
+            "normal_impulse_ns": 0.17055611810715976,
+            "in_place_impulse_ns": 0.17055611810715976,
+            "contact_time_s": 0.27220000000000266
+          },
+          "3": {
+            "first_contact": {
+              "time_s": 5.6098000000029895,
+              "point_m": [
+                0.9249975236672269,
+                -0.02499760590534217,
+                0.7999973792625453
+              ],
+              "block_center_m": [
+                0.8999999214024277,
+                3.2070591946215514e-07,
+                0.7749989482965646
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_17",
+              "pre_solve_rope_velocity_m_s": [
+                0.35018862190101296,
+                0.5086786959287433,
+                -0.21311109744509338
+              ]
+            },
+            "normal_impulse_ns": 0.24154279252551825,
+            "in_place_impulse_ns": 0.1912762888865844,
+            "contact_time_s": 0.43479999999998475
+          },
+          "4": {
+            "first_contact": {
+              "time_s": 5.60520000000298,
+              "point_m": [
+                0.9249979262221849,
+                -0.024998611104776795,
+                0.8027873534427824
+              ],
+              "block_center_m": [
+                0.9,
+                7.921361775477297e-16,
+                0.8249989219793806
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_17",
+              "pre_solve_rope_velocity_m_s": [
+                -1.128026292416589,
+                1.6023668235289725,
+                -0.671481686339305
+              ]
+            },
+            "normal_impulse_ns": 0.25534880166810814,
+            "in_place_impulse_ns": 0.1669963818472042,
+            "contact_time_s": 0.4979999999999778
+          },
+          "5": {
+            "first_contact": null,
+            "normal_impulse_ns": 0.0,
+            "in_place_impulse_ns": 0.0,
+            "contact_time_s": 0.0
+          }
+        },
+        "direct_robot_block_impulses_ns": {},
+        "rope_robot_normal_impulse_ns": 0.003831836046396494,
+        "robot_table_normal_impulse_ns": 0.0,
+        "pre_action_rope_block_contact_steps": 0,
+        "maximum_pre_action_block_drift_m": 5.338026432988308e-06,
+        "table_edge_contact": {
+          "normal_impulse_ns": 0.0,
+          "first_time_s": null
+        },
+        "final_blocks": [
+          {
+            "layer": 1,
+            "center_m": [
+              0.9006242381775355,
+              0.0026472795593728256,
+              0.6749997296112902
+            ],
+            "tilt_deg": 6.931884925553087e-05
+          },
+          {
+            "layer": 2,
+            "center_m": [
+              0.9094651165229022,
+              0.011734672638395312,
+              0.7249996173747216
+            ],
+            "tilt_deg": 0.00018366256755461717
+          },
+          {
+            "layer": 3,
+            "center_m": [
+              0.7382030968722857,
+              -0.12595575697076164,
+              0.47499994943699825
+            ],
+            "tilt_deg": 3.6222548091772e-06
+          },
+          {
+            "layer": 4,
+            "center_m": [
+              0.6999797295789053,
+              -0.07289414530503102,
+              0.4749999494369984
+            ],
+            "tilt_deg": 180.0
+          },
+          {
+            "layer": 5,
+            "center_m": [
+              0.5154296512329842,
+              -0.09460391747300213,
+              0.4749999494369984
+            ],
+            "tilt_deg": 180.0
+          }
+        ],
+        "remaining_stack_stability_evaluated": false
+      },
+      "peak_arm_error_deg": 2.798011796276573,
+      "target_removed_from_stack": true,
+      "target_final_center_m": [
+        0.7382030968722857,
+        -0.12595575697076744,
+        0.47499994943699825
+      ],
+      "first_contact_layers": [
+        [
+          4,
+          5.60520000000298
+        ],
+        [
+          3,
+          5.6098000000029895
+        ],
+        [
+          2,
+          5.939000000003684
+        ],
+        [
+          1,
+          5.977000000003764
+        ]
+      ],
+      "first_layer_contacted": 4,
+      "mass_only_change_verified": true
+    },
+    {
+      "directory": "/home/email/Workspace/rope/nero_mujoco/build/stacked_mass_01/mass_150",
+      "mass_factor": 1.5,
+      "rope_mass_kg": 0.04689749999999999,
+      "valid": true,
+      "completed": true,
+      "hit": true,
+      "ejected": false,
+      "outcome": "target_hit_not_ejected",
+      "ejection": {
+        "target_index": 3,
+        "ejected": false,
+        "first_separation": {
+          "time_s": 6.233000000004305,
+          "position_m": [
+            0.823945346931146,
+            -0.005932863540491224,
+            0.7649014606027472
+          ],
+          "horizontal_speed_m_s": 0.4484575896175346,
+          "horizontal_clearance_m": 0.011499890378607394,
+          "first_contact_s": 5.586800000002941
+        },
+        "confirmed_time_s": null,
+        "maximum_horizontal_displacement_m": 0.43522145711865234,
+        "maximum_horizontal_speed_m_s": 1.4331939898542168,
+        "maximum_horizontal_clearance_m": 0.3702671501038357,
+        "first_impact_windows_s": {
+          "0.05": {
+            "normal_impulse_ns": 0.015792629473929787,
+            "net_impulse_world_ns": [
+              -0.005804956785740954,
+              0.011389329689057351,
+              -0.009880742988171463
+            ]
+          },
+          "0.1": {
+            "normal_impulse_ns": 0.016044827380304497,
+            "net_impulse_world_ns": [
+              -0.005834136914341492,
+              0.011558024538967208,
+              -0.01010474777435704
+            ]
+          },
+          "0.2": {
+            "normal_impulse_ns": 0.02271343913757117,
+            "net_impulse_world_ns": [
+              -0.008064317379506789,
+              0.013096873157454501,
+              -0.01686261659323483
+            ]
+          }
+        },
+        "criterion": "Target contacted in original stack region, then clears original column by 5 mm with no other-block contact. At separation its center remains within 25 mm below original layer and horizontal speed is at least 0.3 m/s. Separation persists for at least 50 ms; remaining stack stability is not required."
+      },
+      "contacts": {
+        "target_index": 3,
+        "blocks": {
+          "1": {
+            "first_contact": {
+              "time_s": 6.047000000003912,
+              "point_m": [
+                0.8719075866693717,
+                -0.026366625036767673,
+                0.699016877254036
+              ],
+              "block_center_m": [
+                0.8976730941957037,
+                0.002393891923469001,
+                0.6794343526809696
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_23",
+              "pre_solve_rope_velocity_m_s": [
+                -0.001195465042190147,
+                0.03463001469235977,
+                -0.1933617150297613
+              ]
+            },
+            "normal_impulse_ns": 0.11491180440189687,
+            "in_place_impulse_ns": 0.05176580281894825,
+            "contact_time_s": 0.2900000000000007
+          },
+          "2": {
+            "first_contact": {
+              "time_s": 5.87520000000355,
+              "point_m": [
+                0.8710733380623599,
+                0.02400077176318819,
+                0.744483901919002
+              ],
+              "block_center_m": [
+                0.90082696743445,
+                0.00421344733752904,
+                0.7256408921850493
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_20",
+              "pre_solve_rope_velocity_m_s": [
+                0.07319987277079099,
+                -0.022433089183646615,
+                -0.20178333332403975
+              ]
+            },
+            "normal_impulse_ns": 0.15519608600809898,
+            "in_place_impulse_ns": 0.06074513913623501,
+            "contact_time_s": 0.43499999999998473
+          },
+          "3": {
+            "first_contact": {
+              "time_s": 5.586800000002941,
+              "point_m": [
+                0.9249789668711024,
+                -0.02498164601613352,
+                0.7999840143577628
+              ],
+              "block_center_m": [
+                0.9000001879042512,
+                2.7388323521705916e-06,
+                0.7749991649773191
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_18",
+              "pre_solve_rope_velocity_m_s": [
+                0.27488179446161337,
+                0.8854750476357526,
+                -0.38376357606105843
+              ]
+            },
+            "normal_impulse_ns": 0.3716898657502196,
+            "in_place_impulse_ns": 0.15070405949888843,
+            "contact_time_s": 0.5803999999999687
+          },
+          "4": {
+            "first_contact": {
+              "time_s": 5.580000000002927,
+              "point_m": [
+                0.9248123597147644,
+                -0.0249029280537439,
+                0.8031608062800577
+              ],
+              "block_center_m": [
+                0.9,
+                7.879296623823323e-16,
+                0.8249989344841853
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_19",
+              "pre_solve_rope_velocity_m_s": [
+                -1.8269168959132573,
+                2.0726513114983964,
+                -0.63173904596393
+              ]
+            },
+            "normal_impulse_ns": 0.26829582991668544,
+            "in_place_impulse_ns": 0.156287719189823,
+            "contact_time_s": 0.559399999999971
+          },
+          "5": {
+            "first_contact": {
+              "time_s": 5.8960000000035935,
+              "point_m": [
+                0.8751305769698073,
+                -0.025511576711928562,
+                0.8710085302945514
+              ],
+              "block_center_m": [
+                0.8805119200833937,
+                0.009379873170046921,
+                0.8753324397106177
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_10",
+              "pre_solve_rope_velocity_m_s": [
+                -0.6004333997074395,
+                0.41310416575913017,
+                -0.1722571992908786
+              ]
+            },
+            "normal_impulse_ns": 0.002808605018382314,
+            "in_place_impulse_ns": 0.0025978427027175516,
+            "contact_time_s": 0.005799999999999998
+          }
+        },
+        "direct_robot_block_impulses_ns": {},
+        "rope_robot_normal_impulse_ns": 0.008547933756007958,
+        "robot_table_normal_impulse_ns": 0.0,
+        "pre_action_rope_block_contact_steps": 0,
+        "maximum_pre_action_block_drift_m": 5.338026432988308e-06,
+        "table_edge_contact": {
+          "normal_impulse_ns": 0.0,
+          "first_time_s": null
+        },
+        "final_blocks": [
+          {
+            "layer": 1,
+            "center_m": [
+              0.7041390219161169,
+              0.011248306146159891,
+              0.47499994943699825
+            ],
+            "tilt_deg": 89.99999999999928
+          },
+          {
+            "layer": 2,
+            "center_m": [
+              0.6429273436076632,
+              -0.06902382423091782,
+              0.4749999494369982
+            ],
+            "tilt_deg": 89.99999999999916
+          },
+          {
+            "layer": 3,
+            "center_m": [
+              0.8305192653823408,
+              -0.4296385194816282,
+              0.47499994943699836
+            ],
+            "tilt_deg": 90.00000000000091
+          },
+          {
+            "layer": 4,
+            "center_m": [
+              0.5881699442914554,
+              -0.10629059734206718,
+              0.47499994943699814
+            ],
+            "tilt_deg": 89.9999999999996
+          },
+          {
+            "layer": 5,
+            "center_m": [
+              0.48617752434093997,
+              -0.13176077715273804,
+              0.47499994943699825
+            ],
+            "tilt_deg": 89.99999999999959
+          }
+        ],
+        "remaining_stack_stability_evaluated": false
+      },
+      "peak_arm_error_deg": 2.7906285902849897,
+      "target_removed_from_stack": true,
+      "target_final_center_m": [
+        0.8305192653823406,
+        -0.4296385194816345,
+        0.47499994943699836
+      ],
+      "first_contact_layers": [
+        [
+          4,
+          5.580000000002927
+        ],
+        [
+          3,
+          5.586800000002941
+        ],
+        [
+          2,
+          5.87520000000355
+        ],
+        [
+          5,
+          5.8960000000035935
+        ],
+        [
+          1,
+          6.047000000003912
+        ]
+      ],
+      "first_layer_contacted": 4,
+      "mass_only_change_verified": true
+    },
+    {
+      "directory": "/home/email/Workspace/rope/nero_mujoco/build/stacked_mass_01/mass_200",
+      "mass_factor": 2.0,
+      "rope_mass_kg": 0.06253,
+      "valid": true,
+      "completed": true,
+      "hit": false,
+      "ejected": false,
+      "outcome": "target_block_not_hit",
+      "ejection": {
+        "target_index": 3,
+        "ejected": false,
+        "first_separation": null,
+        "confirmed_time_s": null,
+        "maximum_horizontal_displacement_m": 0.01301518769802905,
+        "maximum_horizontal_speed_m_s": 0.1990477575536407,
+        "maximum_horizontal_clearance_m": -0.04746538945134455,
+        "first_impact_windows_s": {
+          "0.05": {
+            "normal_impulse_ns": 0.0,
+            "net_impulse_world_ns": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "0.1": {
+            "normal_impulse_ns": 0.0,
+            "net_impulse_world_ns": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "0.2": {
+            "normal_impulse_ns": 0.0,
+            "net_impulse_world_ns": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "criterion": "Target contacted in original stack region, then clears original column by 5 mm with no other-block contact. At separation its center remains within 25 mm below original layer and horizontal speed is at least 0.3 m/s. Separation persists for at least 50 ms; remaining stack stability is not required."
+      },
+      "contacts": {
+        "target_index": 3,
+        "blocks": {
+          "1": {
+            "first_contact": null,
+            "normal_impulse_ns": 0.0,
+            "in_place_impulse_ns": 0.0,
+            "contact_time_s": 0.0
+          },
+          "2": {
+            "first_contact": null,
+            "normal_impulse_ns": 0.0,
+            "in_place_impulse_ns": 0.0,
+            "contact_time_s": 0.0
+          },
+          "3": {
+            "first_contact": null,
+            "normal_impulse_ns": 0.0,
+            "in_place_impulse_ns": 0.0,
+            "contact_time_s": 0.0
+          },
+          "4": {
+            "first_contact": {
+              "time_s": 5.566400000002898,
+              "point_m": [
+                0.9249979287652148,
+                -0.024973786671054838,
+                0.8499984580070316
+              ],
+              "block_center_m": [
+                0.9000002857047978,
+                1.9152027906985478e-05,
+                0.8250012831570352
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_19",
+              "pre_solve_rope_velocity_m_s": [
+                0.15300422407733494,
+                0.49514308920679095,
+                -0.07470258576937505
+              ]
+            },
+            "normal_impulse_ns": 0.07576781786495025,
+            "in_place_impulse_ns": 0.056592677695231006,
+            "contact_time_s": 0.07720000000000016
+          },
+          "5": {
+            "first_contact": {
+              "time_s": 5.560600000002886,
+              "point_m": [
+                0.9249947182007632,
+                -0.024995859539525402,
+                0.8535960175596308
+              ],
+              "block_center_m": [
+                0.9,
+                1.0306817179472178e-15,
+                0.8749988278485211
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_19",
+              "pre_solve_rope_velocity_m_s": [
+                -1.8508622393451628,
+                2.4259386224559427,
+                -0.07972562117704318
+              ]
+            },
+            "normal_impulse_ns": 0.1377904230871631,
+            "in_place_impulse_ns": 0.0414510656580321,
+            "contact_time_s": 0.23420000000000465
+          }
+        },
+        "direct_robot_block_impulses_ns": {},
+        "rope_robot_normal_impulse_ns": 0.019931101927019662,
+        "robot_table_normal_impulse_ns": 0.0,
+        "pre_action_rope_block_contact_steps": 0,
+        "maximum_pre_action_block_drift_m": 5.338026432988308e-06,
+        "table_edge_contact": {
+          "normal_impulse_ns": 0.0,
+          "first_time_s": null
+        },
+        "final_blocks": [
+          {
+            "layer": 1,
+            "center_m": [
+              0.9016331560040528,
+              0.002018283203880233,
+              0.67499955369319
+            ],
+            "tilt_deg": 4.9186551090243534e-05
+          },
+          {
+            "layer": 2,
+            "center_m": [
+              0.9035262372452505,
+              0.004889004914013028,
+              0.7249994071184086
+            ],
+            "tilt_deg": 6.181462706686214e-05
+          },
+          {
+            "layer": 3,
+            "center_m": [
+              0.904689757620265,
+              0.008281438769136255,
+              0.7749993364313729
+            ],
+            "tilt_deg": 9.176378849916553e-05
+          },
+          {
+            "layer": 4,
+            "center_m": [
+              0.9656651716353037,
+              0.08559698641444227,
+              0.4749999494369982
+            ],
+            "tilt_deg": 90.00000000000088
+          },
+          {
+            "layer": 5,
+            "center_m": [
+              0.45057227937912114,
+              0.1950816635487423,
+              0.4749999494369984
+            ],
+            "tilt_deg": 179.99999704244132
+          }
+        ],
+        "remaining_stack_stability_evaluated": false
+      },
+      "peak_arm_error_deg": 2.7281847396693673,
+      "target_removed_from_stack": false,
+      "target_final_center_m": [
+        0.9046897689637189,
+        0.008281429141508603,
+        0.7749989624722171
+      ],
+      "first_contact_layers": [
+        [
+          5,
+          5.560600000002886
+        ],
+        [
+          4,
+          5.566400000002898
+        ]
+      ],
+      "first_layer_contacted": 5,
+      "mass_only_change_verified": true
+    },
+    {
+      "directory": "/home/email/Workspace/rope/nero_mujoco/build/stacked_mass_01/mass_300",
+      "mass_factor": 3.0,
+      "rope_mass_kg": 0.09379499999999998,
+      "valid": true,
+      "completed": true,
+      "hit": false,
+      "ejected": false,
+      "outcome": "target_block_not_hit",
+      "ejection": {
+        "target_index": 3,
+        "ejected": false,
+        "first_separation": null,
+        "confirmed_time_s": null,
+        "maximum_horizontal_displacement_m": 0.00016095692251991522,
+        "maximum_horizontal_speed_m_s": 0.016779887220158943,
+        "maximum_horizontal_clearance_m": -0.049880394021481936,
+        "first_impact_windows_s": {
+          "0.05": {
+            "normal_impulse_ns": 0.0,
+            "net_impulse_world_ns": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "0.1": {
+            "normal_impulse_ns": 0.0,
+            "net_impulse_world_ns": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "0.2": {
+            "normal_impulse_ns": 0.0,
+            "net_impulse_world_ns": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "criterion": "Target contacted in original stack region, then clears original column by 5 mm with no other-block contact. At separation its center remains within 25 mm below original layer and horizontal speed is at least 0.3 m/s. Separation persists for at least 50 ms; remaining stack stability is not required."
+      },
+      "contacts": {
+        "target_index": 3,
+        "blocks": {
+          "1": {
+            "first_contact": null,
+            "normal_impulse_ns": 0.0,
+            "in_place_impulse_ns": 0.0,
+            "contact_time_s": 0.0
+          },
+          "2": {
+            "first_contact": null,
+            "normal_impulse_ns": 0.0,
+            "in_place_impulse_ns": 0.0,
+            "contact_time_s": 0.0
+          },
+          "3": {
+            "first_contact": null,
+            "normal_impulse_ns": 0.0,
+            "in_place_impulse_ns": 0.0,
+            "contact_time_s": 0.0
+          },
+          "4": {
+            "first_contact": null,
+            "normal_impulse_ns": 0.0,
+            "in_place_impulse_ns": 0.0,
+            "contact_time_s": 0.0
+          },
+          "5": {
+            "first_contact": {
+              "time_s": 5.595000000002958,
+              "point_m": [
+                0.9249809427691181,
+                0.003711928144195572,
+                0.8999263198821029
+              ],
+              "block_center_m": [
+                0.9,
+                1.038121023249051e-15,
+                0.8749982500851643
+              ],
+              "in_original_stack_region": true,
+              "rope_geom": "rope_geom_19",
+              "pre_solve_rope_velocity_m_s": [
+                -1.1403974056078416,
+                2.5395758133496256,
+                -0.6462609787926015
+              ]
+            },
+            "normal_impulse_ns": 0.018907963331240736,
+            "in_place_impulse_ns": 0.018907963331240736,
+            "contact_time_s": 0.0018000000000000004
+          }
+        },
+        "direct_robot_block_impulses_ns": {},
+        "rope_robot_normal_impulse_ns": 0.03042050974530942,
+        "robot_table_normal_impulse_ns": 0.0,
+        "pre_action_rope_block_contact_steps": 0,
+        "maximum_pre_action_block_drift_m": 5.338026432988308e-06,
+        "table_edge_contact": {
+          "normal_impulse_ns": 0.024537978074409435,
+          "first_time_s": 5.258000000002247
+        },
+        "final_blocks": [
+          {
+            "layer": 1,
+            "center_m": [
+              0.9000008704326073,
+              1.3372027669636974e-05,
+              0.6749997019089071
+            ],
+            "tilt_deg": 2.831646840510158e-06
+          },
+          {
+            "layer": 2,
+            "center_m": [
+              0.8999937944568851,
+              1.633799827252556e-05,
+              0.7249994236460129
+            ],
+            "tilt_deg": 0.00013752647801284514
+          },
+          {
+            "layer": 3,
+            "center_m": [
+              0.8999887393255047,
+              1.6298562859748294e-05,
+              0.7749992219695655
+            ],
+            "tilt_deg": 0.00013584662899029142
+          },
+          {
+            "layer": 4,
+            "center_m": [
+              0.899985165226456,
+              2.4387166640938426e-05,
+              0.82499902030006
+            ],
+            "tilt_deg": 0.00013637948367109233
+          },
+          {
+            "layer": 5,
+            "center_m": [
+              0.8999458344294631,
+              0.00016277548048297186,
+              0.8749989193654529
+            ],
+            "tilt_deg": 0.00013660645141687732
+          }
+        ],
+        "remaining_stack_stability_evaluated": false
+      },
+      "peak_arm_error_deg": 2.601136692271509,
+      "target_removed_from_stack": false,
+      "target_final_center_m": [
+        0.8999887191996083,
+        1.629915529360389e-05,
+        0.7749986241152658
+      ],
+      "first_contact_layers": [
+        [
+          5,
+          5.595000000002958
+        ]
+      ],
+      "first_layer_contacted": 5,
+      "mass_only_change_verified": true
+    }
+  ],
+  "selected_for_review": {
+    "directory": "/home/email/Workspace/rope/nero_mujoco/build/stacked_mass_01/mass_125",
+    "mass_factor": 1.25,
+    "rope_mass_kg": 0.03908125,
+    "valid": true,
+    "completed": true,
+    "hit": true,
+    "ejected": false,
+    "outcome": "target_hit_not_ejected",
+    "ejection": {
+      "target_index": 3,
+      "ejected": false,
+      "first_separation": {
+        "time_s": 6.471000000004807,
+        "position_m": [
+          0.8031216546510704,
+          -0.016696052922559892,
+          0.7500741045857237
+        ],
+        "horizontal_speed_m_s": 0.4943519749025266,
+        "horizontal_clearance_m": 0.029375860496233322,
+        "first_contact_s": 5.603800000002977
+      },
+      "confirmed_time_s": null,
+      "maximum_horizontal_displacement_m": 0.24052129185303295,
+      "maximum_horizontal_speed_m_s": 0.9610112072396378,
+      "maximum_horizontal_clearance_m": 0.15415775728339726,
+      "first_impact_windows_s": {
+        "0.05": {
+          "normal_impulse_ns": 0.05077974575960946,
+          "net_impulse_world_ns": [
+            -0.03922013300179942,
+            0.035143051614547303,
+            0.007886177487597849
+          ]
+        },
+        "0.1": {
+          "normal_impulse_ns": 0.06715788673177554,
+          "net_impulse_world_ns": [
+            -0.053029696689501596,
+            0.04216842297758284,
+            0.005655826870641855
+          ]
+        },
+        "0.2": {
+          "normal_impulse_ns": 0.13615020684601478,
+          "net_impulse_world_ns": [
+            -0.10943665519217335,
+            0.03941173118152546,
+            -0.017779369164348215
+          ]
+        }
+      },
+      "criterion": "Target contacted in original stack region, then clears original column by 5 mm with no other-block contact. At separation its center remains within 25 mm below original layer and horizontal speed is at least 0.3 m/s. Separation persists for at least 50 ms; remaining stack stability is not required."
+    },
+    "contacts": {
+      "target_index": 3,
+      "blocks": {
+        "1": {
+          "first_contact": {
+            "time_s": 5.924800000003654,
+            "point_m": [
+              0.8674689340175418,
+              0.022937867279458898,
+              0.6854520769520971
+            ],
+            "block_center_m": [
+              0.9009606665168036,
+              0.010540269247559629,
+              0.6762553414552825
+            ],
+            "in_original_stack_region": true,
+            "rope_geom": "rope_geom_22",
+            "pre_solve_rope_velocity_m_s": [
+              0.21422042431673186,
+              -0.8000138967150048,
+              -0.033827765972833435
+            ]
+          },
+          "normal_impulse_ns": 0.014908307071453622,
+          "in_place_impulse_ns": 0.014908307071453622,
+          "contact_time_s": 0.17160000000000286
+        },
+        "2": {
+          "first_contact": {
+            "time_s": 5.884200000003569,
+            "point_m": [
+              0.9050321266819239,
+              0.04392417221387869,
+              0.7514647330807767
+            ],
+            "block_center_m": [
+              0.897059511172531,
+              0.011058163324894333,
+              0.7258451137431636
+            ],
+            "in_original_stack_region": true,
+            "rope_geom": "rope_geom_18",
+            "pre_solve_rope_velocity_m_s": [
+              -0.009382849389042824,
+              -0.17901684447420385,
+              -0.2741301942206993
+            ]
+          },
+          "normal_impulse_ns": 0.39560458382167885,
+          "in_place_impulse_ns": 0.12852060702432702,
+          "contact_time_s": 2.5473999999997523
+        },
+        "3": {
+          "first_contact": {
+            "time_s": 5.603800000002977,
+            "point_m": [
+              0.9248016944293688,
+              -0.024896719229709412,
+              0.7810066562851948
+            ],
+            "block_center_m": [
+              0.9,
+              5.620025754127061e-16,
+              0.7749990391400757
+            ],
+            "in_original_stack_region": true,
+            "rope_geom": "rope_geom_18",
+            "pre_solve_rope_velocity_m_s": [
+              -1.664572586436066,
+              1.7027775744897304,
+              -0.10827520449309258
+            ]
+          },
+          "normal_impulse_ns": 0.4416654099475574,
+          "in_place_impulse_ns": 0.3334291737536676,
+          "contact_time_s": 0.805199999999944
+        },
+        "4": {
+          "first_contact": {
+            "time_s": 5.679800000003137,
+            "point_m": [
+              0.9240576941127409,
+              -0.017328047731609373,
+              0.8010354139446356
+            ],
+            "block_center_m": [
+              0.8958047841346536,
+              0.004573572776574255,
+              0.8254641104406788
+            ],
+            "in_original_stack_region": true,
+            "rope_geom": "rope_geom_16",
+            "pre_solve_rope_velocity_m_s": [
+              0.24855222266389432,
+              0.43027008139249456,
+              0.006186789082807342
+            ]
+          },
+          "normal_impulse_ns": 0.0032244452093445303,
+          "in_place_impulse_ns": 0.0009920525037588083,
+          "contact_time_s": 0.008599999999999997
+        },
+        "5": {
+          "first_contact": null,
+          "normal_impulse_ns": 0.0,
+          "in_place_impulse_ns": 0.0,
+          "contact_time_s": 0.0
+        }
+      },
+      "direct_robot_block_impulses_ns": {},
+      "rope_robot_normal_impulse_ns": 0.00038451897326677027,
+      "robot_table_normal_impulse_ns": 0.0,
+      "pre_action_rope_block_contact_steps": 0,
+      "maximum_pre_action_block_drift_m": 5.338026432988308e-06,
+      "table_edge_contact": {
+        "normal_impulse_ns": 0.0,
+        "first_time_s": null
+      },
+      "final_blocks": [
+        {
+          "layer": 1,
+          "center_m": [
+            0.775988064820029,
+            -0.005835370466671631,
+            0.4749999494369982
+          ],
+          "tilt_deg": 89.999999999999
+        },
+        {
+          "layer": 2,
+          "center_m": [
+            0.8249418838903607,
+            -0.1278151099688224,
+            0.47499994985014027
+          ],
+          "tilt_deg": 90.00000150957415
+        },
+        {
+          "layer": 3,
+          "center_m": [
+            0.6855646938083653,
+            -0.10894028399248033,
+            0.47499994943699825
+          ],
+          "tilt_deg": 89.99999999999872
+        },
+        {
+          "layer": 4,
+          "center_m": [
+            0.6557337062747899,
+            -0.16745346773884942,
+            0.4749999494369982
+          ],
+          "tilt_deg": 89.99999999999932
+        },
+        {
+          "layer": 5,
+          "center_m": [
+            0.5948222340161591,
+            -0.19163201335958682,
+            0.47499994943699825
+          ],
+          "tilt_deg": 90.00000000000139
+        }
+      ],
+      "remaining_stack_stability_evaluated": false
+    },
+    "peak_arm_error_deg": 2.8063613557528435,
+    "target_removed_from_stack": true,
+    "target_final_center_m": [
+      0.6855646938083694,
+      -0.10894028399247703,
+      0.474999949436998
+    ],
+    "first_contact_layers": [
+      [
+        3,
+        5.603800000002977
+      ],
+      [
+        4,
+        5.679800000003137
+      ],
+      [
+        2,
+        5.884200000003569
+      ],
+      [
+        1,
+        5.924800000003654
+      ]
+    ],
+    "first_layer_contacted": 3,
+    "mass_only_change_verified": true
+  },
+  "strict_flight_successes": 0,
+  "target_removed_cases": 3,
+  "selected_repeat_saved_qpos_max_error": 0.0,
+  "source_preserved": {
+    "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.scene.xml": true,
+    "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.scene.json": true,
+    "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.npz": true,
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.xml": true,
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.json": true,
+    "/home/email/Workspace/rope/nero_mujoco/AGENTS.md": true
+  },
+  "interpretation": "Target removal and strict airborne ejection are separate measurements. The 1.25x case preserves first contact on layer three and removes it, but includes continued rope pulling and other-block collisions. The 50 ms unsupported-flight criterion was not achieved in this scan."
+}

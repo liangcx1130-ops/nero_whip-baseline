@@ -1,0 +1,5 @@
+{
+  "build/verification/whip_lower_tcp/original_reference.html": "build/verification/whip_60mm/csv_reference.html",
+  "build/verification/first_forward/first_forward_hit.html": "build/verification/table_edge/previous_candidate_interference.html",
+  "build/verification/first_forward/baseline.html": "build/verification/table_edge/A_original.html"
+}

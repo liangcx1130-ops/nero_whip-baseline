@@ -1,0 +1,137 @@
+{
+  "physical_model_invariants_verified": true,
+  "preparation_and_finish_verified": true,
+  "terminal_reference_posture": {
+    "joint1_deg": 72.37218557794142,
+    "upper_arm_elevation_deg": -17.63708475127623,
+    "shoulder_tcp_elevation_deg": -16.20762001800723,
+    "tool_elevation_deg": -14.95803008609648
+  },
+  "terminal_actual_posture": {
+    "joint1_deg": 72.3084090198908,
+    "upper_arm_elevation_deg": -17.700831353128592,
+    "shoulder_tcp_elevation_deg": -16.27881518907904,
+    "tool_elevation_deg": -15.043401784336528
+  },
+  "reference_limits_verified": true,
+  "impulse_diagnosis_100ms": {
+    "control": {
+      "rope_horizontal_impulse_ns": 0.0677519345877989,
+      "net_horizontal_momentum_change_ns": 0.0014809801794237905,
+      "net_to_rope_impulse_magnitude_ratio": 0.02185886186769481,
+      "opposing_friction_projection_ratio": 0.9908187089301063
+    },
+    "selected": {
+      "rope_horizontal_impulse_ns": 0.08349927358156434,
+      "net_horizontal_momentum_change_ns": 0.006063242899739654,
+      "net_to_rope_impulse_magnitude_ratio": 0.07261431913915892,
+      "opposing_friction_projection_ratio": 0.9364018658155607
+    }
+  },
+  "search_trial_count": 21,
+  "search_feasible_count": 12,
+  "search_fast_ejection_count": 0,
+  "verification": {
+    "selected_search": {
+      "name": "cem_0_3",
+      "parameters": {
+        "lift_deg": 6.6236039956028625,
+        "wrist_deg": 8.59724868449917,
+        "advance_s": -0.021302574227174555,
+        "azimuth_deg": 60.0,
+        "bend_deg": 40.0,
+        "mass_factor": 1.25
+      },
+      "feasible": true,
+      "score": 0.039139807332104745,
+      "first_layer": 3,
+      "early_displacement_m": 0.02499558543742243,
+      "early_peak_speed_m_s": 0.31817305278143115,
+      "fast_ejected": false,
+      "ejected": false,
+      "valid": true,
+      "completed": true,
+      "hit": true,
+      "elapsed_s": 64.08979076399999
+    },
+    "checks": [
+      {
+        "name": "control_forces",
+        "parameters": {
+          "lift_deg": 6.0,
+          "wrist_deg": 0.0,
+          "advance_s": 0.0,
+          "azimuth_deg": 60.0,
+          "bend_deg": 40.0,
+          "mass_factor": 1.25
+        },
+        "feasible": true,
+        "score": 0.021763447953534677,
+        "first_layer": 3,
+        "early_displacement_m": 0.012795371179223261,
+        "early_peak_speed_m_s": 0.18134564047580848,
+        "fast_ejected": false,
+        "valid": true,
+        "completed": true,
+        "ejected": false,
+        "momentum_balance_max_error_ns": 2.523452926642721e-13,
+        "report": "/home/email/Workspace/rope/nero_mujoco/build/stacked_impulse_01/control_forces/run.json"
+      },
+      {
+        "name": "half_step",
+        "parameters": {
+          "lift_deg": 6.6236039956028625,
+          "wrist_deg": 8.59724868449917,
+          "advance_s": -0.021302574227174555,
+          "azimuth_deg": 60.0,
+          "bend_deg": 40.0,
+          "mass_factor": 1.25
+        },
+        "feasible": true,
+        "score": 0.04276565946877931,
+        "first_layer": 3,
+        "early_displacement_m": 0.026769101959469462,
+        "early_peak_speed_m_s": 0.364162915338616,
+        "fast_ejected": false,
+        "valid": true,
+        "completed": true,
+        "ejected": false,
+        "momentum_balance_max_error_ns": 2.789044607108168e-13,
+        "report": "/home/email/Workspace/rope/nero_mujoco/build/stacked_impulse_01/half_step/run.json"
+      },
+      {
+        "name": "selected",
+        "parameters": {
+          "lift_deg": 6.6236039956028625,
+          "wrist_deg": 8.59724868449917,
+          "advance_s": -0.021302574227174555,
+          "azimuth_deg": 60.0,
+          "bend_deg": 40.0,
+          "mass_factor": 1.25
+        },
+        "feasible": true,
+        "score": 0.039139807332104745,
+        "first_layer": 3,
+        "early_displacement_m": 0.02499558543742243,
+        "early_peak_speed_m_s": 0.31817305278143115,
+        "fast_ejected": false,
+        "valid": true,
+        "completed": true,
+        "ejected": false,
+        "momentum_balance_max_error_ns": 2.5243716809747553e-13,
+        "report": "/home/email/Workspace/rope/nero_mujoco/build/stacked_impulse_01/selected/run.json"
+      }
+    ],
+    "source_preserved": {
+      "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.scene.xml": true,
+      "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.scene.json": true,
+      "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.npz": true,
+      "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.xml": true,
+      "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.json": true,
+      "/home/email/Workspace/rope/nero_mujoco/AGENTS.md": true
+    },
+    "search_trials": 21,
+    "full_episode_verified": true,
+    "force_impulse_balance_verified": true
+  }
+}

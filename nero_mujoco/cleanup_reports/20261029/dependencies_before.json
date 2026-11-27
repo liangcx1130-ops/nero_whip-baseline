@@ -1,0 +1,5233 @@
+{
+  "imports": [
+    {
+      "file": "validate_tasks.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "validate_tasks.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "validate_tasks.py",
+      "module": "concurrent.futures",
+      "line": 5
+    },
+    {
+      "file": "validate_tasks.py",
+      "module": "json",
+      "line": 6
+    },
+    {
+      "file": "validate_tasks.py",
+      "module": "math",
+      "line": 7
+    },
+    {
+      "file": "validate_tasks.py",
+      "module": "pathlib",
+      "line": 8
+    },
+    {
+      "file": "validate_tasks.py",
+      "module": "numpy",
+      "line": 9
+    },
+    {
+      "file": "validate_tasks.py",
+      "module": "build_scene",
+      "line": 11
+    },
+    {
+      "file": "validate_tasks.py",
+      "module": "control",
+      "line": 12
+    },
+    {
+      "file": "validate_tasks.py",
+      "module": "run_task",
+      "line": 13
+    },
+    {
+      "file": "lower_whip.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "lower_whip.py",
+      "module": "argparse",
+      "line": 5
+    },
+    {
+      "file": "lower_whip.py",
+      "module": "hashlib",
+      "line": 6
+    },
+    {
+      "file": "lower_whip.py",
+      "module": "json",
+      "line": 7
+    },
+    {
+      "file": "lower_whip.py",
+      "module": "math",
+      "line": 8
+    },
+    {
+      "file": "lower_whip.py",
+      "module": "pathlib",
+      "line": 9
+    },
+    {
+      "file": "lower_whip.py",
+      "module": "mujoco",
+      "line": 11
+    },
+    {
+      "file": "lower_whip.py",
+      "module": "numpy",
+      "line": 12
+    },
+    {
+      "file": "lower_whip.py",
+      "module": "build_scene",
+      "line": 14
+    },
+    {
+      "file": "lower_whip.py",
+      "module": "control",
+      "line": 15
+    },
+    {
+      "file": "lower_whip.py",
+      "module": "demonstrations",
+      "line": 16
+    },
+    {
+      "file": "lower_whip.py",
+      "module": "tasks.common",
+      "line": 17
+    },
+    {
+      "file": "check_model.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "check_model.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "check_model.py",
+      "module": "pathlib",
+      "line": 5
+    },
+    {
+      "file": "check_model.py",
+      "module": "numpy",
+      "line": 6
+    },
+    {
+      "file": "check_model.py",
+      "module": "prepare_urdf",
+      "line": 7
+    },
+    {
+      "file": "check_model.py",
+      "module": "control",
+      "line": 8
+    },
+    {
+      "file": "check_model.py",
+      "module": "mujoco",
+      "line": 12
+    },
+    {
+      "file": "prepare_urdf.py",
+      "module": "__future__",
+      "line": 7
+    },
+    {
+      "file": "prepare_urdf.py",
+      "module": "argparse",
+      "line": 9
+    },
+    {
+      "file": "prepare_urdf.py",
+      "module": "hashlib",
+      "line": 10
+    },
+    {
+      "file": "prepare_urdf.py",
+      "module": "json",
+      "line": 11
+    },
+    {
+      "file": "prepare_urdf.py",
+      "module": "re",
+      "line": 12
+    },
+    {
+      "file": "prepare_urdf.py",
+      "module": "pathlib",
+      "line": 13
+    },
+    {
+      "file": "prepare_urdf.py",
+      "module": "shutil",
+      "line": 14
+    },
+    {
+      "file": "prepare_urdf.py",
+      "module": "xml.etree.ElementTree",
+      "line": 15
+    },
+    {
+      "file": "prepare_urdf.py",
+      "module": "control",
+      "line": 176
+    },
+    {
+      "file": "prepare_urdf.py",
+      "module": "mujoco",
+      "line": 177
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "argparse",
+      "line": 5
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "concurrent.futures",
+      "line": 6
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "hashlib",
+      "line": 7
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "json",
+      "line": 8
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "os",
+      "line": 9
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "pathlib",
+      "line": 10
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "xml.etree.ElementTree",
+      "line": 11
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "mujoco",
+      "line": 13
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "numpy",
+      "line": 14
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "build_scene",
+      "line": 16
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "control",
+      "line": 17
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "demonstrations",
+      "line": 18
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "run_task",
+      "line": 20
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "tasks.common",
+      "line": 21
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "module": "tasks.whip",
+      "line": 22
+    },
+    {
+      "file": "refine_demonstration.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "refine_demonstration.py",
+      "module": "argparse",
+      "line": 5
+    },
+    {
+      "file": "refine_demonstration.py",
+      "module": "concurrent.futures",
+      "line": 6
+    },
+    {
+      "file": "refine_demonstration.py",
+      "module": "hashlib",
+      "line": 7
+    },
+    {
+      "file": "refine_demonstration.py",
+      "module": "json",
+      "line": 8
+    },
+    {
+      "file": "refine_demonstration.py",
+      "module": "os",
+      "line": 9
+    },
+    {
+      "file": "refine_demonstration.py",
+      "module": "pathlib",
+      "line": 10
+    },
+    {
+      "file": "refine_demonstration.py",
+      "module": "numpy",
+      "line": 12
+    },
+    {
+      "file": "refine_demonstration.py",
+      "module": "demonstrations",
+      "line": 14
+    },
+    {
+      "file": "refine_demonstration.py",
+      "module": "run_task",
+      "line": 15
+    },
+    {
+      "file": "refine_demonstration.py",
+      "module": "tasks.common",
+      "line": 16
+    },
+    {
+      "file": "refine_demonstration.py",
+      "module": "tasks.whip",
+      "line": 17
+    },
+    {
+      "file": "analyze_aim_whip.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "analyze_aim_whip.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "analyze_aim_whip.py",
+      "module": "base64",
+      "line": 5
+    },
+    {
+      "file": "analyze_aim_whip.py",
+      "module": "json",
+      "line": 6
+    },
+    {
+      "file": "analyze_aim_whip.py",
+      "module": "pathlib",
+      "line": 7
+    },
+    {
+      "file": "analyze_aim_whip.py",
+      "module": "numpy",
+      "line": 9
+    },
+    {
+      "file": "analyze_aim_whip.py",
+      "module": "aim_whip",
+      "line": 10
+    },
+    {
+      "file": "analyze_aim_whip.py",
+      "module": "analyze_table_edge",
+      "line": 11
+    },
+    {
+      "file": "analyze_aim_whip.py",
+      "module": "matplotlib",
+      "line": 74
+    },
+    {
+      "file": "analyze_aim_whip.py",
+      "module": "matplotlib.pyplot",
+      "line": 76
+    },
+    {
+      "file": "analyze_aim_whip.py",
+      "module": "matplotlib.patches",
+      "line": 77
+    },
+    {
+      "file": "target_search_observer.py",
+      "module": "__future__",
+      "line": 2
+    },
+    {
+      "file": "target_search_observer.py",
+      "module": "math",
+      "line": 4
+    },
+    {
+      "file": "target_search_observer.py",
+      "module": "mujoco",
+      "line": 5
+    },
+    {
+      "file": "target_search_observer.py",
+      "module": "numpy",
+      "line": 6
+    },
+    {
+      "file": "target_search_observer.py",
+      "module": "environment_diagnostics",
+      "line": 8
+    },
+    {
+      "file": "control.py",
+      "module": "__future__",
+      "line": 2
+    },
+    {
+      "file": "control.py",
+      "module": "json",
+      "line": 4
+    },
+    {
+      "file": "control.py",
+      "module": "pathlib",
+      "line": 5
+    },
+    {
+      "file": "control.py",
+      "module": "tempfile",
+      "line": 6
+    },
+    {
+      "file": "control.py",
+      "module": "xml.etree.ElementTree",
+      "line": 7
+    },
+    {
+      "file": "control.py",
+      "module": "mujoco",
+      "line": 9
+    },
+    {
+      "file": "control.py",
+      "module": "numpy",
+      "line": 10
+    },
+    {
+      "file": "control.py",
+      "module": "prepare_urdf",
+      "line": 12
+    },
+    {
+      "file": "control.py",
+      "module": "mounting",
+      "line": 34
+    },
+    {
+      "file": "search_actions.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "search_actions.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "search_actions.py",
+      "module": "concurrent.futures",
+      "line": 5
+    },
+    {
+      "file": "search_actions.py",
+      "module": "json",
+      "line": 6
+    },
+    {
+      "file": "search_actions.py",
+      "module": "pathlib",
+      "line": 7
+    },
+    {
+      "file": "search_actions.py",
+      "module": "build_scene",
+      "line": 9
+    },
+    {
+      "file": "search_actions.py",
+      "module": "control",
+      "line": 10
+    },
+    {
+      "file": "search_actions.py",
+      "module": "run_task",
+      "line": 11
+    },
+    {
+      "file": "search_actions.py",
+      "module": "tasks.whip",
+      "line": 12
+    },
+    {
+      "file": "report_target_layout.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "report_target_layout.py",
+      "module": "argparse",
+      "line": 5
+    },
+    {
+      "file": "report_target_layout.py",
+      "module": "csv",
+      "line": 6
+    },
+    {
+      "file": "report_target_layout.py",
+      "module": "gzip",
+      "line": 7
+    },
+    {
+      "file": "report_target_layout.py",
+      "module": "html",
+      "line": 8
+    },
+    {
+      "file": "report_target_layout.py",
+      "module": "json",
+      "line": 9
+    },
+    {
+      "file": "report_target_layout.py",
+      "module": "pathlib",
+      "line": 10
+    },
+    {
+      "file": "report_target_layout.py",
+      "module": "numpy",
+      "line": 12
+    },
+    {
+      "file": "report_target_layout.py",
+      "module": "matplotlib",
+      "line": 16
+    },
+    {
+      "file": "report_target_layout.py",
+      "module": "matplotlib.pyplot",
+      "line": 18
+    },
+    {
+      "file": "report_target_layout.py",
+      "module": "mpl_toolkits.mplot3d.art3d",
+      "line": 19
+    },
+    {
+      "file": "report_target_layout.py",
+      "module": "mujoco",
+      "line": 24
+    },
+    {
+      "file": "build_scene.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "build_scene.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "build_scene.py",
+      "module": "hashlib",
+      "line": 5
+    },
+    {
+      "file": "build_scene.py",
+      "module": "json",
+      "line": 6
+    },
+    {
+      "file": "build_scene.py",
+      "module": "os",
+      "line": 7
+    },
+    {
+      "file": "build_scene.py",
+      "module": "pathlib",
+      "line": 8
+    },
+    {
+      "file": "build_scene.py",
+      "module": "xml.etree.ElementTree",
+      "line": 9
+    },
+    {
+      "file": "build_scene.py",
+      "module": "mujoco",
+      "line": 11
+    },
+    {
+      "file": "build_scene.py",
+      "module": "numpy",
+      "line": 12
+    },
+    {
+      "file": "build_scene.py",
+      "module": "control",
+      "line": 14
+    },
+    {
+      "file": "build_scene.py",
+      "module": "rope_model",
+      "line": 15
+    },
+    {
+      "file": "build_scene.py",
+      "module": "tasks.common",
+      "line": 16
+    },
+    {
+      "file": "build_scene.py",
+      "module": "math",
+      "line": 148
+    },
+    {
+      "file": "build_scene.py",
+      "module": "demonstrations",
+      "line": 187
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "__future__",
+      "line": 2
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "json",
+      "line": 5
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "pathlib",
+      "line": 6
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "shutil",
+      "line": 7
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "time",
+      "line": 8
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "xml.etree.ElementTree",
+      "line": 9
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "mujoco",
+      "line": 11
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "numpy",
+      "line": 12
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "build_scene",
+      "line": 14
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "run_task",
+      "line": 15
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "search_target_layout",
+      "line": 16
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "table_edge_experiment",
+      "line": 17
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "module": "target_search_observer",
+      "line": 18
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "argparse",
+      "line": 5
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "datetime",
+      "line": 6
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "json",
+      "line": 7
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "math",
+      "line": 8
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "pathlib",
+      "line": 9
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "queue",
+      "line": 10
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "time",
+      "line": 11
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "mujoco",
+      "line": 13
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "numpy",
+      "line": 14
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "build_scene",
+      "line": 16
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "control",
+      "line": 17
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "demonstrations",
+      "line": 18
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "tasks.common",
+      "line": 20
+    },
+    {
+      "file": "teach_whip.py",
+      "module": "mujoco",
+      "line": 134
+    },
+    {
+      "file": "analyze_candidate3.py",
+      "module": "__future__",
+      "line": 2
+    },
+    {
+      "file": "analyze_candidate3.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "analyze_candidate3.py",
+      "module": "json",
+      "line": 5
+    },
+    {
+      "file": "analyze_candidate3.py",
+      "module": "pathlib",
+      "line": 6
+    },
+    {
+      "file": "analyze_candidate3.py",
+      "module": "mujoco",
+      "line": 8
+    },
+    {
+      "file": "analyze_candidate3.py",
+      "module": "numpy",
+      "line": 9
+    },
+    {
+      "file": "analyze_candidate3.py",
+      "module": "diagnose_candidate3",
+      "line": 11
+    },
+    {
+      "file": "analyze_candidate3.py",
+      "module": "search_target_layout",
+      "line": 12
+    },
+    {
+      "file": "mounting.py",
+      "module": "math",
+      "line": 2
+    },
+    {
+      "file": "mounting.py",
+      "module": "xml.etree.ElementTree",
+      "line": 3
+    },
+    {
+      "file": "mounting.py",
+      "module": "mujoco",
+      "line": 5
+    },
+    {
+      "file": "mounting.py",
+      "module": "numpy",
+      "line": 6
+    },
+    {
+      "file": "table_edge_layout.py",
+      "module": "pathlib",
+      "line": 2
+    },
+    {
+      "file": "table_edge_layout.py",
+      "module": "hashlib",
+      "line": 3
+    },
+    {
+      "file": "table_edge_layout.py",
+      "module": "json",
+      "line": 4
+    },
+    {
+      "file": "table_edge_layout.py",
+      "module": "math",
+      "line": 5
+    },
+    {
+      "file": "table_edge_layout.py",
+      "module": "xml.etree.ElementTree",
+      "line": 6
+    },
+    {
+      "file": "table_edge_layout.py",
+      "module": "mujoco",
+      "line": 8
+    },
+    {
+      "file": "table_edge_layout.py",
+      "module": "numpy",
+      "line": 9
+    },
+    {
+      "file": "table_edge_layout.py",
+      "module": "build_scene",
+      "line": 11
+    },
+    {
+      "file": "table_edge_layout.py",
+      "module": "control",
+      "line": 12
+    },
+    {
+      "file": "table_edge_layout.py",
+      "module": "rope_model",
+      "line": 13
+    },
+    {
+      "file": "table_edge_layout.py",
+      "module": "table_edge_experiment",
+      "line": 14
+    },
+    {
+      "file": "search_target_layout.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "search_target_layout.py",
+      "module": "argparse",
+      "line": 5
+    },
+    {
+      "file": "search_target_layout.py",
+      "module": "hashlib",
+      "line": 6
+    },
+    {
+      "file": "search_target_layout.py",
+      "module": "json",
+      "line": 7
+    },
+    {
+      "file": "search_target_layout.py",
+      "module": "pathlib",
+      "line": 8
+    },
+    {
+      "file": "search_target_layout.py",
+      "module": "xml.etree.ElementTree",
+      "line": 9
+    },
+    {
+      "file": "search_target_layout.py",
+      "module": "mujoco",
+      "line": 11
+    },
+    {
+      "file": "search_target_layout.py",
+      "module": "numpy",
+      "line": 12
+    },
+    {
+      "file": "search_target_layout.py",
+      "module": "build_scene",
+      "line": 14
+    },
+    {
+      "file": "search_target_layout.py",
+      "module": "run_task",
+      "line": 15
+    },
+    {
+      "file": "search_target_layout.py",
+      "module": "target_search_observer",
+      "line": 16
+    },
+    {
+      "file": "diagnose_forward_strike.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "diagnose_forward_strike.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "diagnose_forward_strike.py",
+      "module": "base64",
+      "line": 5
+    },
+    {
+      "file": "diagnose_forward_strike.py",
+      "module": "json",
+      "line": 6
+    },
+    {
+      "file": "diagnose_forward_strike.py",
+      "module": "pathlib",
+      "line": 7
+    },
+    {
+      "file": "diagnose_forward_strike.py",
+      "module": "mujoco",
+      "line": 8
+    },
+    {
+      "file": "diagnose_forward_strike.py",
+      "module": "numpy",
+      "line": 9
+    },
+    {
+      "file": "diagnose_forward_strike.py",
+      "module": "control",
+      "line": 10
+    },
+    {
+      "file": "diagnose_forward_strike.py",
+      "module": "tasks.whip",
+      "line": 11
+    },
+    {
+      "file": "diagnose_forward_strike.py",
+      "module": "matplotlib",
+      "line": 90
+    },
+    {
+      "file": "diagnose_forward_strike.py",
+      "module": "matplotlib.pyplot",
+      "line": 92
+    },
+    {
+      "file": "diagnose_forward_strike.py",
+      "module": "matplotlib.patches",
+      "line": 93
+    },
+    {
+      "file": "environment_diagnostics.py",
+      "module": "__future__",
+      "line": 2
+    },
+    {
+      "file": "environment_diagnostics.py",
+      "module": "csv",
+      "line": 4
+    },
+    {
+      "file": "environment_diagnostics.py",
+      "module": "gzip",
+      "line": 5
+    },
+    {
+      "file": "environment_diagnostics.py",
+      "module": "json",
+      "line": 6
+    },
+    {
+      "file": "environment_diagnostics.py",
+      "module": "pathlib",
+      "line": 7
+    },
+    {
+      "file": "environment_diagnostics.py",
+      "module": "mujoco",
+      "line": 9
+    },
+    {
+      "file": "environment_diagnostics.py",
+      "module": "numpy",
+      "line": 10
+    },
+    {
+      "file": "validate_physics.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "validate_physics.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "validate_physics.py",
+      "module": "json",
+      "line": 5
+    },
+    {
+      "file": "validate_physics.py",
+      "module": "pathlib",
+      "line": 6
+    },
+    {
+      "file": "validate_physics.py",
+      "module": "xml.etree.ElementTree",
+      "line": 7
+    },
+    {
+      "file": "validate_physics.py",
+      "module": "mujoco",
+      "line": 9
+    },
+    {
+      "file": "validate_physics.py",
+      "module": "numpy",
+      "line": 10
+    },
+    {
+      "file": "validate_physics.py",
+      "module": "control",
+      "line": 12
+    },
+    {
+      "file": "validate_physics.py",
+      "module": "rope_model",
+      "line": 13
+    },
+    {
+      "file": "rope_model.py",
+      "module": "__future__",
+      "line": 2
+    },
+    {
+      "file": "rope_model.py",
+      "module": "json",
+      "line": 3
+    },
+    {
+      "file": "rope_model.py",
+      "module": "math",
+      "line": 4
+    },
+    {
+      "file": "rope_model.py",
+      "module": "pathlib",
+      "line": 5
+    },
+    {
+      "file": "rope_model.py",
+      "module": "xml.etree.ElementTree",
+      "line": 6
+    },
+    {
+      "file": "rope_model.py",
+      "module": "mujoco",
+      "line": 8
+    },
+    {
+      "file": "rope_model.py",
+      "module": "numpy",
+      "line": 9
+    },
+    {
+      "file": "analyze_table_edge.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "analyze_table_edge.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "analyze_table_edge.py",
+      "module": "base64",
+      "line": 5
+    },
+    {
+      "file": "analyze_table_edge.py",
+      "module": "csv",
+      "line": 6
+    },
+    {
+      "file": "analyze_table_edge.py",
+      "module": "gzip",
+      "line": 7
+    },
+    {
+      "file": "analyze_table_edge.py",
+      "module": "json",
+      "line": 8
+    },
+    {
+      "file": "analyze_table_edge.py",
+      "module": "pathlib",
+      "line": 9
+    },
+    {
+      "file": "analyze_table_edge.py",
+      "module": "numpy",
+      "line": 11
+    },
+    {
+      "file": "analyze_table_edge.py",
+      "module": "matplotlib",
+      "line": 175
+    },
+    {
+      "file": "analyze_table_edge.py",
+      "module": "matplotlib.pyplot",
+      "line": 177
+    },
+    {
+      "file": "analyze_table_edge.py",
+      "module": "matplotlib.patches",
+      "line": 178
+    },
+    {
+      "file": "replay_task.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "replay_task.py",
+      "module": "argparse",
+      "line": 5
+    },
+    {
+      "file": "replay_task.py",
+      "module": "json",
+      "line": 6
+    },
+    {
+      "file": "replay_task.py",
+      "module": "math",
+      "line": 7
+    },
+    {
+      "file": "replay_task.py",
+      "module": "pathlib",
+      "line": 8
+    },
+    {
+      "file": "replay_task.py",
+      "module": "queue",
+      "line": 9
+    },
+    {
+      "file": "replay_task.py",
+      "module": "time",
+      "line": 10
+    },
+    {
+      "file": "replay_task.py",
+      "module": "mujoco",
+      "line": 12
+    },
+    {
+      "file": "replay_task.py",
+      "module": "numpy",
+      "line": 13
+    },
+    {
+      "file": "replay_task.py",
+      "module": "build_scene",
+      "line": 15
+    },
+    {
+      "file": "replay_task.py",
+      "module": "mujoco",
+      "line": 41
+    },
+    {
+      "file": "run_demo_backup.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "run_demo_backup.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "run_demo_backup.py",
+      "module": "contextlib",
+      "line": 5
+    },
+    {
+      "file": "run_demo_backup.py",
+      "module": "csv",
+      "line": 6
+    },
+    {
+      "file": "run_demo_backup.py",
+      "module": "math",
+      "line": 7
+    },
+    {
+      "file": "run_demo_backup.py",
+      "module": "pathlib",
+      "line": 8
+    },
+    {
+      "file": "run_demo_backup.py",
+      "module": "time",
+      "line": 9
+    },
+    {
+      "file": "run_demo_backup.py",
+      "module": "numpy",
+      "line": 10
+    },
+    {
+      "file": "run_demo_backup.py",
+      "module": "mujoco",
+      "line": 11
+    },
+    {
+      "file": "run_demo_backup.py",
+      "module": "prepare_urdf",
+      "line": 12
+    },
+    {
+      "file": "run_demo_backup.py",
+      "module": "mujoco.viewer",
+      "line": 44
+    },
+    {
+      "file": "resize_whip_target.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "resize_whip_target.py",
+      "module": "argparse",
+      "line": 5
+    },
+    {
+      "file": "resize_whip_target.py",
+      "module": "hashlib",
+      "line": 6
+    },
+    {
+      "file": "resize_whip_target.py",
+      "module": "json",
+      "line": 7
+    },
+    {
+      "file": "resize_whip_target.py",
+      "module": "math",
+      "line": 8
+    },
+    {
+      "file": "resize_whip_target.py",
+      "module": "pathlib",
+      "line": 9
+    },
+    {
+      "file": "resize_whip_target.py",
+      "module": "xml.etree.ElementTree",
+      "line": 10
+    },
+    {
+      "file": "resize_whip_target.py",
+      "module": "mujoco",
+      "line": 12
+    },
+    {
+      "file": "resize_whip_target.py",
+      "module": "numpy",
+      "line": 13
+    },
+    {
+      "file": "resize_whip_target.py",
+      "module": "build_scene",
+      "line": 15
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "hashlib",
+      "line": 5
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "json",
+      "line": 6
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "pathlib",
+      "line": 7
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "xml.etree.ElementTree",
+      "line": 8
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "mujoco",
+      "line": 10
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "numpy",
+      "line": 11
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "build_scene",
+      "line": 12
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "environment_diagnostics",
+      "line": 13
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "run_task",
+      "line": 14
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "control",
+      "line": 15
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "demonstrations",
+      "line": 16
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "first_forward_experiment",
+      "line": 17
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "module": "analyze_table_edge",
+      "line": 124
+    },
+    {
+      "file": "run_demo.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "run_demo.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "run_demo.py",
+      "module": "contextlib",
+      "line": 5
+    },
+    {
+      "file": "run_demo.py",
+      "module": "csv",
+      "line": 6
+    },
+    {
+      "file": "run_demo.py",
+      "module": "json",
+      "line": 7
+    },
+    {
+      "file": "run_demo.py",
+      "module": "math",
+      "line": 8
+    },
+    {
+      "file": "run_demo.py",
+      "module": "pathlib",
+      "line": 9
+    },
+    {
+      "file": "run_demo.py",
+      "module": "time",
+      "line": 10
+    },
+    {
+      "file": "run_demo.py",
+      "module": "mujoco",
+      "line": 12
+    },
+    {
+      "file": "run_demo.py",
+      "module": "numpy",
+      "line": 13
+    },
+    {
+      "file": "run_demo.py",
+      "module": "control",
+      "line": 15
+    },
+    {
+      "file": "run_demo.py",
+      "module": "prepare_urdf",
+      "line": 16
+    },
+    {
+      "file": "run_demo.py",
+      "module": "mujoco",
+      "line": 38
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "argparse",
+      "line": 5
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "csv",
+      "line": 6
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "hashlib",
+      "line": 7
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "json",
+      "line": 8
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "os",
+      "line": 9
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "pathlib",
+      "line": 10
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "shutil",
+      "line": 11
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "mujoco",
+      "line": 13
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "numpy",
+      "line": 14
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "build_scene",
+      "line": 16
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "control",
+      "line": 17
+    },
+    {
+      "file": "import_nero_csv.py",
+      "module": "demonstrations",
+      "line": 18
+    },
+    {
+      "file": "first_forward_experiment.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "first_forward_experiment.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "first_forward_experiment.py",
+      "module": "json",
+      "line": 5
+    },
+    {
+      "file": "first_forward_experiment.py",
+      "module": "pathlib",
+      "line": 6
+    },
+    {
+      "file": "first_forward_experiment.py",
+      "module": "hashlib",
+      "line": 7
+    },
+    {
+      "file": "first_forward_experiment.py",
+      "module": "numpy",
+      "line": 8
+    },
+    {
+      "file": "first_forward_experiment.py",
+      "module": "mujoco",
+      "line": 9
+    },
+    {
+      "file": "first_forward_experiment.py",
+      "module": "build_scene",
+      "line": 10
+    },
+    {
+      "file": "first_forward_experiment.py",
+      "module": "control",
+      "line": 11
+    },
+    {
+      "file": "first_forward_experiment.py",
+      "module": "demonstrations",
+      "line": 12
+    },
+    {
+      "file": "first_forward_experiment.py",
+      "module": "run_task",
+      "line": 13
+    },
+    {
+      "file": "first_forward_experiment.py",
+      "module": "tasks.common",
+      "line": 14
+    },
+    {
+      "file": "run_aim_experiment.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "run_aim_experiment.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "run_aim_experiment.py",
+      "module": "concurrent.futures",
+      "line": 5
+    },
+    {
+      "file": "run_aim_experiment.py",
+      "module": "hashlib",
+      "line": 6
+    },
+    {
+      "file": "run_aim_experiment.py",
+      "module": "json",
+      "line": 7
+    },
+    {
+      "file": "run_aim_experiment.py",
+      "module": "pathlib",
+      "line": 8
+    },
+    {
+      "file": "run_aim_experiment.py",
+      "module": "aim_whip",
+      "line": 10
+    },
+    {
+      "file": "run_aim_experiment.py",
+      "module": "run_task",
+      "line": 11
+    },
+    {
+      "file": "run_aim_experiment.py",
+      "module": "analyze_aim_whip",
+      "line": 12
+    },
+    {
+      "file": "render_task.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "render_task.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "render_task.py",
+      "module": "base64",
+      "line": 5
+    },
+    {
+      "file": "render_task.py",
+      "module": "hashlib",
+      "line": 6
+    },
+    {
+      "file": "render_task.py",
+      "module": "json",
+      "line": 7
+    },
+    {
+      "file": "render_task.py",
+      "module": "pathlib",
+      "line": 8
+    },
+    {
+      "file": "render_task.py",
+      "module": "struct",
+      "line": 9
+    },
+    {
+      "file": "render_task.py",
+      "module": "zlib",
+      "line": 10
+    },
+    {
+      "file": "render_task.py",
+      "module": "mujoco",
+      "line": 12
+    },
+    {
+      "file": "render_task.py",
+      "module": "numpy",
+      "line": 13
+    },
+    {
+      "file": "render_task.py",
+      "module": "build_scene",
+      "line": 15
+    },
+    {
+      "file": "run_task.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "run_task.py",
+      "module": "argparse",
+      "line": 4
+    },
+    {
+      "file": "run_task.py",
+      "module": "contextlib",
+      "line": 5
+    },
+    {
+      "file": "run_task.py",
+      "module": "hashlib",
+      "line": 6
+    },
+    {
+      "file": "run_task.py",
+      "module": "json",
+      "line": 7
+    },
+    {
+      "file": "run_task.py",
+      "module": "math",
+      "line": 8
+    },
+    {
+      "file": "run_task.py",
+      "module": "pathlib",
+      "line": 9
+    },
+    {
+      "file": "run_task.py",
+      "module": "time",
+      "line": 10
+    },
+    {
+      "file": "run_task.py",
+      "module": "xml.etree.ElementTree",
+      "line": 11
+    },
+    {
+      "file": "run_task.py",
+      "module": "mujoco",
+      "line": 13
+    },
+    {
+      "file": "run_task.py",
+      "module": "numpy",
+      "line": 14
+    },
+    {
+      "file": "run_task.py",
+      "module": "build_scene",
+      "line": 16
+    },
+    {
+      "file": "run_task.py",
+      "module": "control",
+      "line": 17
+    },
+    {
+      "file": "run_task.py",
+      "module": "rope_model",
+      "line": 18
+    },
+    {
+      "file": "run_task.py",
+      "module": "tasks",
+      "line": 19
+    },
+    {
+      "file": "run_task.py",
+      "module": "tasks.forward_strike",
+      "line": 20
+    },
+    {
+      "file": "run_task.py",
+      "module": "tasks.common",
+      "line": 21
+    },
+    {
+      "file": "run_task.py",
+      "module": "demonstrations",
+      "line": 22
+    },
+    {
+      "file": "run_task.py",
+      "module": "prepare_urdf",
+      "line": 23
+    },
+    {
+      "file": "run_task.py",
+      "module": "mujoco",
+      "line": 211
+    },
+    {
+      "file": "run_task.py",
+      "module": "demonstrations",
+      "line": 472
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "__future__",
+      "line": 2
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "csv",
+      "line": 4
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "hashlib",
+      "line": 5
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "json",
+      "line": 6
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "math",
+      "line": 7
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "pathlib",
+      "line": 8
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "xml.etree.ElementTree",
+      "line": 9
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "mujoco",
+      "line": 11
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "numpy",
+      "line": 12
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "build_scene",
+      "line": 14
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "control",
+      "line": 15
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "tasks.common",
+      "line": 16
+    },
+    {
+      "file": "demonstrations.py",
+      "module": "os",
+      "line": 231
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "__future__",
+      "line": 3
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "argparse",
+      "line": 5
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "hashlib",
+      "line": 6
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "json",
+      "line": 7
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "math",
+      "line": 8
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "pathlib",
+      "line": 9
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "mujoco",
+      "line": 11
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "numpy",
+      "line": 12
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "build_scene",
+      "line": 14
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "control",
+      "line": 15
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "demonstrations",
+      "line": 16
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "environment_diagnostics",
+      "line": 17
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "first_forward_experiment",
+      "line": 18
+    },
+    {
+      "file": "aim_whip.py",
+      "module": "run_task",
+      "line": 19
+    },
+    {
+      "file": "tasks/retrieve.py",
+      "module": "tasks.common",
+      "line": 2
+    },
+    {
+      "file": "tasks/whip.py",
+      "module": "__future__",
+      "line": 2
+    },
+    {
+      "file": "tasks/whip.py",
+      "module": "math",
+      "line": 3
+    },
+    {
+      "file": "tasks/whip.py",
+      "module": "numpy",
+      "line": 4
+    },
+    {
+      "file": "tasks/whip.py",
+      "module": "tasks.common",
+      "line": 5
+    },
+    {
+      "file": "tasks/whip.py",
+      "module": "demonstrations",
+      "line": 95
+    },
+    {
+      "file": "tasks/forward_strike.py",
+      "module": "__future__",
+      "line": 2
+    },
+    {
+      "file": "tasks/forward_strike.py",
+      "module": "math",
+      "line": 4
+    },
+    {
+      "file": "tasks/forward_strike.py",
+      "module": "mujoco",
+      "line": 5
+    },
+    {
+      "file": "tasks/forward_strike.py",
+      "module": "numpy",
+      "line": 6
+    },
+    {
+      "file": "tasks/common.py",
+      "module": "__future__",
+      "line": 1
+    },
+    {
+      "file": "tasks/common.py",
+      "module": "mujoco",
+      "line": 2
+    },
+    {
+      "file": "tasks/common.py",
+      "module": "numpy",
+      "line": 3
+    },
+    {
+      "file": "tests/test_table_edge_layout.py",
+      "module": "pathlib",
+      "line": 1
+    },
+    {
+      "file": "tests/test_table_edge_layout.py",
+      "module": "mujoco",
+      "line": 2
+    },
+    {
+      "file": "tests/test_table_edge_layout.py",
+      "module": "numpy",
+      "line": 3
+    },
+    {
+      "file": "tests/test_table_edge_layout.py",
+      "module": "pytest",
+      "line": 4
+    },
+    {
+      "file": "tests/test_table_edge_layout.py",
+      "module": "table_edge_layout",
+      "line": 5
+    },
+    {
+      "file": "tests/test_table_edge_layout.py",
+      "module": "table_edge_experiment",
+      "line": 6
+    },
+    {
+      "file": "tests/test_table_edge_layout.py",
+      "module": "build_scene",
+      "line": 7
+    },
+    {
+      "file": "tests/test_action_phases.py",
+      "module": "json",
+      "line": 1
+    },
+    {
+      "file": "tests/test_action_phases.py",
+      "module": "pathlib",
+      "line": 2
+    },
+    {
+      "file": "tests/test_action_phases.py",
+      "module": "numpy",
+      "line": 4
+    },
+    {
+      "file": "tests/test_action_phases.py",
+      "module": "pytest",
+      "line": 5
+    },
+    {
+      "file": "tests/test_action_phases.py",
+      "module": "build_scene",
+      "line": 7
+    },
+    {
+      "file": "tests/test_action_phases.py",
+      "module": "tasks",
+      "line": 8
+    },
+    {
+      "file": "tests/test_trajectory_validation.py",
+      "module": "numpy",
+      "line": 1
+    },
+    {
+      "file": "tests/test_trajectory_validation.py",
+      "module": "json",
+      "line": 2
+    },
+    {
+      "file": "tests/test_trajectory_validation.py",
+      "module": "pathlib",
+      "line": 3
+    },
+    {
+      "file": "tests/test_trajectory_validation.py",
+      "module": "pytest",
+      "line": 4
+    },
+    {
+      "file": "tests/test_trajectory_validation.py",
+      "module": "validate_tasks",
+      "line": 6
+    },
+    {
+      "file": "tests/test_trajectory_validation.py",
+      "module": "build_scene",
+      "line": 7
+    },
+    {
+      "file": "tests/test_whip_target_size.py",
+      "module": "copy",
+      "line": 1
+    },
+    {
+      "file": "tests/test_whip_target_size.py",
+      "module": "json",
+      "line": 2
+    },
+    {
+      "file": "tests/test_whip_target_size.py",
+      "module": "pathlib",
+      "line": 3
+    },
+    {
+      "file": "tests/test_whip_target_size.py",
+      "module": "mujoco",
+      "line": 5
+    },
+    {
+      "file": "tests/test_whip_target_size.py",
+      "module": "numpy",
+      "line": 6
+    },
+    {
+      "file": "tests/test_whip_target_size.py",
+      "module": "pytest",
+      "line": 7
+    },
+    {
+      "file": "tests/test_whip_target_size.py",
+      "module": "build_scene",
+      "line": 9
+    },
+    {
+      "file": "tests/test_whip_target_size.py",
+      "module": "resize_whip_target",
+      "line": 10
+    },
+    {
+      "file": "tests/test_physics.py",
+      "module": "pytest",
+      "line": 1
+    },
+    {
+      "file": "tests/test_physics.py",
+      "module": "validate_physics",
+      "line": 3
+    },
+    {
+      "file": "tests/test_whip_displacement.py",
+      "module": "copy",
+      "line": 1
+    },
+    {
+      "file": "tests/test_whip_displacement.py",
+      "module": "pathlib",
+      "line": 2
+    },
+    {
+      "file": "tests/test_whip_displacement.py",
+      "module": "mujoco",
+      "line": 4
+    },
+    {
+      "file": "tests/test_whip_displacement.py",
+      "module": "numpy",
+      "line": 5
+    },
+    {
+      "file": "tests/test_whip_displacement.py",
+      "module": "pytest",
+      "line": 6
+    },
+    {
+      "file": "tests/test_whip_displacement.py",
+      "module": "control",
+      "line": 8
+    },
+    {
+      "file": "tests/test_whip_displacement.py",
+      "module": "run_task",
+      "line": 9
+    },
+    {
+      "file": "tests/test_whip_displacement.py",
+      "module": "tasks",
+      "line": 10
+    },
+    {
+      "file": "tests/test_prepare.py",
+      "module": "pathlib",
+      "line": 1
+    },
+    {
+      "file": "tests/test_prepare.py",
+      "module": "tempfile",
+      "line": 2
+    },
+    {
+      "file": "tests/test_prepare.py",
+      "module": "xml.etree.ElementTree",
+      "line": 3
+    },
+    {
+      "file": "tests/test_prepare.py",
+      "module": "pytest",
+      "line": 4
+    },
+    {
+      "file": "tests/test_prepare.py",
+      "module": "prepare_urdf",
+      "line": 5
+    },
+    {
+      "file": "tests/test_refine_demonstration.py",
+      "module": "json",
+      "line": 1
+    },
+    {
+      "file": "tests/test_refine_demonstration.py",
+      "module": "numpy",
+      "line": 3
+    },
+    {
+      "file": "tests/test_refine_demonstration.py",
+      "module": "pytest",
+      "line": 4
+    },
+    {
+      "file": "tests/test_refine_demonstration.py",
+      "module": "refine_demonstration",
+      "line": 6
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "json",
+      "line": 1
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "pathlib",
+      "line": 2
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "mujoco",
+      "line": 4
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "numpy",
+      "line": 5
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "pytest",
+      "line": 6
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "build_scene",
+      "line": 8
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "control",
+      "line": 9
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "demonstrations",
+      "line": 10
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "tasks",
+      "line": 13
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "teach_whip",
+      "line": 14
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "demonstrations",
+      "line": 109
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "contextlib",
+      "line": 136
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "types",
+      "line": 137
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "mujoco",
+      "line": 138
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "teach_whip",
+      "line": 139
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "teach_whip",
+      "line": 217
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "teach_whip",
+      "line": 234
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "module": "teach_whip",
+      "line": 173
+    },
+    {
+      "file": "tests/test_whip_pedestal.py",
+      "module": "mujoco",
+      "line": 1
+    },
+    {
+      "file": "tests/test_whip_pedestal.py",
+      "module": "numpy",
+      "line": 2
+    },
+    {
+      "file": "tests/test_whip_pedestal.py",
+      "module": "pytest",
+      "line": 3
+    },
+    {
+      "file": "tests/test_whip_pedestal.py",
+      "module": "tasks.whip",
+      "line": 5
+    },
+    {
+      "file": "tests/test_whip_pedestal.py",
+      "module": "run_task",
+      "line": 117
+    },
+    {
+      "file": "tests/test_arm_force_override.py",
+      "module": "hashlib",
+      "line": 1
+    },
+    {
+      "file": "tests/test_arm_force_override.py",
+      "module": "xml.etree.ElementTree",
+      "line": 2
+    },
+    {
+      "file": "tests/test_arm_force_override.py",
+      "module": "pytest",
+      "line": 4
+    },
+    {
+      "file": "tests/test_arm_force_override.py",
+      "module": "prepare_urdf",
+      "line": 6
+    },
+    {
+      "file": "tests/test_arm_force_override.py",
+      "module": "run_task",
+      "line": 7
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "pathlib",
+      "line": 1
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "json",
+      "line": 2
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "mujoco",
+      "line": 3
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "numpy",
+      "line": 4
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "pytest",
+      "line": 5
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "environment_diagnostics",
+      "line": 7
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "table_edge_experiment",
+      "line": 8
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "build_scene",
+      "line": 9
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "run_task",
+      "line": 10
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "analyze_table_edge",
+      "line": 63
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "analyze_table_edge",
+      "line": 71
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "table_edge_experiment",
+      "line": 80
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "table_edge_experiment",
+      "line": 101
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "tasks",
+      "line": 108
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "hashlib",
+      "line": 121
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "table_edge_experiment",
+      "line": 122
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "module": "analyze_table_edge",
+      "line": 135
+    },
+    {
+      "file": "tests/test_optimize_knockoff.py",
+      "module": "json",
+      "line": 1
+    },
+    {
+      "file": "tests/test_optimize_knockoff.py",
+      "module": "pathlib",
+      "line": 2
+    },
+    {
+      "file": "tests/test_optimize_knockoff.py",
+      "module": "mujoco",
+      "line": 4
+    },
+    {
+      "file": "tests/test_optimize_knockoff.py",
+      "module": "numpy",
+      "line": 5
+    },
+    {
+      "file": "tests/test_optimize_knockoff.py",
+      "module": "pytest",
+      "line": 6
+    },
+    {
+      "file": "tests/test_optimize_knockoff.py",
+      "module": "demonstrations",
+      "line": 8
+    },
+    {
+      "file": "tests/test_optimize_knockoff.py",
+      "module": "optimize_knockoff",
+      "line": 9
+    },
+    {
+      "file": "tests/test_replay_task.py",
+      "module": "hashlib",
+      "line": 1
+    },
+    {
+      "file": "tests/test_replay_task.py",
+      "module": "json",
+      "line": 2
+    },
+    {
+      "file": "tests/test_replay_task.py",
+      "module": "numpy",
+      "line": 4
+    },
+    {
+      "file": "tests/test_replay_task.py",
+      "module": "pytest",
+      "line": 5
+    },
+    {
+      "file": "tests/test_replay_task.py",
+      "module": "replay_task",
+      "line": 7
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "module": "pathlib",
+      "line": 1
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "module": "json",
+      "line": 2
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "module": "xml.etree.ElementTree",
+      "line": 3
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "module": "mujoco",
+      "line": 5
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "module": "numpy",
+      "line": 6
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "module": "pytest",
+      "line": 7
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "module": "build_scene",
+      "line": 9
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "module": "demonstrations",
+      "line": 10
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "module": "import_nero_csv",
+      "line": 12
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "module": "tasks",
+      "line": 13
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "module": "import_nero_csv",
+      "line": 113
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "module": "control",
+      "line": 88
+    },
+    {
+      "file": "tests/test_target_layout_search.py",
+      "module": "copy",
+      "line": 1
+    },
+    {
+      "file": "tests/test_target_layout_search.py",
+      "module": "hashlib",
+      "line": 2
+    },
+    {
+      "file": "tests/test_target_layout_search.py",
+      "module": "pathlib",
+      "line": 3
+    },
+    {
+      "file": "tests/test_target_layout_search.py",
+      "module": "mujoco",
+      "line": 5
+    },
+    {
+      "file": "tests/test_target_layout_search.py",
+      "module": "numpy",
+      "line": 6
+    },
+    {
+      "file": "tests/test_target_layout_search.py",
+      "module": "pytest",
+      "line": 7
+    },
+    {
+      "file": "tests/test_target_layout_search.py",
+      "module": "build_scene",
+      "line": 9
+    },
+    {
+      "file": "tests/test_target_layout_search.py",
+      "module": "search_target_layout",
+      "line": 10
+    },
+    {
+      "file": "tests/test_control.py",
+      "module": "pathlib",
+      "line": 2
+    },
+    {
+      "file": "tests/test_control.py",
+      "module": "json",
+      "line": 3
+    },
+    {
+      "file": "tests/test_control.py",
+      "module": "mujoco",
+      "line": 5
+    },
+    {
+      "file": "tests/test_control.py",
+      "module": "numpy",
+      "line": 6
+    },
+    {
+      "file": "tests/test_control.py",
+      "module": "pytest",
+      "line": 7
+    },
+    {
+      "file": "tests/test_control.py",
+      "module": "control",
+      "line": 9
+    },
+    {
+      "file": "tests/test_control.py",
+      "module": "tasks.common",
+      "line": 59
+    },
+    {
+      "file": "tests/test_forward_strike.py",
+      "module": "mujoco",
+      "line": 1
+    },
+    {
+      "file": "tests/test_forward_strike.py",
+      "module": "numpy",
+      "line": 2
+    },
+    {
+      "file": "tests/test_forward_strike.py",
+      "module": "pytest",
+      "line": 3
+    },
+    {
+      "file": "tests/test_forward_strike.py",
+      "module": "tasks.forward_strike",
+      "line": 4
+    },
+    {
+      "file": "tests/test_forward_strike.py",
+      "module": "tasks.whip",
+      "line": 67
+    },
+    {
+      "file": "tests/test_candidate3_diagnostic.py",
+      "module": "mujoco",
+      "line": 1
+    },
+    {
+      "file": "tests/test_candidate3_diagnostic.py",
+      "module": "numpy",
+      "line": 2
+    },
+    {
+      "file": "tests/test_candidate3_diagnostic.py",
+      "module": "pytest",
+      "line": 3
+    },
+    {
+      "file": "tests/test_candidate3_diagnostic.py",
+      "module": "build_scene",
+      "line": 5
+    },
+    {
+      "file": "tests/test_candidate3_diagnostic.py",
+      "module": "diagnose_candidate3",
+      "line": 6
+    },
+    {
+      "file": "tests/test_candidate3_diagnostic.py",
+      "module": "search_target_layout",
+      "line": 7
+    },
+    {
+      "file": "tests/test_candidate3_diagnostic.py",
+      "module": "table_edge_experiment",
+      "line": 8
+    },
+    {
+      "file": "tests/test_rope.py",
+      "module": "pathlib",
+      "line": 1
+    },
+    {
+      "file": "tests/test_rope.py",
+      "module": "json",
+      "line": 2
+    },
+    {
+      "file": "tests/test_rope.py",
+      "module": "xml.etree.ElementTree",
+      "line": 3
+    },
+    {
+      "file": "tests/test_rope.py",
+      "module": "mujoco",
+      "line": 5
+    },
+    {
+      "file": "tests/test_rope.py",
+      "module": "numpy",
+      "line": 6
+    },
+    {
+      "file": "tests/test_rope.py",
+      "module": "pytest",
+      "line": 7
+    },
+    {
+      "file": "tests/test_rope.py",
+      "module": "build_scene",
+      "line": 9
+    },
+    {
+      "file": "tests/test_rope.py",
+      "module": "control",
+      "line": 10
+    },
+    {
+      "file": "tests/test_rope.py",
+      "module": "rope_model",
+      "line": 11
+    },
+    {
+      "file": "tests/test_rope.py",
+      "module": "run_task",
+      "line": 12
+    },
+    {
+      "file": "tests/test_rope.py",
+      "module": "tasks",
+      "line": 13
+    },
+    {
+      "file": "tests/test_rope.py",
+      "module": "tasks.common",
+      "line": 14
+    },
+    {
+      "file": "tests/test_first_forward_experiment.py",
+      "module": "pathlib",
+      "line": 1
+    },
+    {
+      "file": "tests/test_first_forward_experiment.py",
+      "module": "mujoco",
+      "line": 2
+    },
+    {
+      "file": "tests/test_first_forward_experiment.py",
+      "module": "numpy",
+      "line": 3
+    },
+    {
+      "file": "tests/test_first_forward_experiment.py",
+      "module": "pytest",
+      "line": 4
+    },
+    {
+      "file": "tests/test_first_forward_experiment.py",
+      "module": "first_forward_experiment",
+      "line": 5
+    },
+    {
+      "file": "tests/test_first_forward_experiment.py",
+      "module": "build_scene",
+      "line": 6
+    },
+    {
+      "file": "tests/test_first_forward_experiment.py",
+      "module": "control",
+      "line": 7
+    },
+    {
+      "file": "tests/test_first_forward_experiment.py",
+      "module": "first_forward_experiment",
+      "line": 37
+    },
+    {
+      "file": "tests/test_first_forward_experiment.py",
+      "module": "json",
+      "line": 44
+    },
+    {
+      "file": "tests/test_first_forward_experiment.py",
+      "module": "hashlib",
+      "line": 44
+    },
+    {
+      "file": "tests/test_lower_whip.py",
+      "module": "json",
+      "line": 1
+    },
+    {
+      "file": "tests/test_lower_whip.py",
+      "module": "pathlib",
+      "line": 2
+    },
+    {
+      "file": "tests/test_lower_whip.py",
+      "module": "mujoco",
+      "line": 4
+    },
+    {
+      "file": "tests/test_lower_whip.py",
+      "module": "numpy",
+      "line": 5
+    },
+    {
+      "file": "tests/test_lower_whip.py",
+      "module": "pytest",
+      "line": 6
+    },
+    {
+      "file": "tests/test_lower_whip.py",
+      "module": "build_scene",
+      "line": 8
+    },
+    {
+      "file": "tests/test_lower_whip.py",
+      "module": "lower_whip",
+      "line": 9
+    },
+    {
+      "file": "tests/test_aim_whip.py",
+      "module": "math",
+      "line": 1
+    },
+    {
+      "file": "tests/test_aim_whip.py",
+      "module": "pathlib",
+      "line": 2
+    },
+    {
+      "file": "tests/test_aim_whip.py",
+      "module": "mujoco",
+      "line": 3
+    },
+    {
+      "file": "tests/test_aim_whip.py",
+      "module": "numpy",
+      "line": 4
+    },
+    {
+      "file": "tests/test_aim_whip.py",
+      "module": "pytest",
+      "line": 5
+    },
+    {
+      "file": "tests/test_aim_whip.py",
+      "module": "aim_whip",
+      "line": 7
+    },
+    {
+      "file": "tests/test_aim_whip.py",
+      "module": "analyze_table_edge",
+      "line": 8
+    },
+    {
+      "file": "tests/test_aim_whip.py",
+      "module": "build_scene",
+      "line": 9
+    },
+    {
+      "file": "tests/test_aim_whip.py",
+      "module": "json",
+      "line": 80
+    },
+    {
+      "file": "tests/test_aim_whip.py",
+      "module": "run_aim_experiment",
+      "line": 81
+    },
+    {
+      "file": "tests/test_initial_shapes.py",
+      "module": "numpy",
+      "line": 1
+    },
+    {
+      "file": "tests/test_initial_shapes.py",
+      "module": "pytest",
+      "line": 2
+    },
+    {
+      "file": "tests/test_initial_shapes.py",
+      "module": "mujoco",
+      "line": 3
+    },
+    {
+      "file": "tests/test_initial_shapes.py",
+      "module": "xml.etree.ElementTree",
+      "line": 4
+    },
+    {
+      "file": "tests/test_initial_shapes.py",
+      "module": "rope_model",
+      "line": 6
+    },
+    {
+      "file": "tests/test_contact_metrics.py",
+      "module": "mujoco",
+      "line": 1
+    },
+    {
+      "file": "tests/test_contact_metrics.py",
+      "module": "numpy",
+      "line": 2
+    },
+    {
+      "file": "tests/test_contact_metrics.py",
+      "module": "pytest",
+      "line": 3
+    },
+    {
+      "file": "tests/test_contact_metrics.py",
+      "module": "tasks.common",
+      "line": 5
+    }
+  ],
+  "path_literals": [
+    {
+      "file": "validate_tasks.py",
+      "line": 137,
+      "value": "build/validation"
+    },
+    {
+      "file": "validate_tasks.py",
+      "line": 96,
+      "value": "configs/scene.json"
+    },
+    {
+      "file": "check_model.py",
+      "line": 54,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "prepare_urdf.py",
+      "line": 157,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "optimize_knockoff.py",
+      "line": 58,
+      "value": "configs/scene.json"
+    },
+    {
+      "file": "control.py",
+      "line": 20,
+      "value": "configs/robot.json"
+    },
+    {
+      "file": "search_actions.py",
+      "line": 42,
+      "value": "build/search"
+    },
+    {
+      "file": "search_actions.py",
+      "line": 46,
+      "value": "configs/scene.json"
+    },
+    {
+      "file": "report_target_layout.py",
+      "line": 137,
+      "value": "- `experiment.json` / `configs/experiments/whip_target_layout.json`\uff1a\u72ec\u7acb\u914d\u7f6e\uff0c\u6821\u9a8c\u6e90 XML \u4e0e\u5305\u542b C \u5173\u8282\u53c2\u8003\u7684 manifest \u4e24\u4efd SHA-256\u3002"
+    },
+    {
+      "file": "report_target_layout.py",
+      "line": 145,
+      "value": "python search_target_layout.py --experiment-config configs/experiments/whip_target_layout.json --output-dir build/verification/target_layout_rerun"
+    },
+    {
+      "file": "build_scene.py",
+      "line": 343,
+      "value": "Scene JSON; defaults to configs/scene.json"
+    },
+    {
+      "file": "build_scene.py",
+      "line": 85,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "build_scene.py",
+      "line": 342,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "build_scene.py",
+      "line": 87,
+      "value": "build/scenes"
+    },
+    {
+      "file": "build_scene.py",
+      "line": 120,
+      "value": "configs/robot.json"
+    },
+    {
+      "file": "build_scene.py",
+      "line": 88,
+      "value": "configs/scene.json"
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "line": 21,
+      "value": "build/verification/table_edge/final/C_selected/run.scene.xml"
+    },
+    {
+      "file": "diagnose_candidate3.py",
+      "line": 22,
+      "value": "build/verification/target_layout_search/candidate_03/run.scene.xml"
+    },
+    {
+      "file": "teach_whip.py",
+      "line": 270,
+      "value": "build/demonstrations"
+    },
+    {
+      "file": "search_target_layout.py",
+      "line": 208,
+      "value": "configs/experiments/whip_target_layout.json"
+    },
+    {
+      "file": "validate_physics.py",
+      "line": 48,
+      "value": "build/verification/physics.json"
+    },
+    {
+      "file": "rope_model.py",
+      "line": 17,
+      "value": "configs/materials"
+    },
+    {
+      "file": "run_demo_backup.py",
+      "line": 100,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "run_demo_backup.py",
+      "line": 107,
+      "value": "build/demo.csv"
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "line": 20,
+      "value": "build/verification/first_forward/final/baseline/run.scene.xml"
+    },
+    {
+      "file": "table_edge_experiment.py",
+      "line": 21,
+      "value": "build/verification/first_forward/final/selected/run.scene.xml"
+    },
+    {
+      "file": "run_demo.py",
+      "line": 106,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "run_demo.py",
+      "line": 115,
+      "value": "build/demo.csv"
+    },
+    {
+      "file": "import_nero_csv.py",
+      "line": 48,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "import_nero_csv.py",
+      "line": 79,
+      "value": "configs/scene.json"
+    },
+    {
+      "file": "run_task.py",
+      "line": 490,
+      "value": "build/runs"
+    },
+    {
+      "file": "aim_whip.py",
+      "line": 22,
+      "value": "build/verification/table_edge/final/C_selected/run.scene.xml"
+    },
+    {
+      "file": "tests/test_action_phases.py",
+      "line": 56,
+      "value": "configs/scene.json"
+    },
+    {
+      "file": "tests/test_trajectory_validation.py",
+      "line": 27,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "tests/test_whip_target_size.py",
+      "line": 14,
+      "value": "build/verification/nero_csv/lateral_search/joint2_m008/run.scene.xml"
+    },
+    {
+      "file": "tests/test_whip_target_size.py",
+      "line": 15,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "tests/test_whip_target_size.py",
+      "line": 50,
+      "value": "configs/scene.json"
+    },
+    {
+      "file": "tests/test_whip_displacement.py",
+      "line": 42,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "tests/test_whip_displacement.py",
+      "line": 40,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "tests/test_demonstrations.py",
+      "line": 52,
+      "value": "build/scenes/whip_nylon.xml"
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "line": 129,
+      "value": "build/verification/table_edge/C_late_fade465/candidate.scene.xml"
+    },
+    {
+      "file": "tests/test_environment_diagnostics.py",
+      "line": 123,
+      "value": "configs/experiments/whip_table_edge.json"
+    },
+    {
+      "file": "tests/test_optimize_knockoff.py",
+      "line": 13,
+      "value": "build/demonstrations/nero_rope_right_gravity/demo.json"
+    },
+    {
+      "file": "tests/test_optimize_knockoff.py",
+      "line": 14,
+      "value": "build/verification/nero_csv/lateral_search/joint2_m008/demo.json"
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "line": 99,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "line": 114,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "tests/test_nero_csv.py",
+      "line": 66,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "tests/test_target_layout_search.py",
+      "line": 12,
+      "value": "build/verification/table_edge/final/C_selected/run.scene.xml"
+    },
+    {
+      "file": "tests/test_control.py",
+      "line": 12,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "tests/test_control.py",
+      "line": 75,
+      "value": "configs/robot.json"
+    },
+    {
+      "file": "tests/test_rope.py",
+      "line": 16,
+      "value": "build/dual_nero_mujoco.urdf"
+    },
+    {
+      "file": "tests/test_rope.py",
+      "line": 62,
+      "value": "configs/scene.json"
+    },
+    {
+      "file": "tests/test_rope.py",
+      "line": 122,
+      "value": "configs/scene.json"
+    },
+    {
+      "file": "tests/test_rope.py",
+      "line": 133,
+      "value": "configs/scene.json"
+    },
+    {
+      "file": "tests/test_rope.py",
+      "line": 171,
+      "value": "configs/scene.json"
+    },
+    {
+      "file": "tests/test_rope.py",
+      "line": 211,
+      "value": "configs/scene.json"
+    },
+    {
+      "file": "tests/test_first_forward_experiment.py",
+      "line": 9,
+      "value": "build/verification/whip_lower_tcp/baseline/run.scene.xml"
+    },
+    {
+      "file": "tests/test_first_forward_experiment.py",
+      "line": 45,
+      "value": "configs/experiments/whip_first_forward.json"
+    },
+    {
+      "file": "tests/test_lower_whip.py",
+      "line": 12,
+      "value": "build/verification/whip_60mm/verified/csv_reference/run.scene.xml"
+    },
+    {
+      "file": "tests/test_aim_whip.py",
+      "line": 82,
+      "value": "configs/experiments/whip_tool_aim_comparison.json"
+    }
+  ],
+  "generated_case_witnesses": {
+    "build/verification/table_edge/C_q2_p030": {
+      "witness": "build/verification/table_edge/C_q2_p030/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_coordinated_0.45_0.3": {
+      "witness": "build/verification/table_edge/C_coordinated_0.45_0.3/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/cli_check_C": {
+      "witness": "build/verification/table_edge/cli_check_C/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/B_original_no_table": {
+      "witness": "build/verification/table_edge/B_original_no_table/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_initial_layout_15.0": {
+      "witness": "build/verification/table_edge/C_initial_layout_15.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_phase2_advance_0.15": {
+      "witness": "build/verification/table_edge/C_phase2_advance_0.15/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_phase2_layout15_advance_0.3": {
+      "witness": "build/verification/table_edge/C_phase2_layout15_advance_0.3/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_q2_m310": {
+      "witness": "build/verification/table_edge/C_q2_m310/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_q2_m280": {
+      "witness": "build/verification/table_edge/C_q2_m280/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/final/A_previous_candidate": {
+      "witness": "build/verification/table_edge/final/A_previous_candidate/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/final/C_fade_p010": {
+      "witness": "build/verification/table_edge/final/C_fade_p010/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/final/B_original_no_table": {
+      "witness": "build/verification/table_edge/final/B_original_no_table/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/final/A_original": {
+      "witness": "build/verification/table_edge/final/A_original/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/final/B_previous_no_table": {
+      "witness": "build/verification/table_edge/final/B_previous_no_table/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/final/C_selected": {
+      "witness": "build/verification/table_edge/final/C_selected/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/final/C_fade_m010": {
+      "witness": "build/verification/table_edge/final/C_fade_m010/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_initial_layout_30.0": {
+      "witness": "build/verification/table_edge/C_initial_layout_30.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_q2_p015": {
+      "witness": "build/verification/table_edge/C_q2_p015/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_initial_layout_45.0": {
+      "witness": "build/verification/table_edge/C_initial_layout_45.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_q2_p025": {
+      "witness": "build/verification/table_edge/C_q2_p025/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/A_original": {
+      "witness": "build/verification/table_edge/A_original/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_clean_pitch_0.2": {
+      "witness": "build/verification/table_edge/C_clean_pitch_0.2/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_coordinated_0.45_0.45": {
+      "witness": "build/verification/table_edge/C_coordinated_0.45_0.45/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_phase2_layout15_advance_0.45": {
+      "witness": "build/verification/table_edge/C_phase2_layout15_advance_0.45/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_phase2_advance_0.45": {
+      "witness": "build/verification/table_edge/C_phase2_advance_0.45/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_coordinated_0.15_0.3": {
+      "witness": "build/verification/table_edge/C_coordinated_0.15_0.3/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_q2_m050": {
+      "witness": "build/verification/table_edge/C_q2_m050/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/cli_check_B": {
+      "witness": "build/verification/table_edge/cli_check_B/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_clean_pitch_0.1": {
+      "witness": "build/verification/table_edge/C_clean_pitch_0.1/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/smoke": {
+      "witness": "build/verification/table_edge/smoke/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_coordinated_0.15_0.45": {
+      "witness": "build/verification/table_edge/C_coordinated_0.15_0.45/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_phase2_advance_0.3": {
+      "witness": "build/verification/table_edge/C_phase2_advance_0.3/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_q2_m030": {
+      "witness": "build/verification/table_edge/C_q2_m030/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_phase2_layout15_advance_0.2": {
+      "witness": "build/verification/table_edge/C_phase2_layout15_advance_0.2/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/B_current_no_table": {
+      "witness": "build/verification/table_edge/B_current_no_table/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_phase2_layout15_advance_0.4": {
+      "witness": "build/verification/table_edge/C_phase2_layout15_advance_0.4/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/A_current": {
+      "witness": "build/verification/table_edge/A_current/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_q2_m320": {
+      "witness": "build/verification/table_edge/C_q2_m320/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_coordinated_0.3_0.45": {
+      "witness": "build/verification/table_edge/C_coordinated_0.3_0.45/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_clean_pitch_0.25": {
+      "witness": "build/verification/table_edge/C_clean_pitch_0.25/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_phase2_advance_0.4525": {
+      "witness": "build/verification/table_edge/C_phase2_advance_0.4525/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_clean_pitch_0.15": {
+      "witness": "build/verification/table_edge/C_clean_pitch_0.15/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_late_fade450": {
+      "witness": "build/verification/table_edge/C_late_fade450/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_q6_m040": {
+      "witness": "build/verification/table_edge/C_q6_m040/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_late_fade465": {
+      "witness": "build/verification/table_edge/C_late_fade465/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_q2_m290": {
+      "witness": "build/verification/table_edge/C_q2_m290/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/table_edge/C_coordinated_0.3_0.3": {
+      "witness": "build/verification/table_edge/C_coordinated_0.3_0.3/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/nero_csv/repeat_seed1": {
+      "witness": "build/verification/nero_csv/repeat_seed1/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/nero_csv/repeat_seed2": {
+      "witness": "build/verification/nero_csv/repeat_seed2/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/nero_csv/residual_search/aim": {
+      "witness": "build/verification/nero_csv/residual_search/aim/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/nero_csv/residual_search/aim/model": {
+      "witness": "build/verification/nero_csv/residual_search/aim/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/nero_csv/residual_search/faster": {
+      "witness": "build/verification/nero_csv/residual_search/faster/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/nero_csv/residual_search/faster/model": {
+      "witness": "build/verification/nero_csv/residual_search/faster/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/nero_csv/residual_search/faster_aim": {
+      "witness": "build/verification/nero_csv/residual_search/faster_aim/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/nero_csv/residual_search/faster_aim/model": {
+      "witness": "build/verification/nero_csv/residual_search/faster_aim/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/nero_csv/lateral_search/joint2_m008": {
+      "witness": "build/verification/nero_csv/lateral_search/joint2_m008/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/nero_csv/lateral_search/joint2_m008/model": {
+      "witness": "build/verification/nero_csv/lateral_search/joint2_m008/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/nero_csv/lateral_search/joint2_m004": {
+      "witness": "build/verification/nero_csv/lateral_search/joint2_m004/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/nero_csv/lateral_search/joint2_m004/model": {
+      "witness": "build/verification/nero_csv/lateral_search/joint2_m004/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/nero_csv/alignment_search/fast_yaw_050": {
+      "witness": "build/verification/nero_csv/alignment_search/fast_yaw_050/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/nero_csv/alignment_search/fast_yaw_050/model": {
+      "witness": "build/verification/nero_csv/alignment_search/fast_yaw_050/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/nero_csv/alignment_search/yaw_050": {
+      "witness": "build/verification/nero_csv/alignment_search/yaw_050/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/nero_csv/alignment_search/yaw_050/model": {
+      "witness": "build/verification/nero_csv/alignment_search/yaw_050/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/nero_csv/alignment_search/fast_yaw_055": {
+      "witness": "build/verification/nero_csv/alignment_search/fast_yaw_055/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/nero_csv/alignment_search/fast_yaw_055/model": {
+      "witness": "build/verification/nero_csv/alignment_search/fast_yaw_055/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/ik_strokes/nominal": {
+      "witness": "build/verification/knock_off/ik_strokes/nominal/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/ik_strokes/nominal/model": {
+      "witness": "build/verification/knock_off/ik_strokes/nominal/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/ik_strokes/lower": {
+      "witness": "build/verification/knock_off/ik_strokes/lower/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/ik_strokes/lower/model": {
+      "witness": "build/verification/knock_off/ik_strokes/lower/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/ik_strokes/fast": {
+      "witness": "build/verification/knock_off/ik_strokes/fast/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/ik_strokes/fast/model": {
+      "witness": "build/verification/knock_off/ik_strokes/fast/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/ik_strokes/higher": {
+      "witness": "build/verification/knock_off/ik_strokes/higher/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/upward_strokes/up_high": {
+      "witness": "build/verification/knock_off/upward_strokes/up_high/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/upward_strokes/up_mid": {
+      "witness": "build/verification/knock_off/upward_strokes/up_mid/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/upward_strokes/up_low": {
+      "witness": "build/verification/knock_off/upward_strokes/up_low/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/forward_strokes_v3/reach070_low": {
+      "witness": "build/verification/knock_off/forward_strokes_v3/reach070_low/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/forward_strokes_v3/reach070_low/model": {
+      "witness": "build/verification/knock_off/forward_strokes_v3/reach070_low/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/forward_strokes_v3/reach070": {
+      "witness": "build/verification/knock_off/forward_strokes_v3/reach070/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/forward_strokes_v3/reach070/model": {
+      "witness": "build/verification/knock_off/forward_strokes_v3/reach070/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/forward_strokes_v3/reach071": {
+      "witness": "build/verification/knock_off/forward_strokes_v3/reach071/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/forward_strokes_v3/reach071/model": {
+      "witness": "build/verification/knock_off/forward_strokes_v3/reach071/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/ik_preflight": {
+      "witness": "build/verification/knock_off/ik_preflight/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/ik_preflight/model": {
+      "witness": "build/verification/knock_off/ik_preflight/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_fine/z1.22_y-0.2": {
+      "witness": "build/verification/knock_off/fast_fine/z1.22_y-0.2/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_fine/z1.22_y-0.2/model": {
+      "witness": "build/verification/knock_off/fast_fine/z1.22_y-0.2/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_fine/z1.18_y-0.18": {
+      "witness": "build/verification/knock_off/fast_fine/z1.18_y-0.18/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_fine/z1.18_y-0.18/model": {
+      "witness": "build/verification/knock_off/fast_fine/z1.18_y-0.18/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_fine/z1.22_y-0.18": {
+      "witness": "build/verification/knock_off/fast_fine/z1.22_y-0.18/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_fine/z1.22_y-0.18/model": {
+      "witness": "build/verification/knock_off/fast_fine/z1.22_y-0.18/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_fine/z1.18_y-0.22": {
+      "witness": "build/verification/knock_off/fast_fine/z1.18_y-0.22/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_fine/z1.18_y-0.22/model": {
+      "witness": "build/verification/knock_off/fast_fine/z1.18_y-0.22/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_fine/z1.2_y-0.18": {
+      "witness": "build/verification/knock_off/fast_fine/z1.2_y-0.18/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_fine/z1.2_y-0.18/model": {
+      "witness": "build/verification/knock_off/fast_fine/z1.2_y-0.18/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_fine/z1.22_y-0.22": {
+      "witness": "build/verification/knock_off/fast_fine/z1.22_y-0.22/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_fine/z1.22_y-0.22/model": {
+      "witness": "build/verification/knock_off/fast_fine/z1.22_y-0.22/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_fine/z1.18_y-0.2": {
+      "witness": "build/verification/knock_off/fast_fine/z1.18_y-0.2/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_fine/z1.18_y-0.2/model": {
+      "witness": "build/verification/knock_off/fast_fine/z1.18_y-0.2/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_fine/z1.2_y-0.22": {
+      "witness": "build/verification/knock_off/fast_fine/z1.2_y-0.22/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_fine/z1.2_y-0.22/model": {
+      "witness": "build/verification/knock_off/fast_fine/z1.2_y-0.22/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm/rising070": {
+      "witness": "build/verification/knock_off/sidearm/rising070/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm/rising070/model": {
+      "witness": "build/verification/knock_off/sidearm/rising070/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm/flat070": {
+      "witness": "build/verification/knock_off/sidearm/flat070/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm/flat070/model": {
+      "witness": "build/verification/knock_off/sidearm/flat070/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm/flat065": {
+      "witness": "build/verification/knock_off/sidearm/flat065/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm/flat065/model": {
+      "witness": "build/verification/knock_off/sidearm/flat065/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/upward_aim/aim_high": {
+      "witness": "build/verification/knock_off/upward_aim/aim_high/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/upward_aim/aim_high/model": {
+      "witness": "build/verification/knock_off/upward_aim/aim_high/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/upward_aim/aim_y005": {
+      "witness": "build/verification/knock_off/upward_aim/aim_y005/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/upward_aim/aim_y005/model": {
+      "witness": "build/verification/knock_off/upward_aim/aim_y005/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/upward_aim/aim_y010": {
+      "witness": "build/verification/knock_off/upward_aim/aim_y010/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/upward_aim/aim_y010/model": {
+      "witness": "build/verification/knock_off/upward_aim/aim_y010/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_force/z1.25_nm60.0": {
+      "witness": "build/verification/knock_off/sidearm_force/z1.25_nm60.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_force/z1.25_nm60.0/model": {
+      "witness": "build/verification/knock_off/sidearm_force/z1.25_nm60.0/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_force/z1.15_nm60.0": {
+      "witness": "build/verification/knock_off/sidearm_force/z1.15_nm60.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_force/z1.15_nm60.0/model": {
+      "witness": "build/verification/knock_off/sidearm_force/z1.15_nm60.0/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_force/z1.2_nm60.0": {
+      "witness": "build/verification/knock_off/sidearm_force/z1.2_nm60.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_force/z1.2_nm60.0/model": {
+      "witness": "build/verification/knock_off/sidearm_force/z1.2_nm60.0/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_force/z1.2_nm80.0": {
+      "witness": "build/verification/knock_off/sidearm_force/z1.2_nm80.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_force/z1.2_nm80.0/model": {
+      "witness": "build/verification/knock_off/sidearm_force/z1.2_nm80.0/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_force/z1.25_nm80.0": {
+      "witness": "build/verification/knock_off/sidearm_force/z1.25_nm80.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_force/z1.25_nm80.0/model": {
+      "witness": "build/verification/knock_off/sidearm_force/z1.25_nm80.0/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_force/z1.15_nm80.0": {
+      "witness": "build/verification/knock_off/sidearm_force/z1.15_nm80.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_force/z1.15_nm80.0/model": {
+      "witness": "build/verification/knock_off/sidearm_force/z1.15_nm80.0/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_search/z1.2_y-0.2_t0.4": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.2_y-0.2_t0.4/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_search/z1.2_y-0.2_t0.4/model": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.2_y-0.2_t0.4/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_search/z1.25_y-0.1_t0.18": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.25_y-0.1_t0.18/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_search/z1.25_y-0.1_t0.18/model": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.25_y-0.1_t0.18/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_search/z1.25_y-0.2_t0.18": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.25_y-0.2_t0.18/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_search/z1.25_y-0.2_t0.18/model": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.25_y-0.2_t0.18/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_search/z1.15_y-0.1_t0.18": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.15_y-0.1_t0.18/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_search/z1.15_y-0.1_t0.18/model": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.15_y-0.1_t0.18/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_search/z1.25_y-0.1_t0.4": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.25_y-0.1_t0.4/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_search/z1.25_y-0.1_t0.4/model": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.25_y-0.1_t0.4/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_search/z1.2_y-0.1_t0.18": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.2_y-0.1_t0.18/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_search/z1.2_y-0.1_t0.18/model": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.2_y-0.1_t0.18/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_search/z1.2_y-0.2_t0.18": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.2_y-0.2_t0.18/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_search/z1.2_y-0.2_t0.18/model": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.2_y-0.2_t0.18/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_search/z1.15_y-0.1_t0.4": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.15_y-0.1_t0.4/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_search/z1.15_y-0.1_t0.4/model": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.15_y-0.1_t0.4/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_search/z1.15_y-0.2_t0.4": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.15_y-0.2_t0.4/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_search/z1.15_y-0.2_t0.4/model": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.15_y-0.2_t0.4/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_search/z1.25_y-0.2_t0.4": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.25_y-0.2_t0.4/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_search/z1.25_y-0.2_t0.4/model": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.25_y-0.2_t0.4/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_search/z1.2_y-0.1_t0.4": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.2_y-0.1_t0.4/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_search/z1.2_y-0.1_t0.4/model": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.2_y-0.1_t0.4/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sidearm_search/z1.15_y-0.2_t0.18": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.15_y-0.2_t0.18/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sidearm_search/z1.15_y-0.2_t0.18/model": {
+      "witness": "build/verification/knock_off/sidearm_search/z1.15_y-0.2_t0.18/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/cartesian_low/z1.05_t0.45": {
+      "witness": "build/verification/knock_off/cartesian_low/z1.05_t0.45/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/cartesian_low/z1.05_t0.45/model": {
+      "witness": "build/verification/knock_off/cartesian_low/z1.05_t0.45/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/cartesian_low/z1.1_t0.45": {
+      "witness": "build/verification/knock_off/cartesian_low/z1.1_t0.45/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/cartesian_low/z1.1_t0.45/model": {
+      "witness": "build/verification/knock_off/cartesian_low/z1.1_t0.45/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/cartesian_low/z1.05_t0.6": {
+      "witness": "build/verification/knock_off/cartesian_low/z1.05_t0.6/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/cartesian_low/z1.05_t0.6/model": {
+      "witness": "build/verification/knock_off/cartesian_low/z1.05_t0.6/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/cartesian_low/z1.1_t0.6": {
+      "witness": "build/verification/knock_off/cartesian_low/z1.1_t0.6/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/cartesian_low/z1.1_t0.6/model": {
+      "witness": "build/verification/knock_off/cartesian_low/z1.1_t0.6/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/cartesian_low/z1.0_t0.45": {
+      "witness": "build/verification/knock_off/cartesian_low/z1.0_t0.45/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/cartesian_low/z1.0_t0.45/model": {
+      "witness": "build/verification/knock_off/cartesian_low/z1.0_t0.45/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/cartesian_low/z1.0_t0.6": {
+      "witness": "build/verification/knock_off/cartesian_low/z1.0_t0.6/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/cartesian_low/z1.0_t0.6/model": {
+      "witness": "build/verification/knock_off/cartesian_low/z1.0_t0.6/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/wrist_flicks/pitch_early": {
+      "witness": "build/verification/knock_off/wrist_flicks/pitch_early/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/wrist_flicks/pitch_early/model": {
+      "witness": "build/verification/knock_off/wrist_flicks/pitch_early/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/wrist_flicks/side_flick": {
+      "witness": "build/verification/knock_off/wrist_flicks/side_flick/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/wrist_flicks/side_flick/model": {
+      "witness": "build/verification/knock_off/wrist_flicks/side_flick/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/wrist_flicks/pitch_late": {
+      "witness": "build/verification/knock_off/wrist_flicks/pitch_late/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/wrist_flicks/pitch_late/model": {
+      "witness": "build/verification/knock_off/wrist_flicks/pitch_late/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/direct_feedforward/direct_low": {
+      "witness": "build/verification/knock_off/direct_feedforward/direct_low/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/direct_feedforward/direct_low/model": {
+      "witness": "build/verification/knock_off/direct_feedforward/direct_low/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/direct_feedforward/direct_nominal": {
+      "witness": "build/verification/knock_off/direct_feedforward/direct_nominal/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/direct_feedforward/direct_nominal/model": {
+      "witness": "build/verification/knock_off/direct_feedforward/direct_nominal/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/direct_feedforward/direct_high": {
+      "witness": "build/verification/knock_off/direct_feedforward/direct_high/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/direct_feedforward/direct_high/model": {
+      "witness": "build/verification/knock_off/direct_feedforward/direct_high/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/first_pass/j1_0.47_j2_-0.08": {
+      "witness": "build/verification/knock_off/first_pass/j1_0.47_j2_-0.08/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/first_pass/j1_0.47_j2_-0.08/model": {
+      "witness": "build/verification/knock_off/first_pass/j1_0.47_j2_-0.08/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/first_pass/j1_0.49_j2_-0.08": {
+      "witness": "build/verification/knock_off/first_pass/j1_0.49_j2_-0.08/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/first_pass/j1_0.49_j2_-0.08/model": {
+      "witness": "build/verification/knock_off/first_pass/j1_0.49_j2_-0.08/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/first_pass/j1_0.47_j2_-0.10": {
+      "witness": "build/verification/knock_off/first_pass/j1_0.47_j2_-0.10/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/first_pass/j1_0.47_j2_-0.10/model": {
+      "witness": "build/verification/knock_off/first_pass/j1_0.47_j2_-0.10/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/first_pass/j1_0.45_j2_-0.08": {
+      "witness": "build/verification/knock_off/first_pass/j1_0.45_j2_-0.08/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/first_pass/j1_0.45_j2_-0.08/model": {
+      "witness": "build/verification/knock_off/first_pass/j1_0.45_j2_-0.08/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/first_pass/j1_0.45_j2_-0.10": {
+      "witness": "build/verification/knock_off/first_pass/j1_0.45_j2_-0.10/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/first_pass/j1_0.45_j2_-0.10/model": {
+      "witness": "build/verification/knock_off/first_pass/j1_0.45_j2_-0.10/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/first_pass/j1_0.49_j2_-0.10": {
+      "witness": "build/verification/knock_off/first_pass/j1_0.49_j2_-0.10/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/first_pass/j1_0.49_j2_-0.10/model": {
+      "witness": "build/verification/knock_off/first_pass/j1_0.49_j2_-0.10/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/strong_recoil/delay0.75_back0.45": {
+      "witness": "build/verification/knock_off/strong_recoil/delay0.75_back0.45/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/strong_recoil/delay0.75_back0.45/model": {
+      "witness": "build/verification/knock_off/strong_recoil/delay0.75_back0.45/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/strong_recoil/delay0.8_back0.45": {
+      "witness": "build/verification/knock_off/strong_recoil/delay0.8_back0.45/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/strong_recoil/delay0.8_back0.45/model": {
+      "witness": "build/verification/knock_off/strong_recoil/delay0.8_back0.45/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/strong_recoil/delay0.85_back0.45": {
+      "witness": "build/verification/knock_off/strong_recoil/delay0.85_back0.45/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/strong_recoil/delay0.85_back0.45/model": {
+      "witness": "build/verification/knock_off/strong_recoil/delay0.85_back0.45/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/wrist_poses/pitch0.2_side-0.04": {
+      "witness": "build/verification/knock_off/wrist_poses/pitch0.2_side-0.04/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/wrist_poses/pitch0.2_side-0.04/model": {
+      "witness": "build/verification/knock_off/wrist_poses/pitch0.2_side-0.04/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/wrist_poses/pitch0.4_side-0.04": {
+      "witness": "build/verification/knock_off/wrist_poses/pitch0.4_side-0.04/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/wrist_poses/pitch0.4_side-0.04/model": {
+      "witness": "build/verification/knock_off/wrist_poses/pitch0.4_side-0.04/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/wrist_poses/pitch0.2_side-0.02": {
+      "witness": "build/verification/knock_off/wrist_poses/pitch0.2_side-0.02/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/wrist_poses/pitch0.2_side-0.02/model": {
+      "witness": "build/verification/knock_off/wrist_poses/pitch0.2_side-0.02/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/wrist_poses/pitch0.3_side-0.02": {
+      "witness": "build/verification/knock_off/wrist_poses/pitch0.3_side-0.02/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/wrist_poses/pitch0.3_side-0.02/model": {
+      "witness": "build/verification/knock_off/wrist_poses/pitch0.3_side-0.02/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/wrist_poses/pitch0.4_side-0.02": {
+      "witness": "build/verification/knock_off/wrist_poses/pitch0.4_side-0.02/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/wrist_poses/pitch0.4_side-0.02/model": {
+      "witness": "build/verification/knock_off/wrist_poses/pitch0.4_side-0.02/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/wrist_poses/pitch0.3_side-0.04": {
+      "witness": "build/verification/knock_off/wrist_poses/pitch0.3_side-0.04/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/wrist_poses/pitch0.3_side-0.04/model": {
+      "witness": "build/verification/knock_off/wrist_poses/pitch0.3_side-0.04/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/forward_strokes_v2/reach073": {
+      "witness": "build/verification/knock_off/forward_strokes_v2/reach073/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/forward_strokes_v2/reach072": {
+      "witness": "build/verification/knock_off/forward_strokes_v2/reach072/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/forward_strokes_v2/reach073_high": {
+      "witness": "build/verification/knock_off/forward_strokes_v2/reach073_high/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/cartesian_reach/x0.74_z1.05": {
+      "witness": "build/verification/knock_off/cartesian_reach/x0.74_z1.05/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/cartesian_reach/x0.74_z1.05/model": {
+      "witness": "build/verification/knock_off/cartesian_reach/x0.74_z1.05/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/cartesian_reach/x0.73_z1.15": {
+      "witness": "build/verification/knock_off/cartesian_reach/x0.73_z1.15/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/cartesian_reach/x0.73_z1.15/model": {
+      "witness": "build/verification/knock_off/cartesian_reach/x0.73_z1.15/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/cartesian_reach/x0.74_z1.1": {
+      "witness": "build/verification/knock_off/cartesian_reach/x0.74_z1.1/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/cartesian_reach/x0.74_z1.1/model": {
+      "witness": "build/verification/knock_off/cartesian_reach/x0.74_z1.1/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/upward_strokes_v2/up_high": {
+      "witness": "build/verification/knock_off/upward_strokes_v2/up_high/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/upward_strokes_v2/up_high/model": {
+      "witness": "build/verification/knock_off/upward_strokes_v2/up_high/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/upward_strokes_v2/up_mid": {
+      "witness": "build/verification/knock_off/upward_strokes_v2/up_mid/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/upward_strokes_v2/up_mid/model": {
+      "witness": "build/verification/knock_off/upward_strokes_v2/up_mid/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/upward_strokes_v2/up_low": {
+      "witness": "build/verification/knock_off/upward_strokes_v2/up_low/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/upward_strokes_v2/up_low/model": {
+      "witness": "build/verification/knock_off/upward_strokes_v2/up_low/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/direct_strokes/direct_low": {
+      "witness": "build/verification/knock_off/direct_strokes/direct_low/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/direct_strokes/direct_nominal": {
+      "witness": "build/verification/knock_off/direct_strokes/direct_nominal/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/direct_strokes/direct_high": {
+      "witness": "build/verification/knock_off/direct_strokes/direct_high/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/local_impact/j1_0.50_j2_-0.08": {
+      "witness": "build/verification/knock_off/local_impact/j1_0.50_j2_-0.08/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/local_impact/j1_0.50_j2_-0.08/model": {
+      "witness": "build/verification/knock_off/local_impact/j1_0.50_j2_-0.08/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/local_impact/j1_0.50_j2_-0.10": {
+      "witness": "build/verification/knock_off/local_impact/j1_0.50_j2_-0.10/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/local_impact/j1_0.50_j2_-0.10/model": {
+      "witness": "build/verification/knock_off/local_impact/j1_0.50_j2_-0.10/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/local_impact/j1_0.52_j2_-0.10": {
+      "witness": "build/verification/knock_off/local_impact/j1_0.52_j2_-0.10/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/local_impact/j1_0.52_j2_-0.10/model": {
+      "witness": "build/verification/knock_off/local_impact/j1_0.52_j2_-0.10/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/local_impact/j1_0.52_j2_-0.08": {
+      "witness": "build/verification/knock_off/local_impact/j1_0.52_j2_-0.08/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/local_impact/j1_0.52_j2_-0.08/model": {
+      "witness": "build/verification/knock_off/local_impact/j1_0.52_j2_-0.08/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/local_impact/j1_0.52_j2_-0.06": {
+      "witness": "build/verification/knock_off/local_impact/j1_0.52_j2_-0.06/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/local_impact/j1_0.52_j2_-0.06/model": {
+      "witness": "build/verification/knock_off/local_impact/j1_0.52_j2_-0.06/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/local_impact/j1_0.50_j2_-0.06": {
+      "witness": "build/verification/knock_off/local_impact/j1_0.50_j2_-0.06/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/local_impact/j1_0.50_j2_-0.06/model": {
+      "witness": "build/verification/knock_off/local_impact/j1_0.50_j2_-0.06/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/recoil/delay0.9_back0.18": {
+      "witness": "build/verification/knock_off/recoil/delay0.9_back0.18/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/recoil/delay0.9_back0.18/model": {
+      "witness": "build/verification/knock_off/recoil/delay0.9_back0.18/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/recoil/delay0.8_back0.18": {
+      "witness": "build/verification/knock_off/recoil/delay0.8_back0.18/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/recoil/delay0.8_back0.18/model": {
+      "witness": "build/verification/knock_off/recoil/delay0.8_back0.18/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/recoil/delay0.9_back0.25": {
+      "witness": "build/verification/knock_off/recoil/delay0.9_back0.25/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/recoil/delay0.9_back0.25/model": {
+      "witness": "build/verification/knock_off/recoil/delay0.9_back0.25/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/recoil/delay0.8_back0.25": {
+      "witness": "build/verification/knock_off/recoil/delay0.8_back0.25/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/recoil/delay0.8_back0.25/model": {
+      "witness": "build/verification/knock_off/recoil/delay0.8_back0.25/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sideways/z1.05_y0.1": {
+      "witness": "build/verification/knock_off/sideways/z1.05_y0.1/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sideways/z1.05_y0.1/model": {
+      "witness": "build/verification/knock_off/sideways/z1.05_y0.1/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sideways/z1.15_y0.2": {
+      "witness": "build/verification/knock_off/sideways/z1.15_y0.2/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sideways/z1.15_y0.1": {
+      "witness": "build/verification/knock_off/sideways/z1.15_y0.1/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/sideways/z1.15_y0.1/model": {
+      "witness": "build/verification/knock_off/sideways/z1.15_y0.1/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/sideways/z1.05_y0.2": {
+      "witness": "build/verification/knock_off/sideways/z1.05_y0.2/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/forward_strokes/reach074_high": {
+      "witness": "build/verification/knock_off/forward_strokes/reach074_high/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/forward_strokes/reach072": {
+      "witness": "build/verification/knock_off/forward_strokes/reach072/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/forward_strokes/reach074": {
+      "witness": "build/verification/knock_off/forward_strokes/reach074/retarget.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/torque_comparison/lower_nm30.0": {
+      "witness": "build/verification/knock_off/torque_comparison/lower_nm30.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/torque_comparison/lower_nm30.0/model": {
+      "witness": "build/verification/knock_off/torque_comparison/lower_nm30.0/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/torque_comparison/nominal_nm30.0": {
+      "witness": "build/verification/knock_off/torque_comparison/nominal_nm30.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/torque_comparison/nominal_nm30.0/model": {
+      "witness": "build/verification/knock_off/torque_comparison/nominal_nm30.0/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/torque_comparison/nominal_nm40.0": {
+      "witness": "build/verification/knock_off/torque_comparison/nominal_nm40.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/torque_comparison/nominal_nm40.0/model": {
+      "witness": "build/verification/knock_off/torque_comparison/nominal_nm40.0/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/torque_comparison/lower_nm40.0": {
+      "witness": "build/verification/knock_off/torque_comparison/lower_nm40.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/torque_comparison/lower_nm40.0/model": {
+      "witness": "build/verification/knock_off/torque_comparison/lower_nm40.0/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.25_y-0.2": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.25_y-0.2/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.25_y-0.2/model": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.25_y-0.2/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.15_y-0.15": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.15_y-0.15/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.15_y-0.15/model": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.15_y-0.15/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.15_y-0.2": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.15_y-0.2/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.15_y-0.2/model": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.15_y-0.2/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.25_y-0.15": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.25_y-0.15/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.25_y-0.15/model": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.25_y-0.15/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.25_y-0.1": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.25_y-0.1/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.25_y-0.1/model": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.25_y-0.1/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.2_y-0.1": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.2_y-0.1/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.2_y-0.1/model": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.2_y-0.1/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.2_y-0.15": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.2_y-0.15/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.2_y-0.15/model": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.2_y-0.15/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.2_y-0.2": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.2_y-0.2/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.2_y-0.2/model": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.2_y-0.2/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.15_y-0.1": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.15_y-0.1/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/fast_sidearm/z1.15_y-0.1/model": {
+      "witness": "build/verification/knock_off/fast_sidearm/z1.15_y-0.1/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/smoothed/scale_0.55": {
+      "witness": "build/verification/knock_off/smoothed/scale_0.55/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/smoothed/scale_0.55/model": {
+      "witness": "build/verification/knock_off/smoothed/scale_0.55/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/smoothed/scale_0.72": {
+      "witness": "build/verification/knock_off/smoothed/scale_0.72/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/smoothed/scale_0.72/model": {
+      "witness": "build/verification/knock_off/smoothed/scale_0.72/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/smoothed/scale_0.6": {
+      "witness": "build/verification/knock_off/smoothed/scale_0.6/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/smoothed/scale_0.6/model": {
+      "witness": "build/verification/knock_off/smoothed/scale_0.6/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/direct_strokes_v2/direct_low": {
+      "witness": "build/verification/knock_off/direct_strokes_v2/direct_low/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/direct_strokes_v2/direct_low/model": {
+      "witness": "build/verification/knock_off/direct_strokes_v2/direct_low/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/direct_strokes_v2/direct_nominal": {
+      "witness": "build/verification/knock_off/direct_strokes_v2/direct_nominal/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/direct_strokes_v2/direct_nominal/model": {
+      "witness": "build/verification/knock_off/direct_strokes_v2/direct_nominal/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/knock_off/direct_strokes_v2/direct_high": {
+      "witness": "build/verification/knock_off/direct_strokes_v2/direct_high/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/knock_off/direct_strokes_v2/direct_high/model": {
+      "witness": "build/verification/knock_off/direct_strokes_v2/direct_high/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/first_forward/late_q2_p003": {
+      "witness": "build/verification/first_forward/late_q2_p003/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.41": {
+      "witness": "build/verification/first_forward/advance_0.41/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.45": {
+      "witness": "build/verification/first_forward/advance_0.45/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/a045_q6_p010": {
+      "witness": "build/verification/first_forward/a045_q6_p010/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/edge_q1_m001": {
+      "witness": "build/verification/first_forward/edge_q1_m001/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/late_q1_p003": {
+      "witness": "build/verification/first_forward/late_q1_p003/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/yaw_p020": {
+      "witness": "build/verification/first_forward/yaw_p020/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/verified/selected": {
+      "witness": "build/verification/first_forward/verified/selected/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/verified/baseline": {
+      "witness": "build/verification/first_forward/verified/baseline/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/verified/timing_m0005": {
+      "witness": "build/verification/first_forward/verified/timing_m0005/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/verified/timing_p0005": {
+      "witness": "build/verification/first_forward/verified/timing_p0005/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/a045_q2_p004": {
+      "witness": "build/verification/first_forward/a045_q2_p004/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.43": {
+      "witness": "build/verification/first_forward/advance_0.43/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/edge_q6_p003": {
+      "witness": "build/verification/first_forward/edge_q6_p003/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.4525": {
+      "witness": "build/verification/first_forward/advance_0.4525/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.4": {
+      "witness": "build/verification/first_forward/advance_0.4/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/final/selected": {
+      "witness": "build/verification/first_forward/final/selected/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/final/baseline": {
+      "witness": "build/verification/first_forward/final/baseline/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/edge_q2_p0005": {
+      "witness": "build/verification/first_forward/edge_q2_p0005/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/edge_q1_m0005": {
+      "witness": "build/verification/first_forward/edge_q1_m0005/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.455": {
+      "witness": "build/verification/first_forward/advance_0.455/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/baseline": {
+      "witness": "build/verification/first_forward/baseline/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.49": {
+      "witness": "build/verification/first_forward/advance_0.49/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.42": {
+      "witness": "build/verification/first_forward/advance_0.42/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/yaw_m020": {
+      "witness": "build/verification/first_forward/yaw_m020/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/yaw_p010": {
+      "witness": "build/verification/first_forward/yaw_p010/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/yaw_m010": {
+      "witness": "build/verification/first_forward/yaw_m010/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/dy_p003_warm": {
+      "witness": "build/verification/first_forward/dy_p003_warm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.46": {
+      "witness": "build/verification/first_forward/advance_0.46/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.47": {
+      "witness": "build/verification/first_forward/advance_0.47/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/late_q1_m003": {
+      "witness": "build/verification/first_forward/late_q1_m003/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/a045_q1_m002": {
+      "witness": "build/verification/first_forward/a045_q1_m002/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.44": {
+      "witness": "build/verification/first_forward/advance_0.44/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.445": {
+      "witness": "build/verification/first_forward/advance_0.445/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.15": {
+      "witness": "build/verification/first_forward/advance_0.15/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/late_q2_m003": {
+      "witness": "build/verification/first_forward/late_q2_m003/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/final_baseline": {
+      "witness": "build/verification/first_forward/final_baseline/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.3": {
+      "witness": "build/verification/first_forward/advance_0.3/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/first_forward/advance_0.48": {
+      "witness": "build/verification/first_forward/advance_0.48/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/displacement_speed/base": {
+      "witness": "build/verification/displacement_speed/base/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/displacement_speed/faster_102": {
+      "witness": "build/verification/displacement_speed/faster_102/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/displacement_speed/faster_105": {
+      "witness": "build/verification/displacement_speed/faster_105/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/displacement_speed/faster_120": {
+      "witness": "build/verification/displacement_speed/faster_120/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/displacement_speed/alignment/s105_joint2_m004": {
+      "witness": "build/verification/displacement_speed/alignment/s105_joint2_m004/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/displacement_speed/alignment/s105_joint2_m004/model": {
+      "witness": "build/verification/displacement_speed/alignment/s105_joint2_m004/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/displacement_speed/alignment/s105_joint2_m006": {
+      "witness": "build/verification/displacement_speed/alignment/s105_joint2_m006/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/displacement_speed/alignment/s105_joint2_m006/model": {
+      "witness": "build/verification/displacement_speed/alignment/s105_joint2_m006/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/displacement_speed/alignment/s105_joint2_m005": {
+      "witness": "build/verification/displacement_speed/alignment/s105_joint2_m005/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/displacement_speed/alignment/s105_joint2_m005/model": {
+      "witness": "build/verification/displacement_speed/alignment/s105_joint2_m005/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/displacement_speed/faster_110": {
+      "witness": "build/verification/displacement_speed/faster_110/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/repeat_selected": {
+      "witness": "build/verification/whip_aim/repeat_selected/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/final/baseline": {
+      "witness": "build/verification/whip_aim/final/baseline/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/final/base_fixed_0.5": {
+      "witness": "build/verification/whip_aim/final/base_fixed_0.5/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/final/base_fixed_3.0": {
+      "witness": "build/verification/whip_aim/final/base_fixed_3.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/final/tcp_fixed_1.5": {
+      "witness": "build/verification/whip_aim/final/tcp_fixed_1.5/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/final/base_fixed_1.5": {
+      "witness": "build/verification/whip_aim/final/base_fixed_1.5/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/baseline": {
+      "witness": "build/verification/whip_aim/baseline/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/base_fixed_3.0": {
+      "witness": "build/verification/whip_aim/base_fixed_3.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/early/base_fixed_3.0": {
+      "witness": "build/verification/whip_aim/early/base_fixed_3.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/scan_v2/base_fixed_3.0": {
+      "witness": "build/verification/whip_aim/scan_v2/base_fixed_3.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/scan_v2/tcp_fixed_1.5": {
+      "witness": "build/verification/whip_aim/scan_v2/tcp_fixed_1.5/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/smoothed/base_fixed_3.0": {
+      "witness": "build/verification/whip_aim/smoothed/base_fixed_3.0/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_aim/smoothed/tcp_fixed_1.5": {
+      "witness": "build/verification/whip_aim/smoothed/tcp_fixed_1.5/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/target_layout_search/candidate_02": {
+      "witness": "build/verification/target_layout_search/candidate_02/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/target_layout_search/baseline": {
+      "witness": "build/verification/target_layout_search/baseline/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/target_layout_search/candidate_00": {
+      "witness": "build/verification/target_layout_search/candidate_00/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/target_layout_search/candidate_03": {
+      "witness": "build/verification/target_layout_search/candidate_03/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/target_layout_search/candidate_01": {
+      "witness": "build/verification/target_layout_search/candidate_01/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_60mm/csv_reference": {
+      "witness": "build/verification/whip_60mm/csv_reference/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_60mm/verified/csv_reference": {
+      "witness": "build/verification/whip_60mm/verified/csv_reference/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_60mm/verified/rising_stroke": {
+      "witness": "build/verification/whip_60mm/verified/rising_stroke/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_60mm/verified/fast_stroke": {
+      "witness": "build/verification/whip_60mm/verified/fast_stroke/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_60mm/verified/default_script": {
+      "witness": "build/verification/whip_60mm/verified/default_script/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_60mm/rising_stroke": {
+      "witness": "build/verification/whip_60mm/rising_stroke/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_60mm/fast_stroke": {
+      "witness": "build/verification/whip_60mm/fast_stroke/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_60mm/default_script": {
+      "witness": "build/verification/whip_60mm/default_script/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/right_cast026_02cm": {
+      "witness": "build/verification/whip_lower_tcp/right_cast026_02cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/right_script_06cm": {
+      "witness": "build/verification/whip_lower_tcp/right_script_06cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/drop_04cm": {
+      "witness": "build/verification/whip_lower_tcp/drop_04cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/right_cast026_04cm": {
+      "witness": "build/verification/whip_lower_tcp/right_cast026_04cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/pitch_06": {
+      "witness": "build/verification/whip_lower_tcp/pitch_06/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/pitch_06/model": {
+      "witness": "build/verification/whip_lower_tcp/pitch_06/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/whip_lower_tcp/pitch_03": {
+      "witness": "build/verification/whip_lower_tcp/pitch_03/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/pitch_03/model": {
+      "witness": "build/verification/whip_lower_tcp/pitch_03/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/whip_lower_tcp/right_reach_06cm": {
+      "witness": "build/verification/whip_lower_tcp/right_reach_06cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/left_script_06cm": {
+      "witness": "build/verification/whip_lower_tcp/left_script_06cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/baseline": {
+      "witness": "build/verification/whip_lower_tcp/baseline/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/right_cast_04cm": {
+      "witness": "build/verification/whip_lower_tcp/right_cast_04cm/model.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/whip_lower_tcp/drop_02cm": {
+      "witness": "build/verification/whip_lower_tcp/drop_02cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/pitch_09": {
+      "witness": "build/verification/whip_lower_tcp/pitch_09/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/pitch_09/model": {
+      "witness": "build/verification/whip_lower_tcp/pitch_09/model/motion.scene.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/whip_lower_tcp/right_script_04cm": {
+      "witness": "build/verification/whip_lower_tcp/right_script_04cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/left_script_04cm": {
+      "witness": "build/verification/whip_lower_tcp/left_script_04cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/drop_06cm": {
+      "witness": "build/verification/whip_lower_tcp/drop_06cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/right_script_02cm": {
+      "witness": "build/verification/whip_lower_tcp/right_script_02cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/right_cast_02cm": {
+      "witness": "build/verification/whip_lower_tcp/right_cast_02cm/model.json",
+      "kind": "scene manifest: xml_sha256/waypoints",
+      "writer": "build_scene.py:snapshot_scene"
+    },
+    "build/verification/whip_lower_tcp/right_reach_04cm": {
+      "witness": "build/verification/whip_lower_tcp/right_reach_04cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    },
+    "build/verification/whip_lower_tcp/right_script_00cm": {
+      "witness": "build/verification/whip_lower_tcp/right_script_00cm/run.json",
+      "kind": "run_scene report: metrics/scene_path/sim_time_s",
+      "writer": "run_task.py"
+    }
+  },
+  "protected_input_closure": [
+    "build/assets/base_link_8b65f34e2f.stl",
+    "build/assets/gripper_base_c175a9fa8d.stl",
+    "build/assets/gripper_flange_bc893669cb.stl",
+    "build/assets/gripper_link1_002585758e.stl",
+    "build/assets/gripper_link2_39792ef4b0.stl",
+    "build/assets/link1_a6d333283a.stl",
+    "build/assets/link2_ca2720f3df.stl",
+    "build/assets/link3_1ed9c43435.stl",
+    "build/assets/link4_e42cc1e5f7.stl",
+    "build/assets/link5_cb51536876.stl",
+    "build/assets/link6_46baf684dc.stl",
+    "build/assets/link7_d30a852d76.stl",
+    "build/demonstrations/20261026_201744_844354/source.scene.json",
+    "build/demonstrations/20261026_201744_844354/source.scene.xml",
+    "build/demonstrations/my_whip_tcp/source.scene.json",
+    "build/demonstrations/my_whip_tcp/source.scene.xml",
+    "build/demonstrations/nero_rope_right_gravity/source.json",
+    "build/demonstrations/nero_rope_right_gravity/source.xml",
+    "build/demonstrations/nero_rope_right_projected/source.json",
+    "build/demonstrations/nero_rope_right_projected/source.xml",
+    "build/demonstrations/nero_whip_downward/source.scene.json",
+    "build/demonstrations/nero_whip_downward/source.scene.xml",
+    "build/demonstrations/nero_whip_edge_clearance/source.scene.json",
+    "build/demonstrations/nero_whip_edge_clearance/source.scene.xml",
+    "build/demonstrations/nero_whip_first_forward/source.scene.json",
+    "build/demonstrations/nero_whip_first_forward/source.scene.xml",
+    "build/verification/assets/base_link_8b65f34e2f.stl",
+    "build/verification/assets/gripper_base_c175a9fa8d.stl",
+    "build/verification/assets/gripper_flange_bc893669cb.stl",
+    "build/verification/assets/gripper_link1_002585758e.stl",
+    "build/verification/assets/gripper_link2_39792ef4b0.stl",
+    "build/verification/assets/link1_a6d333283a.stl",
+    "build/verification/assets/link2_ca2720f3df.stl",
+    "build/verification/assets/link3_1ed9c43435.stl",
+    "build/verification/assets/link4_e42cc1e5f7.stl",
+    "build/verification/assets/link5_cb51536876.stl",
+    "build/verification/assets/link6_46baf684dc.stl",
+    "build/verification/assets/link7_d30a852d76.stl",
+    "build/verification/first_forward/advance_0.4525/candidate.scene.json",
+    "build/verification/first_forward/advance_0.4525/candidate.scene.xml",
+    "build/verification/table_edge/C_late_fade465/candidate.scene.json",
+    "build/verification/table_edge/C_late_fade465/candidate.scene.xml",
+    "build/verification/target_layout_search/baseline/run.distal.npz"
+  ]
+}

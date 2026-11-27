@@ -1,0 +1,444 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="nero_whip_nylon">
+  <compiler angle="radian" />
+  <asset>
+    <mesh name="base_link_8b65f34e2f" file="../../assets/base_link_8b65f34e2f.stl" />
+    <mesh name="link1_a6d333283a" file="../../assets/link1_a6d333283a.stl" />
+    <mesh name="link2_ca2720f3df" file="../../assets/link2_ca2720f3df.stl" />
+    <mesh name="link3_1ed9c43435" file="../../assets/link3_1ed9c43435.stl" />
+    <mesh name="link4_e42cc1e5f7" file="../../assets/link4_e42cc1e5f7.stl" />
+    <mesh name="link5_cb51536876" file="../../assets/link5_cb51536876.stl" />
+    <mesh name="link6_46baf684dc" file="../../assets/link6_46baf684dc.stl" />
+    <mesh name="link7_d30a852d76" file="../../assets/link7_d30a852d76.stl" />
+    <mesh name="gripper_flange_bc893669cb" file="../../assets/gripper_flange_bc893669cb.stl" />
+    <mesh name="gripper_base_c175a9fa8d" file="../../assets/gripper_base_c175a9fa8d.stl" />
+    <mesh name="gripper_link1_002585758e" file="../../assets/gripper_link1_002585758e.stl" />
+    <mesh name="gripper_link2_39792ef4b0" file="../../assets/gripper_link2_39792ef4b0.stl" />
+  </asset>
+  <worldbody>
+    <body name="base_link">
+      <inertial pos="-0.0592396 -0.0686424 0.0562765" quat="0.496276 0.503706 -0.503728 0.496233" mass="4.46525" diaginertia="0.0680627 0.0608289 0.021862" />
+      <body name="left_arm_base" pos="-0.002 0.1 1.03499995628051" quat="0.500398 -0.5 -0.5 -0.499602">
+        <inertial pos="-0.00319466 -5.46761e-05 0.0432176" quat="0.712681 0.00763931 0.0100067 0.701375" mass="1.06458" diaginertia="0.00114403 0.00102664 0.000908653" />
+        <geom quat="1 0 0 0" type="mesh" mesh="base_link_8b65f34e2f" solref="0.001 1" solimp=".98 .995 .0001" />
+        <body name="left_link1" pos="0 0 0.138">
+          <inertial pos="-0.000768106 -5.71803e-05 -0.00686373" quat="0.998496 0.0243284 -0.0474034 0.0129308" mass="0.767105" diaginertia="0.000668361 0.000545022 0.000513619" />
+          <joint name="left_joint1" range="-2.70526 2.70526" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+          <geom quat="1 0 0 0" type="mesh" mesh="link1_a6d333283a" solref="0.001 1" solimp=".98 .995 .0001" />
+          <body name="left_link2" quat="1.89469e-08 1.89469e-08 0.707107 -0.707107">
+            <inertial pos="0.000796867 -0.0789033 0.00111849" quat="0.724173 0.689546 -0.00281146 -0.00963036" mass="0.693819" diaginertia="0.00201137 0.00182229 0.000632162" />
+            <joint name="left_joint2" range="-1.74 1.74" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+            <geom pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="link2_ca2720f3df" solref="0.001 1" solimp=".98 .995 .0001" />
+            <body name="left_link3" pos="0 -0.31 0" quat="-1.37922e-08 1.37922e-08 -0.707107 0.707107">
+              <inertial pos="0.000145134 -0.00121379 -0.0486114" quat="0.999978 -0.00572695 -0.000503892 -0.00336231" mass="0.672465" diaginertia="0.0034323 0.00338703 0.000288126" />
+              <joint name="left_joint3" range="-2.75 2.75" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+              <geom type="mesh" mesh="link3_1ed9c43435" solref="0.001 1" solimp=".98 .995 .0001" />
+              <body name="left_link4" quat="-1.37922e-08 1.37922e-08 -0.707107 0.707107">
+                <inertial pos="-0.000313346 -0.0567519 0.000760561" quat="0.743967 0.668141 -0.00555614 -0.00837609" mass="0.484514" diaginertia="0.000503972 0.000403451 0.00023296" />
+                <joint name="left_joint4" range="-1.01 2.14" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+                <geom quat="1 0 0 0" type="mesh" mesh="link4_e42cc1e5f7" solref="0.001 1" solimp=".98 .995 .0001" />
+                <body name="left_link5" pos="0 -0.27001 0" quat="0.5 0.5 -0.5 0.5">
+                  <inertial pos="0.00265591 0.00201196 -0.116209" quat="0.994383 -0.0299767 0.0135244 0.100607" mass="0.583684" diaginertia="0.000897188 0.000859677 0.000214923" />
+                  <joint name="left_joint5" range="-2.75 2.75" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+                  <geom quat="1 0 0 0" type="mesh" mesh="link5_cb51536876" solref="0.001 1" solimp=".98 .995 .0001" />
+                  <body name="left_link6" quat="0.5 0.5 -0.5 0.5">
+                    <inertial pos="9.50151e-05 0.00107831 -0.00019111" quat="0.708463 0.705104 -0.0268147 0.0137484" mass="0.314041" diaginertia="6.02857e-05 5.75589e-05 4.69904e-05" />
+                    <joint name="left_joint6" range="-0.73 0.95" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+                    <geom type="mesh" mesh="link6_46baf684dc" solref="0.001 1" solimp=".98 .995 .0001" />
+                    <body name="left_link7" pos="0 -0.0235 0" quat="0.707107 0.707107 0 0">
+                      <inertial pos="-0.00014 -0.0001 -0.00275" quat="0.5 0.5 -0.5 0.5" mass="1e-06" diaginertia="2e-07 1.1e-07 1.1e-07" />
+                      <joint name="left_joint7" range="-1.5708 1.5708" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+                      <geom quat="1 0 0 0" type="mesh" mesh="link7_d30a852d76" solref="0.001 1" solimp=".98 .995 .0001" />
+                      <body name="left_gripper_flange" pos="0.032 0 -0.0235" quat="0.499998 -0.5 0.500002 -0.5">
+                        <inertial pos="0 0 -0.00032" quat="0.707107 0 0 0.707107" mass="0.047711" diaginertia="4.311e-05 2.697e-05 2.479e-05" />
+                        <geom quat="1 0 0 0" type="mesh" mesh="gripper_flange_bc893669cb" solref="0.001 1" solimp=".98 .995 .0001" />
+                        <body name="left_gripper_base" pos="0 0 0.0055">
+                          <inertial pos="-0.000183807 8.05033e-05 0.0321437" quat="0.999976 9.08445e-05 0.00689641 0.000788512" mass="0.45" diaginertia="0.000929442 0.000714469 0.000394318" />
+                          <geom quat="1 0 0 0" type="mesh" mesh="gripper_base_c175a9fa8d" solref="0.001 1" solimp=".98 .995 .0001" />
+                          <body name="left_gripper_link1" pos="0 0 0.1358" quat="1.89469e-08 1.89469e-08 0.707107 0.707107">
+                            <inertial pos="0.000651232 -0.049193 0.00972259" quat="0.477798 0.572974 -0.518028 0.418398" mass="0.025" diaginertia="7.74531e-05 7.36783e-05 5.0886e-06" />
+                            <joint name="left_gripper_joint1" type="slide" range="0 0.05" actuatorfrcrange="-10 10" armature="0.005" damping="0.1" />
+                            <geom pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="gripper_link1_002585758e" solref="0.001 1" solimp=".98 .995 .0001" />
+                          </body>
+                          <body name="left_gripper_link2" pos="0 0 0.1358" quat="0.707107 0.707107 0 0">
+                            <inertial pos="0.000651232 -0.049193 0.00972259" quat="0.477798 0.572974 -0.518028 0.418398" mass="0.025" diaginertia="7.74531e-05 7.36783e-05 5.0886e-06" />
+                            <joint name="left_gripper_joint2" type="slide" range="-0.05 0" actuatorfrcrange="-10 10" axis="0 0 -1" armature="0.005" damping="0.1" />
+                            <geom pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="gripper_link2_39792ef4b0" solref="0.001 1" solimp=".98 .995 .0001" />
+                          </body>
+                          <site name="left_grasp" pos="0 0 0.1358" size="0.006" rgba="0.1 1 0.2 1" />
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="right_arm_base" pos="-0.002 -0.1 1.03499995628051" quat="0.500398 0.5 -0.5 0.499602">
+        <inertial pos="-0.00319466 -5.46761e-05 0.0432176" quat="0.712681 0.00763931 0.0100067 0.701375" mass="1.06458" diaginertia="0.00114403 0.00102664 0.000908653" />
+        <geom quat="1 0 0 0" type="mesh" mesh="base_link_8b65f34e2f" solref="0.001 1" solimp=".98 .995 .0001" />
+        <body name="right_link1" pos="0 0 0.138">
+          <inertial pos="-0.000768106 -5.71803e-05 -0.00686373" quat="0.998496 0.0243284 -0.0474034 0.0129308" mass="0.767105" diaginertia="0.000668361 0.000545022 0.000513619" />
+          <joint name="right_joint1" range="-2.70526 2.70526" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+          <geom quat="1 0 0 0" type="mesh" mesh="link1_a6d333283a" solref="0.001 1" solimp=".98 .995 .0001" />
+          <body name="right_link2" quat="1.89469e-08 1.89469e-08 0.707107 -0.707107">
+            <inertial pos="0.000796867 -0.0789033 0.00111849" quat="0.724173 0.689546 -0.00281146 -0.00963036" mass="0.693819" diaginertia="0.00201137 0.00182229 0.000632162" />
+            <joint name="right_joint2" range="-1.74 1.74" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+            <geom pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="link2_ca2720f3df" solref="0.001 1" solimp=".98 .995 .0001" />
+            <body name="right_link3" pos="0 -0.31 0" quat="-1.37922e-08 1.37922e-08 -0.707107 0.707107">
+              <inertial pos="0.000145134 -0.00121379 -0.0486114" quat="0.999978 -0.00572695 -0.000503892 -0.00336231" mass="0.672465" diaginertia="0.0034323 0.00338703 0.000288126" />
+              <joint name="right_joint3" range="-2.75 2.75" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+              <geom type="mesh" mesh="link3_1ed9c43435" solref="0.001 1" solimp=".98 .995 .0001" />
+              <body name="right_link4" quat="-1.37922e-08 1.37922e-08 -0.707107 0.707107">
+                <inertial pos="-0.000313346 -0.0567519 0.000760561" quat="0.743967 0.668141 -0.00555614 -0.00837609" mass="0.484514" diaginertia="0.000503972 0.000403451 0.00023296" />
+                <joint name="right_joint4" range="-1.01 2.14" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+                <geom quat="1 0 0 0" type="mesh" mesh="link4_e42cc1e5f7" solref="0.001 1" solimp=".98 .995 .0001" />
+                <body name="right_link5" pos="0 -0.27001 0" quat="0.5 0.5 -0.5 0.5">
+                  <inertial pos="0.00265591 0.00201196 -0.116209" quat="0.994383 -0.0299767 0.0135244 0.100607" mass="0.583684" diaginertia="0.000897188 0.000859677 0.000214923" />
+                  <joint name="right_joint5" range="-2.75 2.75" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+                  <geom quat="1 0 0 0" type="mesh" mesh="link5_cb51536876" solref="0.001 1" solimp=".98 .995 .0001" />
+                  <body name="right_link6" quat="0.5 0.5 -0.5 0.5">
+                    <inertial pos="9.50151e-05 0.00107831 -0.00019111" quat="0.708463 0.705104 -0.0268147 0.0137484" mass="0.314041" diaginertia="6.02857e-05 5.75589e-05 4.69904e-05" />
+                    <joint name="right_joint6" range="-0.73 0.95" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+                    <geom type="mesh" mesh="link6_46baf684dc" solref="0.001 1" solimp=".98 .995 .0001" />
+                    <body name="right_link7" pos="0 -0.0235 0" quat="0.707107 0.707107 0 0">
+                      <inertial pos="-0.00014 -0.0001 -0.00275" quat="0.5 0.5 -0.5 0.5" mass="1e-06" diaginertia="2e-07 1.1e-07 1.1e-07" />
+                      <joint name="right_joint7" range="-1.5708 1.5708" actuatorfrcrange="-100 100" armature="0.02" damping="0.1" />
+                      <geom quat="1 0 0 0" type="mesh" mesh="link7_d30a852d76" solref="0.001 1" solimp=".98 .995 .0001" />
+                      <body name="right_gripper_flange" pos="0.032 0 -0.0235" quat="0.499998 -0.5 0.500002 -0.5">
+                        <inertial pos="0 0 -0.00032" quat="0.707107 0 0 0.707107" mass="0.047711" diaginertia="4.311e-05 2.697e-05 2.479e-05" />
+                        <geom quat="1 0 0 0" type="mesh" mesh="gripper_flange_bc893669cb" solref="0.001 1" solimp=".98 .995 .0001" />
+                        <body name="right_gripper_base" pos="0 0 0.0055">
+                          <inertial pos="-0.000183807 8.05033e-05 0.0321437" quat="0.999976 9.08445e-05 0.00689641 0.000788512" mass="0.45" diaginertia="0.000929442 0.000714469 0.000394318" />
+                          <geom quat="1 0 0 0" type="mesh" mesh="gripper_base_c175a9fa8d" solref="0.001 1" solimp=".98 .995 .0001" />
+                          <body name="right_gripper_link1" pos="0 0 0.1358" quat="1.89469e-08 1.89469e-08 0.707107 0.707107">
+                            <inertial pos="0.000651232 -0.049193 0.00972259" quat="0.477798 0.572974 -0.518028 0.418398" mass="0.025" diaginertia="7.74531e-05 7.36783e-05 5.0886e-06" />
+                            <joint name="right_gripper_joint1" type="slide" range="0 0.05" actuatorfrcrange="-10 10" armature="0.005" damping="0.1" />
+                            <geom pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="gripper_link1_002585758e" solref="0.001 1" solimp=".98 .995 .0001" />
+                          </body>
+                          <body name="right_gripper_link2" pos="0 0 0.1358" quat="0.707107 0.707107 0 0">
+                            <inertial pos="0.000651232 -0.049193 0.00972259" quat="0.477798 0.572974 -0.518028 0.418398" mass="0.025" diaginertia="7.74531e-05 7.36783e-05 5.0886e-06" />
+                            <joint name="right_gripper_joint2" type="slide" range="-0.05 0" actuatorfrcrange="-10 10" axis="0 0 -1" armature="0.005" damping="0.1" />
+                            <geom pos="0 0 0" quat="1 0 0 0" type="mesh" mesh="gripper_link2_39792ef4b0" solref="0.001 1" solimp=".98 .995 .0001" />
+                          </body>
+                          <site name="right_grasp" pos="0 0 0.1358" size="0.006" rgba="0.1 1 0.2 1" />
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <geom name="support_foot" type="box" pos="-.1 0 0.465" size=".15 .16 .015" rgba=".15 .17 .18 1" solref="0.001 1" solimp=".98 .995 .0001" />
+      <geom name="support_column" type="box" pos="-.1 0 0.7424999999999999" size=".06 .06 0.2925" rgba=".2 .22 .23 1" solref="0.001 1" solimp=".98 .995 .0001" />
+      <geom name="support_torso" type="box" pos="-.06 0 1.005" size=".07 .08 .07" rgba=".65 .67 .67 1" solref="0.001 1" solimp=".98 .995 .0001" />
+      <body name="frame_camera" pos="0 0 1.08">
+        <geom name="frame_camera_housing" type="box" size=".012525 .045 .0125" mass=".072" rgba=".75 .77 .77 1" solref="0.001 1" solimp=".98 .995 .0001" />
+        <camera name="frame_rgb" pos=".013 0 0" fovy="60.0" xyaxes="0 -1 0 0.3420201433256687 0 0.9396926207859084" />
+      </body>
+    </body>
+    <light pos="0 0 3" dir="0 0 -1" diffuse=".8 .8 .8" />
+    <geom name="ground" type="plane" pos="0 0 -.08" size="4 4 .1" rgba=".2 .25 .3 1" solref="0.001 1" solimp=".98 .995 .0001" />
+    <geom name="table" type="box" pos="0.85 0 0.42" size="1.1 1.1 0.03" rgba=".5 .45 .35 1" friction=".5 .005 .0001" solref="0.001 1" solimp=".98 .995 .0001" />
+    <geom name="target_pedestal" type="box" pos="0.9 0 0.55" size="0.05 0.05 0.1" rgba=".32 .36 .4 1" friction="0.5 0.005 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+    <body name="cube" pos="0.90000000000000002 0 0.77500000000000002">
+      <freejoint name="cube_free" />
+      <geom name="cube_geom" type="box" size="0.025000000000000001 0.025000000000000001 0.025000000000000001" mass="0.061035156250000014" friction="0.5 0.005 0.0001" rgba=".95 .15 .1 1" solref="0.001 1" solimp=".98 .995 .0001" />
+      <site name="stack_layer_3_site_0" size=".005" rgba="1 1 1 1" />
+    </body>
+    <body name="rope_0" pos="0.299999997684 -0.49999999809 1.39999999816" quat="0 0.707106781187 0 -0.707106781187">
+      <freejoint name="rope_free" />
+      <site name="rope_start" pos="0 0 0" size=".004" />
+      <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_0" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+      <body name="rope_1" pos="0.0196511627907 0 0" quat="1 0 0 0">
+        <joint name="rope_bend_1" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+        <joint name="rope_stretch_1" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+        <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_1" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+        <body name="rope_2" pos="0.0196511627907 0 0" quat="1 0 0 0">
+          <joint name="rope_bend_2" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+          <joint name="rope_stretch_2" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+          <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_2" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+          <body name="rope_3" pos="0.0196511627907 0 0" quat="1 0 0 0">
+            <joint name="rope_bend_3" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+            <joint name="rope_stretch_3" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+            <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_3" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+            <body name="rope_4" pos="0.0196511627907 0 0" quat="1 0 0 0">
+              <joint name="rope_bend_4" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+              <joint name="rope_stretch_4" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+              <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_4" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+              <body name="rope_5" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                <joint name="rope_bend_5" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                <joint name="rope_stretch_5" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_5" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                <body name="rope_6" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                  <joint name="rope_bend_6" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                  <joint name="rope_stretch_6" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                  <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_6" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                  <body name="rope_7" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                    <joint name="rope_bend_7" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                    <joint name="rope_stretch_7" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                    <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_7" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                    <body name="rope_8" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                      <joint name="rope_bend_8" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                      <joint name="rope_stretch_8" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                      <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_8" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                      <body name="rope_9" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                        <joint name="rope_bend_9" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                        <joint name="rope_stretch_9" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                        <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_9" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                        <body name="rope_10" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                          <joint name="rope_bend_10" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                          <joint name="rope_stretch_10" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                          <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_10" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                          <body name="rope_11" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                            <joint name="rope_bend_11" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                            <joint name="rope_stretch_11" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                            <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_11" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                            <body name="rope_12" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                              <joint name="rope_bend_12" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                              <joint name="rope_stretch_12" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                              <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_12" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                              <body name="rope_13" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                <joint name="rope_bend_13" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                <joint name="rope_stretch_13" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_13" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                <body name="rope_14" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                  <joint name="rope_bend_14" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                  <joint name="rope_stretch_14" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                  <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_14" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                  <body name="rope_15" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                    <joint name="rope_bend_15" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                    <joint name="rope_stretch_15" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                    <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_15" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                    <body name="rope_16" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                      <joint name="rope_bend_16" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                      <joint name="rope_stretch_16" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                      <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_16" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                      <body name="rope_17" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                        <joint name="rope_bend_17" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                        <joint name="rope_stretch_17" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                        <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_17" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                        <body name="rope_18" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                          <joint name="rope_bend_18" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                          <joint name="rope_stretch_18" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                          <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_18" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                          <body name="rope_19" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                            <joint name="rope_bend_19" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                            <joint name="rope_stretch_19" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                            <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_19" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                            <body name="rope_20" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                              <joint name="rope_bend_20" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                              <joint name="rope_stretch_20" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                              <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_20" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                              <body name="rope_21" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                <joint name="rope_bend_21" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                <joint name="rope_stretch_21" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_21" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                <body name="rope_22" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                  <joint name="rope_bend_22" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                  <joint name="rope_stretch_22" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                  <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_22" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                  <body name="rope_23" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                    <joint name="rope_bend_23" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                    <joint name="rope_stretch_23" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                    <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_23" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                    <body name="rope_24" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                      <joint name="rope_bend_24" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                      <joint name="rope_stretch_24" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                      <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_24" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                      <body name="rope_25" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                        <joint name="rope_bend_25" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                        <joint name="rope_stretch_25" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                        <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_25" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                        <body name="rope_26" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                          <joint name="rope_bend_26" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                          <joint name="rope_stretch_26" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                          <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_26" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                          <body name="rope_27" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                            <joint name="rope_bend_27" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                            <joint name="rope_stretch_27" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                            <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_27" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                            <body name="rope_28" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                              <joint name="rope_bend_28" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                              <joint name="rope_stretch_28" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                              <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_28" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                              <body name="rope_29" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                <joint name="rope_bend_29" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                <joint name="rope_stretch_29" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_29" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                <body name="rope_30" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                  <joint name="rope_bend_30" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                  <joint name="rope_stretch_30" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                  <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_30" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                  <body name="rope_31" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                    <joint name="rope_bend_31" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                    <joint name="rope_stretch_31" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                    <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_31" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                    <body name="rope_32" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                      <joint name="rope_bend_32" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                      <joint name="rope_stretch_32" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                      <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_32" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                      <body name="rope_33" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                        <joint name="rope_bend_33" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                        <joint name="rope_stretch_33" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                        <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_33" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                        <body name="rope_34" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                          <joint name="rope_bend_34" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                          <joint name="rope_stretch_34" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                          <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_34" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                          <body name="rope_35" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                            <joint name="rope_bend_35" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                            <joint name="rope_stretch_35" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                            <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_35" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                            <body name="rope_36" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                              <joint name="rope_bend_36" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                              <joint name="rope_stretch_36" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                              <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_36" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                              <body name="rope_37" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                                <joint name="rope_bend_37" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                                <joint name="rope_stretch_37" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                                <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_37" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                                <body name="rope_38" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                                  <joint name="rope_bend_38" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                                  <joint name="rope_stretch_38" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                                  <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_38" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                                  <body name="rope_39" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                                    <joint name="rope_bend_39" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                                    <joint name="rope_stretch_39" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                                    <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_39" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                                    <body name="rope_40" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                                      <joint name="rope_bend_40" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                                      <joint name="rope_stretch_40" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                                      <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_40" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                                      <body name="rope_41" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                                        <joint name="rope_bend_41" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                                        <joint name="rope_stretch_41" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                                        <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_41" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                                        <body name="rope_42" pos="0.0196511627907 0 0" quat="1 0 0 0">
+                                                                                          <joint name="rope_bend_42" type="ball" damping="8.142011834319529e-05" armature="1.4039010165771565e-07" />
+                                                                                          <joint name="rope_stretch_42" type="slide" axis="1 0 0" stiffness="15266.272189349113" damping="6.106508875739646" limited="true" range="-0.002947674418604651 0.005895348837209302" />
+                                                                                          <geom type="capsule" fromto="0 0 0 0.019651162790697674 0 0" size="0.004" name="rope_geom_42" mass="0.0007270930232558139" rgba="0.15 0.5 0.95 1" friction="0.4 0.002 0.0001" solref="0.001 1" solimp=".98 .995 .0001" />
+                                                                                          <site name="rope_end" pos="0.0196511627907 0 0" size=".005" rgba="1 1 0 1" />
+                                                                                        </body>
+                                                                                      </body>
+                                                                                    </body>
+                                                                                  </body>
+                                                                                </body>
+                                                                              </body>
+                                                                            </body>
+                                                                          </body>
+                                                                        </body>
+                                                                      </body>
+                                                                    </body>
+                                                                  </body>
+                                                                </body>
+                                                              </body>
+                                                            </body>
+                                                          </body>
+                                                        </body>
+                                                      </body>
+                                                    </body>
+                                                  </body>
+                                                </body>
+                                              </body>
+                                            </body>
+                                          </body>
+                                        </body>
+                                      </body>
+                                    </body>
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <camera name="overview" pos="1.8 -1.8 2.0" xyaxes=".78 .62 0 -.25 .32 .91" />
+  <body name="stack_block_1" pos="0.90000000000000002 0 0.67500000000000004">
+      <freejoint name="stack_block_1_free" />
+      <geom name="stack_block_1_geom" type="box" size="0.025000000000000001 0.025000000000000001 0.025000000000000001" mass="0.061035156250000014" friction="0.5 0.005 0.0001" rgba=".25 .65 .85 1" solref="0.001 1" solimp=".98 .995 .0001" />
+      <site name="stack_layer_1_site_0" size=".005" rgba="1 1 1 1" />
+    </body>
+    <body name="stack_block_2" pos="0.90000000000000002 0 0.72500000000000009">
+      <freejoint name="stack_block_2_free" />
+      <geom name="stack_block_2_geom" type="box" size="0.025000000000000001 0.025000000000000001 0.025000000000000001" mass="0.061035156250000014" friction="0.5 0.005 0.0001" rgba=".3 .75 .45 1" solref="0.001 1" solimp=".98 .995 .0001" />
+      <site name="stack_layer_2_site_0" size=".005" rgba="1 1 1 1" />
+    </body>
+    <body name="stack_block_4" pos="0.90000000000000002 0 0.82500000000000007">
+      <freejoint name="stack_block_4_free" />
+      <geom name="stack_block_4_geom" type="box" size="0.025000000000000001 0.025000000000000001 0.025000000000000001" mass="0.061035156250000014" friction="0.5 0.005 0.0001" rgba=".95 .7 .15 1" solref="0.001 1" solimp=".98 .995 .0001" />
+      <site name="stack_layer_4_site_0" size=".005" rgba="1 1 1 1" />
+    </body>
+    <body name="stack_block_5" pos="0.90000000000000002 0 0.875">
+      <freejoint name="stack_block_5_free" />
+      <geom name="stack_block_5_geom" type="box" size="0.025000000000000001 0.025000000000000001 0.025000000000000001" mass="0.061035156250000014" friction="0.5 0.005 0.0001" rgba=".65 .4 .85 1" solref="0.001 1" solimp=".98 .995 .0001" />
+      <site name="stack_layer_5_site_0" size=".005" rgba="1 1 1 1" />
+    </body>
+    </worldbody>
+  <contact>
+    <exclude body1="base_link" body2="left_arm_base" />
+    <exclude body1="base_link" body2="right_arm_base" />
+    <exclude body1="left_arm_base" body2="left_link1" />
+    <exclude body1="left_link5" body2="left_link7" />
+    <exclude body1="left_link5" body2="left_gripper_flange" />
+    <exclude body1="right_arm_base" body2="right_link1" />
+    <exclude body1="right_link5" body2="right_link7" />
+    <exclude body1="right_link5" body2="right_gripper_flange" />
+    <exclude body1="rope_0" body2="right_gripper_base" />
+    <exclude body1="rope_0" body2="right_gripper_link1" />
+    <exclude body1="rope_0" body2="right_gripper_link2" />
+    <exclude body1="rope_1" body2="right_gripper_base" />
+    <exclude body1="rope_1" body2="right_gripper_link1" />
+    <exclude body1="rope_1" body2="right_gripper_link2" />
+    <exclude body1="rope_2" body2="right_gripper_base" />
+    <exclude body1="rope_2" body2="right_gripper_link1" />
+    <exclude body1="rope_2" body2="right_gripper_link2" />
+    <exclude body1="rope_3" body2="right_gripper_base" />
+    <exclude body1="rope_3" body2="right_gripper_link1" />
+    <exclude body1="rope_3" body2="right_gripper_link2" />
+    <exclude body1="rope_4" body2="right_gripper_base" />
+    <exclude body1="rope_4" body2="right_gripper_link1" />
+    <exclude body1="rope_4" body2="right_gripper_link2" />
+  </contact>
+  <option timestep="0.0002" integrator="implicitfast" cone="elliptic" solver="Newton" iterations="100" tolerance="1e-9" />
+  <actuator>
+    <position name="servo_left_joint1" joint="left_joint1" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_left_joint2" joint="left_joint2" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_left_joint3" joint="left_joint3" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_left_joint4" joint="left_joint4" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_left_joint5" joint="left_joint5" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_left_joint6" joint="left_joint6" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_left_joint7" joint="left_joint7" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_left_gripper_joint1" joint="left_gripper_joint1" kp="200.0" kv="3.0" forcelimited="true" forcerange="-10.0 10.0" />
+    <position name="servo_left_gripper_joint2" joint="left_gripper_joint2" kp="200.0" kv="3.0" forcelimited="true" forcerange="-10.0 10.0" />
+    <position name="servo_right_joint1" joint="right_joint1" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_right_joint2" joint="right_joint2" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_right_joint3" joint="right_joint3" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_right_joint4" joint="right_joint4" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_right_joint5" joint="right_joint5" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_right_joint6" joint="right_joint6" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_right_joint7" joint="right_joint7" kp="120.0" kv="12.0" forcelimited="true" forcerange="-20.0 20.0" />
+    <position name="servo_right_gripper_joint1" joint="right_gripper_joint1" kp="200.0" kv="3.0" forcelimited="true" forcerange="-10.0 10.0" />
+    <position name="servo_right_gripper_joint2" joint="right_gripper_joint2" kp="200.0" kv="3.0" forcelimited="true" forcerange="-10.0 10.0" />
+  </actuator>
+  <equality>
+    <connect name="right_grasp_constraint" site1="right_grasp" site2="rope_start" solref=".004 1" />
+  </equality>
+  <visual>
+    <global offwidth="1280" offheight="720" />
+  </visual>
+<keyframe><key name="initial" qpos="-0.65801218949999996 -0.35968923200000003 -0.44433657009999999 1.4089322630000001 -1.3453639733 -0.53963098980000002 1.0748686548999999 0.014999999999999999 -0.014999999999999999 0 -1.0000000000000001e-05 0 1.51145 6.0000000000000002e-05 0 0 0.014999999999999999 -0.014999999999999999 0.90000000000000002 0 0.77500000000000002 1 0 0 0 -0.0027303400522069566 -0.57429803721045591 0.59247406143136949 0.80407592076977075 -0.41300581177837586 -0.11096987209515424 0.41300581177837586 0.99991968983272361 0.009662788148131117 0.006237745950411433 -0.0053230569687187645 0 0.99991968983272372 0.0096627881481311396 0.0061484074805829301 -0.0054260017956881965 0 0.99991968983272372 0.0096627881481310546 0.0060573702634528492 -0.0055274474692696973 0 0.99991968983272372 0.0096627881481309505 0.0059646594517505647 -0.0056273659609750171 0 0.99991968983272372 0.0096627881481311795 0.0058703006606037333 -0.0057257296642624911 0 0.99991968983272372 0.0096627881481311344 0.0057743199604605167 -0.0058225114021637214 0 0.99991968983272361 0.0096627881481309418 0.005676743869888228 -0.0059176844347923457 0 0.99991968983272372 0.0096627881481312298 0.0055775993482450317 -0.0060112224667331331 0 0.99991968983272361 0.0096627881481309314 0.0054769137882321453 -0.0061030996543043319 0 0.99991968983272372 0.0096627881481311795 0.0053747150083250927 -0.0061932906127022402 0 0.99991968983272361 0.009662788148131039 0.0052710312450880694 -0.006281770423010034 0 0.99991968983272361 0.0096627881481310407 0.0051658911453719416 -0.0063685146390870511 0 0.99991968983272372 0.0096627881481310112 0.005059323758399778 -0.0064534992943200975 0 0.99991968983272372 0.0096627881481310112 0.0049513585277407429 -0.0065367009082462624 0 0.99991968983272361 0.0096627881481310598 0.0048420252831753163 -0.0066180964930401265 0 0.99991968983272361 0.0096627881481311968 0.0047313542324530777 -0.0066976635598653966 0 0.99991968983272372 0.0096627881481309852 0.0046193759529468276 -0.006775380125087771 0 0.99991968983272372 0.0096627881481310806 0.0045061213832049826 -0.0068512247163497447 0 0.99991968983272372 0.0096627881481310511 0.0043916218144019054 -0.006925176378502429 0 0.99991968983272361 0.0096627881481310251 0.0042759088816949481 -0.0069972146793949586 0 0.99991968983272372 0.0096627881481311118 0.0041590145554817057 -0.0070673197155209375 0 0.99991968983272361 0.0096627881481310112 0.0040409711325669478 -0.0071354721175167224 0 0.99991968983272361 0.0096627881481311916 0.0039218112272419855 -0.0072016530555129837 0 0.99991968983272361 0.0096627881481309973 0.0038015677622699673 -0.0072658442443371534 0 0.99991968983272372 0.0096627881481310442 0.0036802739597922435 -0.0073280279485666289 0 0.99991968983272361 0.0096627881481310771 0.003557963332148827 -0.0073881869874268544 0 0.99991968983272361 0.0096627881481311136 0.0034346696726181777 -0.007446304739540055 0 0.99991968983272361 0.0096627881481310997 0.0033104270460818999 -0.0075023651475163988 0 0.99991968983272361 0.0096627881481310286 0.0031852697796114554 -0.0075563527223914389 0 0.99991968983272361 0.0096627881481310858 0.0030592324529864759 -0.0076082525479043688 0 0.99991968983272372 0.0096627881481309522 0.0029323498891364458 -0.00765805028462066 0 0.99991968983272361 0.0096627881481311968 0.0028046571445244292 -0.0077057321738929485 0 0.99991968983272372 0.0096627881481309696 0.0026761894994570268 -0.0077512850416620316 0 0.99991968983272372 0.009662788148131143 0.0025469824483395978 -0.0077946963020986415 0 0.99991968983272372 0.0096627881481310927 0.0024170716898680687 -0.0078359539610782236 0 0.99991968983272372 0.0096627881481308308 0.0022864931171659095 -0.0078750466194968394 0 0.99991968983272361 0.009662788148131235 0.0021552828078680963 -0.00791196347642034 0 0.99991968983272372 0.009662788148130954 0.0020234770141515129 -0.0079466943320664913 0 0.99991968983272361 0.0096627881481311708 0.0018911121527209595 -0.0079792295906266075 0 0.99991968983272361 0.0096627881481310875 0.0017582247947450082 -0.0080095602629135076 0 0.99991968983272372 0.0096627881481310563 0.0016248516557546817 -0.0080376779688470946 0 0.99991968983272361 0.0096627881481310372 0.0014910295854963784 -0.0080635749397691414 0 0.90000000000000002 0 0.67500000000000004 1 0 0 0 0.90000000000000002 0 0.72500000000000009 1 0 0 0 0.90000000000000002 0 0.82500000000000007 1 0 0 0 0.90000000000000002 0 0.875 1 0 0 0" qvel="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" /></keyframe></mujoco>

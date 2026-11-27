@@ -1,0 +1,62 @@
+{
+  "status": "simulation assumptions, not identified NERO hardware parameters",
+  "timestep_s": 0.001,
+  "integrator": "implicitfast",
+  "arm": {
+    "kp": 120.0,
+    "kv": 12.0,
+    "armature": 0.02,
+    "damping": 0.1,
+    "force_limit": 20.0
+  },
+  "gripper": {
+    "kp": 200.0,
+    "kv": 3.0,
+    "armature": 0.005,
+    "damping": 0.1,
+    "force_limit": 10.0
+  },
+  "camera": {
+    "kp": 5.0,
+    "kv": 0.2,
+    "armature": 0.002,
+    "damping": 0.01,
+    "force_limit": 1.0
+  },
+  "collision_exclusions_per_side": [
+    [
+      "arm_base",
+      "link1"
+    ],
+    [
+      "link5",
+      "link7"
+    ],
+    [
+      "link5",
+      "gripper_flange"
+    ]
+  ],
+  "collision_note": "Assembly-local convex hull overlaps observed at zero pose; other self/cross-arm/environment pairs remain active. Mesh decomposition and full-range collision validation remain required.",
+  "visual_only_placeholder_bodies": [
+    "left_camera_stand_link",
+    "right_camera_stand_link",
+    "top_camera_stand_Link"
+  ],
+  "placeholder_note": "Uncalibrated camera-mount box replacements are visual only; arm collision meshes and base proxy retain collision. Camera mount interactions are not modeled.",
+  "mounting": {
+    "tabletop_z_m": 0.45,
+    "second_axis_above_table_m": 0.585,
+    "base_separation_m": 0.2,
+    "camera_above_table_m": 0.63,
+    "camera_pitch_down_deg": 20.0,
+    "camera_fovy_deg": 60.0,
+    "source": "user photos and dimensions, 2026-10-26; 20cm interpreted as arm-base mounting-center separation",
+    "assumptions": [
+      "tabletop world height .45m is a coordinate choice; measured heights are relative to tabletop",
+      "support envelopes and fixed-base mass are approximate",
+      "camera height refers to housing center; pitch, field of view and fore-aft offset unmeasured",
+      "only base_link/arm_base mounting-interface contacts excluded; other support collisions remain active"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "before": {
+    "files": 4620,
+    "logical_bytes": 3593291294
+  },
+  "deleted_files": 2270,
+  "deleted_bytes": 2861787864,
+  "deleted_by_suffix": {
+    ".csv": 237,
+    ".json": 1075,
+    ".npz": 337,
+    ".xml": 559,
+    ".gz": 59,
+    ".html": 3
+  },
+  "archived_files": 30,
+  "classification": {
+    "A": 114,
+    "B": 335,
+    "D": 1901,
+    "C": 2270
+  },
+  "assertions_preserved": 406,
+  "core_inputs_byte_identical": 93,
+  "unexpected_changes": [],
+  "backup": "/tmp/nero_cleanup_20261029/project_before.tar",
+  "after": {
+    "files": 2402,
+    "logical_bytes": 738088287,
+    "allocated_bytes_including_directories": 745185280
+  },
+  "net_reduction_bytes": 2855203007,
+  "net_reduction_percent": 79.45926932691363,
+  "measurement": "Recursive lstat size sum for all files including hidden files, caches, archive, and cleanup reports; allocated bytes separately include directories. External full backup is excluded.",
+  "backup_bytes": 3602810880,
+  "backup_on_same_filesystem": true
+}

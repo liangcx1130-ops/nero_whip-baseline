@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "source_scene": "build/verification/table_edge/final/C_selected/run.scene.xml",
+  "source_scene_sha256": "8d64111f37e1e439897bedc05a7d362715a33bffb6383adc9baf723063277eff",
+  "source_manifest_sha256": "98273e09ba5c45114480780cd080c78d3d933172247003eb40672f54e3fd290a",
+  "duration_s": 9.0,
+  "search": {
+    "maximum_candidates": 8,
+    "table_edge_margin_m": 0.02,
+    "minimum_speed_m_s": 2.0,
+    "minimum_forward_speed_m_s": 0.1,
+    "minimum_horizontal_fraction": 0.6,
+    "downstream_offset_m": 0.012,
+    "candidate_spacing_m": 0.065
+  },
+  "scope": "Frozen original C motion and full collisions. Translate cube/pedestal together on existing table only. Strict joint/arm/environment gates. No PPO or motion tuning."
+}

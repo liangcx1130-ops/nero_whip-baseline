@@ -1,0 +1,34 @@
+{
+  "mujoco_version": "4.0.0",
+  "conda_environment": "nero_mujoco4",
+  "search_horizon_s": 6.35,
+  "coarse_count": 9,
+  "cem_population": 6,
+  "cem_generations": 2,
+  "cem_elites": 2,
+  "target_layer": 3,
+  "block_size_m": 0.05,
+  "maximum_reference_speed_rad_s": 5.0,
+  "arm_force_cap_nm": 20.0,
+  "remaining_stack_stability_required": false,
+  "protected_sha256": {
+    "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.scene.xml": "1190ab1ef5d54863133cb25e014046c4536a501fb6fb1dc6d6bb06aacd3cee0f",
+    "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.scene.json": "6563117caa539f1787f7e30c2508a0a4e7d0bbf01916fba1adce42199266fcb2",
+    "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.npz": "37cf89dfb82ef23f0152d6da42a5ba3ebe5c18d8b8645ad5a2c73e4005116308",
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.xml": "0d3b6fd06ead66036aa01ccbe01aeb4f7f10b49b4ef123db5623213bc9c24124",
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.json": "ace556723ea794d97a715ecbd02ecc089041b3d725c7058101e2a14dc1e656cf",
+    "/home/email/Workspace/rope/nero_mujoco/AGENTS.md": "f5884f4e1021a6253c1741bee72d3841352dd29cae484030c85f273a3a8616c0"
+  },
+  "source_preserved": {
+    "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.scene.xml": true,
+    "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.scene.json": true,
+    "/home/email/Workspace/rope/nero_mujoco/build/stacked_middle_01/selected/run.npz": true,
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.xml": true,
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.json": true,
+    "/home/email/Workspace/rope/nero_mujoco/AGENTS.md": true
+  },
+  "feasible_rope_arm_impulse_limit_ns": 0.0005,
+  "feasible_table_edge_impulse_limit_ns": 1e-05,
+  "early_ejection_interval_s": 0.2,
+  "unsupported_confirmation_s": 0.05
+}

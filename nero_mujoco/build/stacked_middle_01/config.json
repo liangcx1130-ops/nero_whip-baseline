@@ -1,0 +1,16 @@
+{
+  "lift_degrees": [
+    0.0,
+    6.0,
+    10.0
+  ],
+  "target_index": 3,
+  "protected_sha256": {
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.xml": "0d3b6fd06ead66036aa01ccbe01aeb4f7f10b49b4ef123db5623213bc9c24124",
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.json": "ace556723ea794d97a715ecbd02ecc089041b3d725c7058101e2a14dc1e656cf",
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.json": "4be507fe23535efb164a68c4a36e1a26b1e3eed6eeaab4a2fafcfddabb9ca3ca",
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.npz": "fbca8a457b125a9a4514860e629cf35de6a68691206b4bc672b7cbd845e09b31",
+    "/home/email/Workspace/rope/nero_mujoco/AGENTS.md": "f5884f4e1021a6253c1741bee72d3841352dd29cae484030c85f273a3a8616c0",
+    "/home/email/Workspace/rope/nero_mujoco/data/demonstrations/nero_right_rope.csv": "f484b801408338c0cd943c23b4412f0cd53e7e98a618d03e84d58a7dc8e76ce8"
+  }
+}

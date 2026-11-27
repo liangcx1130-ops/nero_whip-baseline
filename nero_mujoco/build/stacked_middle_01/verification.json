@@ -1,0 +1,56 @@
+{
+  "valid_complete_target_hit": true,
+  "target_index": 3,
+  "target_first_contact": {
+    "time_s": 5.585600000002938,
+    "point_m": [
+      0.9248500945614361,
+      -0.024925589904368058,
+      0.7842610199716779
+    ],
+    "block_center_m": [
+      0.9,
+      5.567891258443776e-16,
+      0.7749991071412918
+    ],
+    "in_original_stack_region": true,
+    "rope_geom": "rope_geom_20",
+    "pre_solve_rope_velocity_m_s": [
+      -1.5212556356604776,
+      1.6930295231880865,
+      0.6717962976829703
+    ]
+  },
+  "ordered_first_rope_contacts": [
+    [
+      3,
+      5.585600000002938
+    ],
+    [
+      4,
+      5.599400000002968
+    ],
+    [
+      2,
+      5.820000000003433
+    ],
+    [
+      1,
+      5.879800000003559
+    ]
+  ],
+  "replicated_saved_qpos_max_difference": 0.0,
+  "source_preserved": {
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.xml": true,
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.scene.json": true,
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.json": true,
+    "/home/email/Workspace/rope/nero_mujoco/build/cube_5cm_current_pose_01/run.npz": true,
+    "/home/email/Workspace/rope/nero_mujoco/AGENTS.md": true,
+    "/home/email/Workspace/rope/nero_mujoco/data/demonstrations/nero_right_rope.csv": true
+  },
+  "stack_stability_evaluated": false,
+  "implementation_sha256": {
+    "/home/email/Workspace/rope/nero_mujoco/stacked_whip.py": "53a5d764a53adb29f108c7dd3fadd7e6debae5c57d78496788d3cdad6badb5fe",
+    "/home/email/Workspace/rope/nero_mujoco/tasks/stacked_whip.py": "ceb5223c357466bb51c062464f39a07af91897d61dcb5d26674ba16d107c7395"
+  }
+}
