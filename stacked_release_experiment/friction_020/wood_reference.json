@@ -1,0 +1,116 @@
+[
+  {
+    "speed_m_s": 0.0,
+    "timestep_s": 5e-05,
+    "valid": true,
+    "success": true,
+    "separated_at_end": true,
+    "aligned_5mm": false,
+    "first_clear_s": 0.018000000000000002,
+    "first_layer4_on_2_contact_s": 0.113,
+    "early_peak_y_speed_m_s": 3.988413657797861,
+    "first_clear_y_momentum_ns": 0.24187010033892087,
+    "stable_from_s": 0.209,
+    "earliest_stable_window_start_s": 0.209,
+    "final_stable_duration_s": 2.7920000000000003,
+    "final_separated_duration_s": 2.983,
+    "final_max_drift_mm": 11.542030122879355,
+    "final_max_tilt_deg": 0.0005218484949068756,
+    "peak_max_drift_mm": 11.548529964454866,
+    "peak_max_tilt_deg": 3.806890756153522,
+    "final_window_support_fraction": [
+      0.984,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "final_window_peak_speed": [
+      0.00045164931081417077,
+      0.0002260163790588236
+    ],
+    "final_centers_m": [
+      [
+        0.9000000006013948,
+        -0.00043804601106271085,
+        0.6749996538012789
+      ],
+      [
+        0.9000000015202689,
+        -0.0016115372963566375,
+        0.7249993560845073
+      ],
+      [
+        0.9000000019719566,
+        1.996741472258061,
+        -0.0550000505630017
+      ],
+      [
+        0.8999999936894857,
+        0.011542030122877632,
+        0.7749990572789621
+      ],
+      [
+        0.8999998294513711,
+        0.009893542385270189,
+        0.824998971418549
+      ]
+    ]
+  },
+  {
+    "speed_m_s": 0.0,
+    "timestep_s": 0.0001,
+    "valid": true,
+    "success": true,
+    "separated_at_end": true,
+    "aligned_5mm": false,
+    "first_clear_s": 0.018000000000000002,
+    "first_layer4_on_2_contact_s": 0.11,
+    "early_peak_y_speed_m_s": 3.974164980293629,
+    "first_clear_y_momentum_ns": 0.24210236689061043,
+    "stable_from_s": 0.194,
+    "earliest_stable_window_start_s": 0.194,
+    "final_stable_duration_s": 2.807,
+    "final_separated_duration_s": 2.983,
+    "final_max_drift_mm": 12.780637665785111,
+    "final_max_tilt_deg": 0.00035288438566641333,
+    "peak_max_drift_mm": 12.785995543115444,
+    "peak_max_tilt_deg": 10.857442121029568,
+    "final_window_support_fraction": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "final_window_peak_speed": [
+      0.00015731825692698453,
+      0.00011898840062291503
+    ],
+    "final_centers_m": [
+      [
+        0.8999999999534282,
+        -0.0002717687314853331,
+        0.6749997114246122
+      ],
+      [
+        0.8999999992754111,
+        -0.0006792920746500704,
+        0.7249994088285355
+      ],
+      [
+        0.8999999381771356,
+        2.032824529828042,
+        -0.05500005056300166
+      ],
+      [
+        0.9000000019189637,
+        0.012780637665784966,
+        0.7749991345366126
+      ],
+      [
+        0.8999999948441411,
+        0.0047519620016122435,
+        0.8249990790146124
+      ]
+    ]
+  }
+]

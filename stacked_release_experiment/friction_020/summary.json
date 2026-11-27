@@ -1,0 +1,154 @@
+[
+  {
+    "case": "mu020_200us",
+    "effective_friction": {
+      "wood_wood": [
+        [
+          0.2,
+          0.2
+        ]
+      ],
+      "wood_pedestal": [
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "wood_rope": [
+        [
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    "first_hit_layer": 3,
+    "hit_times_s": {
+      "3": 5.646400000003067,
+      "4": 5.679400000003136
+    },
+    "target_hit": true,
+    "legacy_ejection": true,
+    "ejection_event": {
+      "time_s": 5.878200000003556,
+      "position_m": [
+        0.8291731004157203,
+        0.013903305548583968,
+        0.7578265420088216
+      ],
+      "horizontal_speed_m_s": 0.4189853166108952,
+      "horizontal_clearance_m": 0.005051406135272336,
+      "first_contact_s": 5.646400000003067
+    },
+    "pre_ejection_sample": {
+      "time_after_hit_ms": 213.80000000045118,
+      "layer_4_tilt_deg": 13.637096043399744
+    },
+    "peak_target_horizontal_displacement_first_200ms_mm": 62.72009654014331,
+    "target_momentum_change_first_200ms_ns": [
+      -0.01739511229798801,
+      -0.009480851863294466,
+      -0.012983012000955465
+    ],
+    "max_sampled_positive_y_gap_mm": -44.780626919166565,
+    "min_sampled_positive_y_gap_final_200ms_mm": -145.50802058535916,
+    "remaining_final_max_drift_mm": 150.04480720975548,
+    "remaining_final_max_height_error_mm": 350.00005056300154,
+    "remaining_final_max_tilt_deg": 90.00000000000063,
+    "final_geometry_supports_restack": false,
+    "frame_interval_s": 0.019999999999997797
+  },
+  {
+    "case": "mu050_200us",
+    "effective_friction": {
+      "wood_wood": [
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "wood_pedestal": [
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "wood_rope": [
+        [
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    "first_hit_layer": 3,
+    "hit_times_s": {
+      "1": 6.092400000004008,
+      "2": 5.959800000003728,
+      "3": 5.646400000003067,
+      "4": 5.686200000003151
+    },
+    "target_hit": true,
+    "legacy_ejection": false,
+    "ejection_event": null,
+    "pre_ejection_sample": null,
+    "peak_target_horizontal_displacement_first_200ms_mm": 24.995585437422427,
+    "target_momentum_change_first_200ms_ns": [
+      -0.005290652181091986,
+      -0.0005758349470953221,
+      0.00019068610323810814
+    ],
+    "max_sampled_positive_y_gap_mm": -49.76982260055902,
+    "min_sampled_positive_y_gap_final_200ms_mm": -219.39711236746868,
+    "remaining_final_max_drift_mm": 355.01163791337126,
+    "remaining_final_max_height_error_mm": 350.00005056300154,
+    "remaining_final_max_tilt_deg": 90.00000000000091,
+    "final_geometry_supports_restack": false,
+    "frame_interval_s": 0.019999999999997797
+  },
+  {
+    "case": "mu050_pairs_200us",
+    "effective_friction": {
+      "wood_wood": [
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "wood_pedestal": [
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "wood_rope": [
+        [
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    "first_hit_layer": 3,
+    "hit_times_s": {
+      "1": 6.092400000004008,
+      "2": 5.959800000003728,
+      "3": 5.646400000003067,
+      "4": 5.686200000003151
+    },
+    "target_hit": true,
+    "legacy_ejection": false,
+    "ejection_event": null,
+    "pre_ejection_sample": null,
+    "peak_target_horizontal_displacement_first_200ms_mm": 24.995585437422427,
+    "target_momentum_change_first_200ms_ns": [
+      -0.005290652181091986,
+      -0.0005758349470953221,
+      0.00019068610323810814
+    ],
+    "max_sampled_positive_y_gap_mm": -49.76982260055902,
+    "min_sampled_positive_y_gap_final_200ms_mm": -219.39711236746868,
+    "remaining_final_max_drift_mm": 355.01163791337126,
+    "remaining_final_max_height_error_mm": 350.00005056300154,
+    "remaining_final_max_tilt_deg": 90.00000000000091,
+    "final_geometry_supports_restack": false,
+    "frame_interval_s": 0.019999999999997797
+  }
+]

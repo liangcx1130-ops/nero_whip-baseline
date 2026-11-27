@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "source": "/home/email/Workspace/rope/nero_mujoco/build/stacked_impulse_01/selected/run.scene.xml",
+    "source_sha256": "ec3a07cf28febb702dbf2d201574df060e936cc6220258674d4226ee9dade00b",
+    "mujoco_version": "4.0.0",
+    "launch_direction_world": [
+      0,
+      1,
+      0
+    ],
+    "settle_s": 5.0,
+    "observe_s": 3.0,
+    "settle_uses_scene_timestep": true,
+    "rest_velocity_zeroed": true,
+    "sample_s": 0.001,
+    "initial_max_drift_mm": 0.0018331529507698008
+  },
+  "results": [
+    {
+      "speed_m_s": 2.0,
+      "timestep_s": 0.0001,
+      "valid": true,
+      "success": false,
+      "aligned_5mm": false,
+      "first_clear_s": 0.035,
+      "first_layer4_on_2_contact_s": 0.116,
+      "stable_from_s": null,
+      "earliest_stable_window_start_s": null,
+      "final_stable_duration_s": 0.0,
+      "final_separated_duration_s": 2.966,
+      "final_max_drift_mm": 342.8713648678665,
+      "final_max_tilt_deg": 180.0,
+      "peak_max_drift_mm": 342.8713952272235,
+      "peak_max_tilt_deg": 180.0,
+      "final_window_support_fraction": [
+        0.966,
+        0.966,
+        0.0,
+        0.0
+      ],
+      "final_window_peak_speed": [
+        0.0008680751422292385,
+        1.4631496161176319e-05
+      ],
+      "final_centers_m": [
+        [
+          0.90000000102331,
+          8.974338109345177e-05,
+          0.6749994410779098
+        ],
+        [
+          0.9000000013372498,
+          0.0030975164973817988,
+          0.7249993401491184
+        ],
+        [
+          0.9000001207430748,
+          0.5464174098249822,
+          0.47499994943699825
+        ],
+        [
+          0.8999997744809517,
+          0.24302071349203558,
+          0.4749999494369982
+        ],
+        [
+          0.9000040636197887,
+          0.342871364843786,
+          0.4749999494369982
+        ]
+      ]
+    },
+    {
+      "speed_m_s": 2.575,
+      "timestep_s": 0.0001,
+      "valid": true,
+      "success": true,
+      "aligned_5mm": false,
+      "first_clear_s": 0.024,
+      "first_layer4_on_2_contact_s": 0.117,
+      "stable_from_s": 0.23500000000000001,
+      "earliest_stable_window_start_s": 0.23500000000000001,
+      "final_stable_duration_s": 2.766,
+      "final_separated_duration_s": 2.977,
+      "final_max_drift_mm": 7.916664245570301,
+      "final_max_tilt_deg": 0.00031660731145672884,
+      "peak_max_drift_mm": 8.194050324873718,
+      "peak_max_tilt_deg": 0.6898442654636733,
+      "final_window_support_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "final_window_peak_speed": [
+        0.0003181039019769258,
+        0.0001052103880505609
+      ],
+      "final_centers_m": [
+        [
+          0.900000000047899,
+          7.527805963810497e-06,
+          0.6749994140461011
+        ],
+        [
+          0.9000000012641575,
+          0.0002609017093537716,
+          0.7249991156587817
+        ],
+        [
+          0.8998618631269663,
+          1.0381712595318418,
+          0.47499994943699814
+        ],
+        [
+          0.9000000023712083,
+          0.007916664245569945,
+          0.7749988811419026
+        ],
+        [
+          0.9000000026671837,
+          0.007686542700590123,
+          0.8249988112252263
+        ]
+      ]
+    },
+    {
+      "speed_m_s": 2.75,
+      "timestep_s": 0.0001,
+      "valid": true,
+      "success": true,
+      "aligned_5mm": false,
+      "first_clear_s": 0.022,
+      "first_layer4_on_2_contact_s": 0.11800000000000001,
+      "stable_from_s": 0.23600000000000002,
+      "earliest_stable_window_start_s": 0.23600000000000002,
+      "final_stable_duration_s": 2.765,
+      "final_separated_duration_s": 2.979,
+      "final_max_drift_mm": 8.653326179041878,
+      "final_max_tilt_deg": 0.0003548207674200512,
+      "peak_max_drift_mm": 8.848821552510636,
+      "peak_max_tilt_deg": 0.7029443434762606,
+      "final_window_support_fraction": [
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "final_window_peak_speed": [
+        0.00015606806788476878,
+        0.00012214364976013476
+      ],
+      "final_centers_m": [
+        [
+          0.899999999754778,
+          1.1989751029665228e-05,
+          0.6749997172937933
+        ],
+        [
+          0.8999999982440722,
+          0.00023699176302030745,
+          0.7249994129536608
+        ],
+        [
+          0.8999749920806075,
+          1.0283154833395156,
+          0.4749999494369982
+        ],
+        [
+          0.899999995682682,
+          0.0086533261790408,
+          0.7749991665512838
+        ],
+        [
+          0.8999999897217776,
+          0.008517533053036092,
+          0.8249990661532579
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "mujoco_version": "4.0.0",
+  "wood_sliding_friction": 0.2,
+  "applied_direction": "world +Y at layer 3 center of mass",
+  "pulse_duration_s": 0.0002,
+  "trace_sample_s": 0.005,
+  "results": {
+    "measured_y_component": [
+      {
+        "timestep_s": 0.0001,
+        "applied_y_impulse_ns": 0.0015058332658409923,
+        "max_target_y_shift_sampled_mm": 0.034,
+        "upper_blocks": [
+          {
+            "layer": 4,
+            "original_support_force_at_end_n": 1.1938242847380618,
+            "peak_horizontal_shift_sampled_mm": 0.008,
+            "peak_tilt_sampled_deg": 0.0,
+            "movement_range_last_half_second_mm": 0.0010000000000287557,
+            "final_linear_speed_m_s": 4.439819865115875e-05,
+            "final_angular_speed_rad_s": 6.622106652735874e-08
+          },
+          {
+            "layer": 5,
+            "original_support_force_at_end_n": 0.5969042206294769,
+            "peak_horizontal_shift_sampled_mm": 0.008,
+            "peak_tilt_sampled_deg": 0.0,
+            "movement_range_last_half_second_mm": 0.0009999999999177334,
+            "final_linear_speed_m_s": 4.4687793931615486e-05,
+            "final_angular_speed_rad_s": 6.651497619401772e-08
+          }
+        ],
+        "extraction": {
+          "speed_m_s": 0.0,
+          "timestep_s": 0.0001,
+          "valid": true,
+          "success": false,
+          "separated_at_end": false,
+          "aligned_5mm": false,
+          "first_clear_s": null,
+          "first_layer4_on_2_contact_s": null,
+          "early_peak_y_speed_m_s": 0.016410208651513488,
+          "first_clear_y_momentum_ns": null,
+          "stable_from_s": null,
+          "earliest_stable_window_start_s": null,
+          "final_stable_duration_s": 0.0,
+          "final_separated_duration_s": 0.0,
+          "final_max_drift_mm": 0.005095041932919801,
+          "final_max_tilt_deg": 3.4150945850063763e-06,
+          "peak_max_drift_mm": 0.007891481966929622,
+          "peak_max_tilt_deg": 0.0014465329441485295,
+          "final_window_support_fraction": [
+            0.982,
+            1.0,
+            0.0,
+            1.0
+          ],
+          "final_window_peak_speed": [
+            0.0010156541400429936,
+            3.5641054519475005e-07
+          ],
+          "final_centers_m": [
+            [
+              0.9,
+              6.524744464175364e-08,
+              0.6749996910161221
+            ],
+            [
+              0.9,
+              2.2411937771670755e-07,
+              0.7249992864912936
+            ],
+            [
+              0.9,
+              3.243098672749647e-05,
+              0.7749989830862913
+            ],
+            [
+              0.9,
+              5.095041932919801e-06,
+              0.8249987808113823
+            ],
+            [
+              0.9,
+              3.95696654928347e-06,
+              0.8749986796722509
+            ]
+          ]
+        }
+      },
+      {
+        "timestep_s": 5e-05,
+        "applied_y_impulse_ns": 0.0015058332658409923,
+        "max_target_y_shift_sampled_mm": 0.034,
+        "upper_blocks": [
+          {
+            "layer": 4,
+            "original_support_force_at_end_n": 1.195082774805095,
+            "peak_horizontal_shift_sampled_mm": 0.008,
+            "peak_tilt_sampled_deg": 0.0,
+            "movement_range_last_half_second_mm": 0.0,
+            "final_linear_speed_m_s": 3.0266465522085545e-05,
+            "final_angular_speed_rad_s": 3.499349258990089e-08
+          },
+          {
+            "layer": 5,
+            "original_support_force_at_end_n": 0.5975376215137818,
+            "peak_horizontal_shift_sampled_mm": 0.008,
+            "peak_tilt_sampled_deg": 0.0,
+            "movement_range_last_half_second_mm": 0.0,
+            "final_linear_speed_m_s": 3.0462841395884644e-05,
+            "final_angular_speed_rad_s": 3.485353220286323e-08
+          }
+        ],
+        "extraction": {
+          "speed_m_s": 0.0,
+          "timestep_s": 5e-05,
+          "valid": true,
+          "success": false,
+          "separated_at_end": false,
+          "aligned_5mm": false,
+          "first_clear_s": null,
+          "first_layer4_on_2_contact_s": null,
+          "early_peak_y_speed_m_s": 0.01830016920579129,
+          "first_clear_y_momentum_ns": null,
+          "stable_from_s": null,
+          "earliest_stable_window_start_s": null,
+          "final_stable_duration_s": 0.0,
+          "final_separated_duration_s": 0.0,
+          "final_max_drift_mm": 0.005760251721338354,
+          "final_max_tilt_deg": 2.4148365394514667e-06,
+          "peak_max_drift_mm": 0.008196346142746466,
+          "peak_max_tilt_deg": 0.0011964802277491598,
+          "final_window_support_fraction": [
+            0.976,
+            1.0,
+            0.0,
+            1.0
+          ],
+          "final_window_peak_speed": [
+            0.0004434185351267876,
+            1.7629300526090816e-07
+          ],
+          "final_centers_m": [
+            [
+              0.9,
+              6.003141694489338e-08,
+              0.6749997086777938
+            ],
+            [
+              0.9,
+              2.1259647938591525e-07,
+              0.7249993039251091
+            ],
+            [
+              0.9,
+              3.218264830027403e-05,
+              0.7749990003515699
+            ],
+            [
+              0.9,
+              5.7602517213383535e-06,
+              0.8249987979654654
+            ],
+            [
+              0.9,
+              4.889258376370274e-06,
+              0.8749986967710758
+            ]
+          ]
+        }
+      }
+    ],
+    "full_magnitude_as_y": [
+      {
+        "timestep_s": 0.0001,
+        "applied_y_impulse_ns": 0.002389779820146577,
+        "max_target_y_shift_sampled_mm": 0.08399999999999999,
+        "upper_blocks": [
+          {
+            "layer": 4,
+            "original_support_force_at_end_n": 1.197528027557099,
+            "peak_horizontal_shift_sampled_mm": 0.022,
+            "peak_tilt_sampled_deg": 0.0,
+            "movement_range_last_half_second_mm": 0.0010000000000287557,
+            "final_linear_speed_m_s": 0.00014645277689966067,
+            "final_angular_speed_rad_s": 2.0228487465290134e-07
+          },
+          {
+            "layer": 5,
+            "original_support_force_at_end_n": 0.5988233306698201,
+            "peak_horizontal_shift_sampled_mm": 0.016,
+            "peak_tilt_sampled_deg": 0.0,
+            "movement_range_last_half_second_mm": 0.0009999999999177334,
+            "final_linear_speed_m_s": 0.0001459092998055196,
+            "final_angular_speed_rad_s": 2.113712326143058e-07
+          }
+        ],
+        "extraction": {
+          "speed_m_s": 0.0,
+          "timestep_s": 0.0001,
+          "valid": true,
+          "success": false,
+          "separated_at_end": false,
+          "aligned_5mm": false,
+          "first_clear_s": null,
+          "first_layer4_on_2_contact_s": null,
+          "early_peak_y_speed_m_s": 0.03194720081488071,
+          "first_clear_y_momentum_ns": null,
+          "stable_from_s": null,
+          "earliest_stable_window_start_s": null,
+          "final_stable_duration_s": 0.0,
+          "final_separated_duration_s": 0.0,
+          "final_max_drift_mm": 0.021426998783748163,
+          "final_max_tilt_deg": 2.2588727439225506e-06,
+          "peak_max_drift_mm": 0.023640351664392295,
+          "peak_max_tilt_deg": 0.00309276825394933,
+          "final_window_support_fraction": [
+            0.98,
+            1.0,
+            0.0,
+            1.0
+          ],
+          "final_window_peak_speed": [
+            0.001015654161342596,
+            1.2482607153397001e-06
+          ],
+          "final_centers_m": [
+            [
+              0.9,
+              9.515589575544347e-08,
+              0.6749994589418467
+            ],
+            [
+              0.9,
+              3.5957653719668516e-07,
+              0.724999050901147
+            ],
+            [
+              0.9,
+              8.388941044724197e-05,
+              0.7749987448859739
+            ],
+            [
+              0.9,
+              2.1426998783748163e-05,
+              0.8249985408874406
+            ],
+            [
+              0.9,
+              1.4812974905359845e-05,
+              0.8749984388901307
+            ]
+          ]
+        }
+      },
+      {
+        "timestep_s": 5e-05,
+        "applied_y_impulse_ns": 0.002389779820146577,
+        "max_target_y_shift_sampled_mm": 0.082,
+        "upper_blocks": [
+          {
+            "layer": 4,
+            "original_support_force_at_end_n": 1.2111813845545798,
+            "peak_horizontal_shift_sampled_mm": 0.02,
+            "peak_tilt_sampled_deg": 0.0,
+            "movement_range_last_half_second_mm": 0.0,
+            "final_linear_speed_m_s": 3.758624544462374e-05,
+            "final_angular_speed_rad_s": 6.169303114685589e-08
+          },
+          {
+            "layer": 5,
+            "original_support_force_at_end_n": 0.6056199361993917,
+            "peak_horizontal_shift_sampled_mm": 0.019,
+            "peak_tilt_sampled_deg": 0.0,
+            "movement_range_last_half_second_mm": 0.0,
+            "final_linear_speed_m_s": 3.647933482713322e-05,
+            "final_angular_speed_rad_s": 5.9145877532026526e-08
+          }
+        ],
+        "extraction": {
+          "speed_m_s": 0.0,
+          "timestep_s": 5e-05,
+          "valid": true,
+          "success": false,
+          "separated_at_end": false,
+          "aligned_5mm": false,
+          "first_clear_s": null,
+          "first_layer4_on_2_contact_s": null,
+          "early_peak_y_speed_m_s": 0.030406252614958895,
+          "first_clear_y_momentum_ns": null,
+          "stable_from_s": null,
+          "earliest_stable_window_start_s": null,
+          "final_stable_duration_s": 0.0,
+          "final_separated_duration_s": 0.0,
+          "final_max_drift_mm": 0.019185268503842376,
+          "final_max_tilt_deg": 3.6222548091772e-06,
+          "peak_max_drift_mm": 0.022045300963979334,
+          "peak_max_tilt_deg": 0.0014075265826937811,
+          "final_window_support_fraction": [
+            1.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          "final_window_peak_speed": [
+            0.0004948592357146637,
+            6.157806717128155e-07
+          ],
+          "final_centers_m": [
+            [
+              0.9,
+              1.013845791405234e-07,
+              0.6749995441184795
+            ],
+            [
+              0.9,
+              3.54788772012606e-07,
+              0.7249991400573155
+            ],
+            [
+              0.9,
+              8.110365431366835e-05,
+              0.7749988370226236
+            ],
+            [
+              0.9,
+              1.9185268503842377e-05,
+              0.8249986350088375
+            ],
+            [
+              0.9,
+              1.7923175516449367e-05,
+              0.874998534003156
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

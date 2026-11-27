@@ -1,0 +1,605 @@
+[
+  {
+    "family": "low_friction_window",
+    "wood_sliding_friction": 0.05,
+    "front_load_exponent": 1.0,
+    "applied_impulse_ns": 0.05,
+    "pulse_duration_s": 0.01,
+    "peak_applied_force_n": 7.852689769532114,
+    "fourth_omega_x_at_clear_rad_s": 4.088476692048708,
+    "fourth_abs_omega_at_clear_rad_s": 4.088743385732049,
+    "fourth_tilt_at_clear_deg": 6.862686310183554,
+    "fourth_tilt_at_100ms_deg": 10.57733710505968,
+    "speed_m_s": 0.0,
+    "timestep_s": 0.0001,
+    "valid": true,
+    "success": false,
+    "separated_at_end": false,
+    "aligned_5mm": false,
+    "first_clear_s": 0.084,
+    "first_layer4_on_2_contact_s": 0.15,
+    "early_peak_y_speed_m_s": 0.7941103061311052,
+    "first_clear_y_momentum_ns": 0.04150074882749178,
+    "stable_from_s": null,
+    "earliest_stable_window_start_s": null,
+    "final_stable_duration_s": 0.0,
+    "final_separated_duration_s": 0.0,
+    "final_max_drift_mm": 249.10022574316653,
+    "final_max_tilt_deg": 179.99999829245272,
+    "peak_max_drift_mm": 249.10022574354258,
+    "peak_max_tilt_deg": 180.0,
+    "final_window_support_fraction": [
+      0.966,
+      0.966,
+      0.0,
+      0.0
+    ],
+    "final_window_peak_speed": [
+      0.0008666371711741212,
+      6.0796852554631474e-06
+    ],
+    "final_centers_m": [
+      [
+        0.9000022075488114,
+        -2.0061569802651922e-06,
+        0.6749994829551031
+      ],
+      [
+        0.9001778434514062,
+        0.0019669509817367746,
+        0.724999416209296
+      ],
+      [
+        0.8092025399370546,
+        0.24434474386889996,
+        0.474999949436998
+      ],
+      [
+        1.0349857593532303,
+        0.20935559996601077,
+        0.4749999494369981
+      ],
+      [
+        0.8225939247839631,
+        -0.20292925496302727,
+        0.47499994943699814
+      ]
+    ]
+  },
+  {
+    "family": "low_friction_window",
+    "wood_sliding_friction": 0.05,
+    "front_load_exponent": 1.0,
+    "applied_impulse_ns": 0.075,
+    "pulse_duration_s": 0.01,
+    "peak_applied_force_n": 11.779034654298206,
+    "fourth_omega_x_at_clear_rad_s": 2.3768658396828273,
+    "fourth_abs_omega_at_clear_rad_s": 2.3771946427587043,
+    "fourth_tilt_at_clear_deg": 2.1110350326204306,
+    "fourth_tilt_at_100ms_deg": 9.075117873154849,
+    "speed_m_s": 0.0,
+    "timestep_s": 0.0001,
+    "valid": true,
+    "success": true,
+    "separated_at_end": true,
+    "aligned_5mm": false,
+    "first_clear_s": 0.05,
+    "first_layer4_on_2_contact_s": 0.133,
+    "early_peak_y_speed_m_s": 1.2046808189109446,
+    "first_clear_y_momentum_ns": 0.06935895281397014,
+    "stable_from_s": 0.35100000000000003,
+    "earliest_stable_window_start_s": 0.35100000000000003,
+    "final_stable_duration_s": 2.65,
+    "final_separated_duration_s": 2.951,
+    "final_max_drift_mm": 14.55701881602953,
+    "final_max_tilt_deg": 0.000633002774591805,
+    "peak_max_drift_mm": 14.55701881602953,
+    "peak_max_tilt_deg": 13.508722490908784,
+    "final_window_support_fraction": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "final_window_peak_speed": [
+      0.0005791562917123192,
+      0.00017234503556741822
+    ],
+    "final_centers_m": [
+      [
+        0.8999956960508176,
+        8.270880055229383e-06,
+        0.6749994882907833
+      ],
+      [
+        0.8999151348074386,
+        2.3632740782162893e-05,
+        0.7249991905754833
+      ],
+      [
+        0.8716615400951596,
+        0.3483817455889357,
+        0.47499994943699825
+      ],
+      [
+        0.9001047428395299,
+        0.014556641980477675,
+        0.774999060124644
+      ],
+      [
+        0.9001142109107079,
+        -0.009567026627222926,
+        0.8249987935293996
+      ]
+    ]
+  },
+  {
+    "family": "low_friction_window",
+    "wood_sliding_friction": 0.05,
+    "front_load_exponent": 1.0,
+    "applied_impulse_ns": 0.1,
+    "pulse_duration_s": 0.01,
+    "peak_applied_force_n": 15.705379539064229,
+    "fourth_omega_x_at_clear_rad_s": 1.75944787075045,
+    "fourth_abs_omega_at_clear_rad_s": 1.7594478707671466,
+    "fourth_tilt_at_clear_deg": 1.0458505252388792,
+    "fourth_tilt_at_100ms_deg": 7.3213632414470675,
+    "speed_m_s": 0.0,
+    "timestep_s": 0.0001,
+    "valid": true,
+    "success": true,
+    "separated_at_end": true,
+    "aligned_5mm": false,
+    "first_clear_s": 0.038,
+    "first_layer4_on_2_contact_s": 0.126,
+    "early_peak_y_speed_m_s": 1.6125365837714907,
+    "first_clear_y_momentum_ns": 0.09566419910636674,
+    "stable_from_s": 0.23900000000000002,
+    "earliest_stable_window_start_s": 0.23900000000000002,
+    "final_stable_duration_s": 2.762,
+    "final_separated_duration_s": 2.963,
+    "final_max_drift_mm": 8.928765114908234,
+    "final_max_tilt_deg": 0.00025791313438554357,
+    "peak_max_drift_mm": 8.928765114908234,
+    "peak_max_tilt_deg": 9.835942226222901,
+    "final_window_support_fraction": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "final_window_peak_speed": [
+      0.00015674742973875657,
+      0.00010560039392903977
+    ],
+    "final_centers_m": [
+      [
+        0.8999999883026644,
+        8.709226187866939e-07,
+        0.6749997052987284
+      ],
+      [
+        0.8999998791457303,
+        0.000674899115668704,
+        0.7249994009821715
+      ],
+      [
+        0.9000009198366821,
+        0.4670137160367952,
+        0.47499994943699825
+      ],
+      [
+        0.8999997766938154,
+        0.008928765112115818,
+        0.7749992565221686
+      ],
+      [
+        0.9000004606305854,
+        -0.005310412847044572,
+        0.8249991072060116
+      ]
+    ]
+  },
+  {
+    "family": "low_friction_window",
+    "wood_sliding_friction": 0.05,
+    "front_load_exponent": 1.0,
+    "applied_impulse_ns": 0.15,
+    "pulse_duration_s": 0.01,
+    "peak_applied_force_n": 23.558069308596412,
+    "fourth_omega_x_at_clear_rad_s": 1.5866673820766468,
+    "fourth_abs_omega_at_clear_rad_s": 1.5866673820766473,
+    "fourth_tilt_at_clear_deg": 0.5717867668274238,
+    "fourth_tilt_at_100ms_deg": 6.025513342451289,
+    "speed_m_s": 0.0,
+    "timestep_s": 0.0001,
+    "valid": true,
+    "success": true,
+    "separated_at_end": true,
+    "aligned_5mm": false,
+    "first_clear_s": 0.026000000000000002,
+    "first_layer4_on_2_contact_s": 0.11800000000000001,
+    "early_peak_y_speed_m_s": 2.4327480208001866,
+    "first_clear_y_momentum_ns": 0.1470198106948162,
+    "stable_from_s": 0.199,
+    "earliest_stable_window_start_s": 0.199,
+    "final_stable_duration_s": 2.802,
+    "final_separated_duration_s": 2.975,
+    "final_max_drift_mm": 6.0692311423842344,
+    "final_max_tilt_deg": 0.00020928950982078697,
+    "peak_max_drift_mm": 6.0692311423842344,
+    "peak_max_tilt_deg": 7.519836935677588,
+    "final_window_support_fraction": [
+      0.75,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "final_window_peak_speed": [
+      0.00015513366839127801,
+      8.08702826895857e-05
+    ],
+    "final_centers_m": [
+      [
+        0.9000000364126605,
+        1.2828818353394174e-06,
+        0.6749995082666117
+      ],
+      [
+        0.9000001013704592,
+        0.001226147246302346,
+        0.7249992974034641
+      ],
+      [
+        0.8999891715302342,
+        0.7812310020298606,
+        0.47499994943699814
+      ],
+      [
+        0.9000004034752861,
+        0.006069231128972955,
+        0.7749991030933376
+      ],
+      [
+        0.8999999564117253,
+        -0.003531285621621036,
+        0.8249989718799772
+      ]
+    ]
+  },
+  {
+    "family": "low_friction_window",
+    "wood_sliding_friction": 0.05,
+    "front_load_exponent": 1.0,
+    "applied_impulse_ns": 0.2,
+    "pulse_duration_s": 0.01,
+    "peak_applied_force_n": 31.410759078128457,
+    "fourth_omega_x_at_clear_rad_s": 1.2324371201090831,
+    "fourth_abs_omega_at_clear_rad_s": 1.2324371201112925,
+    "fourth_tilt_at_clear_deg": 0.41574856070965843,
+    "fourth_tilt_at_100ms_deg": 6.049290412316139,
+    "speed_m_s": 0.0,
+    "timestep_s": 0.0001,
+    "valid": true,
+    "success": true,
+    "separated_at_end": true,
+    "aligned_5mm": false,
+    "first_clear_s": 0.021,
+    "first_layer4_on_2_contact_s": 0.115,
+    "early_peak_y_speed_m_s": 3.252292865940259,
+    "first_clear_y_momentum_ns": 0.1974416918514975,
+    "stable_from_s": 0.199,
+    "earliest_stable_window_start_s": 0.199,
+    "final_stable_duration_s": 2.802,
+    "final_separated_duration_s": 2.98,
+    "final_max_drift_mm": 5.099992105177205,
+    "final_max_tilt_deg": 8.062173285079494e-05,
+    "peak_max_drift_mm": 5.100425702217023,
+    "peak_max_tilt_deg": 7.194022798520868,
+    "final_window_support_fraction": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "final_window_peak_speed": [
+      0.00015354629963766742,
+      2.9514390837347216e-05
+    ],
+    "final_centers_m": [
+      [
+        0.8999999300663161,
+        1.0504041624374073e-07,
+        0.674999605896676
+      ],
+      [
+        0.9000008216804093,
+        0.0007122590591949713,
+        0.724999399637523
+      ],
+      [
+        0.8996325358345869,
+        1.8037687755828178,
+        -0.0550000505630017
+      ],
+      [
+        0.9000137372890422,
+        0.005099973603829689,
+        0.774999191317596
+      ],
+      [
+        0.9000406058594195,
+        -0.00289648260811855,
+        0.8249990913728018
+      ]
+    ]
+  },
+  {
+    "family": "low_friction_window",
+    "wood_sliding_friction": 0.05,
+    "front_load_exponent": 1.0,
+    "applied_impulse_ns": 0.225,
+    "pulse_duration_s": 0.01,
+    "peak_applied_force_n": 35.33710396289441,
+    "fourth_omega_x_at_clear_rad_s": 0.9214479928759365,
+    "fourth_abs_omega_at_clear_rad_s": 0.921447992875998,
+    "fourth_tilt_at_clear_deg": 0.26925074392985626,
+    "fourth_tilt_at_100ms_deg": 4.3257934899171975,
+    "speed_m_s": 0.0,
+    "timestep_s": 0.0001,
+    "valid": true,
+    "success": true,
+    "separated_at_end": true,
+    "aligned_5mm": true,
+    "first_clear_s": 0.019,
+    "first_layer4_on_2_contact_s": 0.114,
+    "early_peak_y_speed_m_s": 3.663072376619462,
+    "first_clear_y_momentum_ns": 0.22273599248418346,
+    "stable_from_s": 0.155,
+    "earliest_stable_window_start_s": 0.155,
+    "final_stable_duration_s": 2.846,
+    "final_separated_duration_s": 2.982,
+    "final_max_drift_mm": 3.5356929719399455,
+    "final_max_tilt_deg": 0.00014871354740001377,
+    "peak_max_drift_mm": 3.5356929719399455,
+    "peak_max_tilt_deg": 5.232440592942602,
+    "final_window_support_fraction": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "final_window_peak_speed": [
+      0.00015532420944222892,
+      5.859723868361718e-05
+    ],
+    "final_centers_m": [
+      [
+        0.9000000703549834,
+        1.7968253914470434e-06,
+        0.6749996183416692
+      ],
+      [
+        0.8999999870373083,
+        0.0005603763747945129,
+        0.724999413807741
+      ],
+      [
+        0.9000277422520547,
+        2.106860730445051,
+        -0.05500005056300174
+      ],
+      [
+        0.9000007958906938,
+        0.0035356928823617483,
+        0.7749992768811343
+      ],
+      [
+        0.9000005437448196,
+        -0.0012257982654348095,
+        0.8249991968968992
+      ]
+    ]
+  },
+  {
+    "family": "low_friction_window",
+    "wood_sliding_friction": 0.05,
+    "front_load_exponent": 1.0,
+    "applied_impulse_ns": 0.25,
+    "pulse_duration_s": 0.01,
+    "peak_applied_force_n": 39.2634488476605,
+    "fourth_omega_x_at_clear_rad_s": 0.7134729620479675,
+    "fourth_abs_omega_at_clear_rad_s": 0.7134729620482432,
+    "fourth_tilt_at_clear_deg": 0.3702622707186779,
+    "fourth_tilt_at_100ms_deg": 3.722339411520702,
+    "speed_m_s": 0.0,
+    "timestep_s": 0.0001,
+    "valid": true,
+    "success": true,
+    "separated_at_end": true,
+    "aligned_5mm": true,
+    "first_clear_s": 0.018000000000000002,
+    "first_layer4_on_2_contact_s": 0.112,
+    "early_peak_y_speed_m_s": 4.070471761800713,
+    "first_clear_y_momentum_ns": 0.24802738766391882,
+    "stable_from_s": 0.156,
+    "earliest_stable_window_start_s": 0.156,
+    "final_stable_duration_s": 2.845,
+    "final_separated_duration_s": 2.983,
+    "final_max_drift_mm": 3.52700305578727,
+    "final_max_tilt_deg": 0.00020814924452741882,
+    "peak_max_drift_mm": 3.527004257284288,
+    "peak_max_tilt_deg": 4.407976855780554,
+    "final_window_support_fraction": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "final_window_peak_speed": [
+      0.0007469329689058896,
+      0.00017451385873529514
+    ],
+    "final_centers_m": [
+      [
+        0.9000000000112354,
+        1.3850314033408685e-06,
+        0.6749995382292474
+      ],
+      [
+        0.8999999995707614,
+        0.0011243198816295982,
+        0.7249993123789941
+      ],
+      [
+        0.9000007111037405,
+        2.228329058522202,
+        -0.055000050563001716
+      ],
+      [
+        0.899999998490114,
+        0.003527003055786947,
+        0.7749991154339372
+      ],
+      [
+        0.9000000008195658,
+        -0.001369032468758994,
+        0.8249989969088929
+      ]
+    ]
+  },
+  {
+    "family": "low_friction_window",
+    "wood_sliding_friction": 0.05,
+    "front_load_exponent": 1.0,
+    "applied_impulse_ns": 0.275,
+    "pulse_duration_s": 0.01,
+    "peak_applied_force_n": 43.189793732426594,
+    "fourth_omega_x_at_clear_rad_s": 1.1521793853981048,
+    "fourth_abs_omega_at_clear_rad_s": 1.152179385399047,
+    "fourth_tilt_at_clear_deg": 0.551864120224772,
+    "fourth_tilt_at_100ms_deg": 6.031110450340076,
+    "speed_m_s": 0.0,
+    "timestep_s": 0.0001,
+    "valid": true,
+    "success": true,
+    "separated_at_end": true,
+    "aligned_5mm": false,
+    "first_clear_s": 0.017,
+    "first_layer4_on_2_contact_s": 0.109,
+    "early_peak_y_speed_m_s": 4.482204245201129,
+    "first_clear_y_momentum_ns": 0.27332763935522963,
+    "stable_from_s": 0.165,
+    "earliest_stable_window_start_s": 0.165,
+    "final_stable_duration_s": 2.836,
+    "final_separated_duration_s": 2.984,
+    "final_max_drift_mm": 3.427739643418354,
+    "final_max_tilt_deg": 2.5081190280489664e-05,
+    "peak_max_drift_mm": 3.427886584944697,
+    "peak_max_tilt_deg": 6.762311118518333,
+    "final_window_support_fraction": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "final_window_peak_speed": [
+      0.0005766225459223818,
+      1.2124116372576322e-05
+    ],
+    "final_centers_m": [
+      [
+        0.9000000001178328,
+        3.9735122314746556e-07,
+        0.6749996676700356
+      ],
+      [
+        0.9000000031778118,
+        0.0005609452050847937,
+        0.7249993628980402
+      ],
+      [
+        0.8998793749093538,
+        3.2201710380451565,
+        -0.05500005056300167
+      ],
+      [
+        0.9000000012110305,
+        0.0034277396434181403,
+        0.774999226215161
+      ],
+      [
+        0.8999999592971072,
+        -0.0021766480540207868,
+        0.8249991254848649
+      ]
+    ]
+  },
+  {
+    "family": "low_friction_window",
+    "wood_sliding_friction": 0.05,
+    "front_load_exponent": 1.0,
+    "applied_impulse_ns": 0.3,
+    "pulse_duration_s": 0.01,
+    "peak_applied_force_n": 47.116138617192824,
+    "fourth_omega_x_at_clear_rad_s": 0.6167219042184033,
+    "fourth_abs_omega_at_clear_rad_s": 0.6167219042184059,
+    "fourth_tilt_at_clear_deg": 0.1732447057237195,
+    "fourth_tilt_at_100ms_deg": 2.8827326371140156,
+    "speed_m_s": 0.0,
+    "timestep_s": 0.0001,
+    "valid": true,
+    "success": true,
+    "separated_at_end": true,
+    "aligned_5mm": true,
+    "first_clear_s": 0.016,
+    "first_layer4_on_2_contact_s": 0.112,
+    "early_peak_y_speed_m_s": 4.887752966026757,
+    "first_clear_y_momentum_ns": 0.298187351275965,
+    "stable_from_s": 0.166,
+    "earliest_stable_window_start_s": 0.166,
+    "final_stable_duration_s": 2.835,
+    "final_separated_duration_s": 2.985,
+    "final_max_drift_mm": 3.3099818415905085,
+    "final_max_tilt_deg": 2.8239136075718207e-05,
+    "peak_max_drift_mm": 3.310153042338106,
+    "peak_max_tilt_deg": 3.4100508420353925,
+    "final_window_support_fraction": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "final_window_peak_speed": [
+      0.0007509049358160511,
+      2.6365427337483172e-05
+    ],
+    "final_centers_m": [
+      [
+        0.9000000000081334,
+        -1.7730149532011754e-05,
+        0.6749995465319119
+      ],
+      [
+        0.9000000004820597,
+        5.370183369419241e-05,
+        0.7249992477238435
+      ],
+      [
+        0.9000007151180274,
+        2.356416293139545,
+        -0.05500005056300167
+      ],
+      [
+        0.899999995900713,
+        0.00330998184158797,
+        0.7749990473208359
+      ],
+      [
+        0.9000000006235791,
+        -0.001329494441693606,
+        0.8249989477637248
+      ]
+    ]
+  }
+]
