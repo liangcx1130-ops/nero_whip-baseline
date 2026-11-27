@@ -1,0 +1,16 @@
+# Virtual environments & caches
+.conda/
+.venv*/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.omx/
+MUJOCO_LOG.TXT
+
+# Large simulation recordings & rendered animations (back up via GitHub Releases if needed)
+**/run.npz
+**/ejection_states.npz
+**/*_poses.npz
+**/playback.html
+**/playback.gif
